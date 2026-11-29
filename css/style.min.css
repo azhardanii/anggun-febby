@@ -3505,13 +3505,14 @@ video {
 
 .story-map-layout {
   display: grid;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
   gap: clamp(28px, 4.2vw, 56px);
   align-items: center;
 }
 
 .story-map-text-col {
   min-width: 0;
+  order: 2;
 }
 
 .story-map-kicker {
@@ -3581,6 +3582,7 @@ video {
 
 .story-map-visual-col {
   min-width: 0;
+  order: 1;
 }
 
 .story-map-media {
@@ -3600,6 +3602,11 @@ video {
     grid-template-columns: 1fr;
     gap: 24px;
     align-items: start;
+  }
+
+  .story-map-text-col,
+  .story-map-visual-col {
+    order: 0;
   }
 }
 
