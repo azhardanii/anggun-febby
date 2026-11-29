@@ -2050,9 +2050,25 @@ video {
 .bundles-section {
   background: linear-gradient(120deg, var(--lime), var(--sun));
   color: var(--green);
-  padding: 80px 0 116px;
+  padding: 116px 0 116px;
   position: relative;
   overflow: hidden;
+}
+
+.bundles-section::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 120px;
+  background: linear-gradient(to bottom,
+    var(--bg) 0%,
+    rgba(250, 251, 234, 0.86) 18%,
+    rgba(250, 251, 234, 0.42) 52%,
+    rgba(250, 251, 234, 0) 100%);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .bundles-section::after {
@@ -3439,9 +3455,52 @@ video {
    ========================================================================== */
 .stories-section,
 .story-map-section {
-  background: var(--bg);
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='0.045'/></svg>");
+  position: relative;
+  overflow: hidden;
+  padding: 84px 0 116px;
+  background-color: var(--sun-soft);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='0.045'/></svg>"),
+    linear-gradient(135deg, #FFF7CC 0%, var(--sun-soft) 52%, #FFF0A3 100%);
   border: none;
+}
+
+.stories-section::before,
+.story-map-section::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 84px;
+  background: linear-gradient(to bottom,
+    var(--bg) 0%,
+    rgba(250, 251, 234, 0.72) 38%,
+    rgba(250, 251, 234, 0) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.stories-section::after,
+.story-map-section::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 120px;
+  background: linear-gradient(to bottom,
+    rgba(250, 251, 234, 0) 0%,
+    rgba(250, 251, 234, 0.42) 48%,
+    rgba(250, 251, 234, 0.86) 82%,
+    var(--bg) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.stories-section .wrap,
+.story-map-section .wrap {
+  position: relative;
+  z-index: 2;
 }
 
 .story-map-layout {
