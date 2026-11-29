@@ -2063,10 +2063,10 @@ video {
   top: 0;
   height: 120px;
   background: linear-gradient(to bottom,
-    var(--bg) 0%,
-    rgba(250, 251, 234, 0.86) 18%,
-    rgba(250, 251, 234, 0.42) 52%,
-    rgba(250, 251, 234, 0) 100%);
+      var(--bg) 0%,
+      rgba(250, 251, 234, 0.86) 18%,
+      rgba(250, 251, 234, 0.42) 52%,
+      rgba(250, 251, 234, 0) 100%);
   pointer-events: none;
   z-index: 1;
 }
@@ -2079,10 +2079,10 @@ video {
   bottom: 0;
   height: 120px;
   background: linear-gradient(to bottom,
-    rgba(250, 251, 234, 0) 0%,
-    rgba(250, 251, 234, 0.42) 48%,
-    rgba(250, 251, 234, 0.86) 82%,
-    var(--bg) 100%);
+      rgba(250, 251, 234, 0) 0%,
+      rgba(250, 251, 234, 0.42) 48%,
+      rgba(250, 251, 234, 0.86) 82%,
+      var(--bg) 100%);
   pointer-events: none;
   z-index: 1;
 }
@@ -2432,11 +2432,13 @@ video {
     transform: translate3d(0, 26px, 0) scale(0.86) rotate(-2deg);
     filter: drop-shadow(0 6px 14px rgba(27, 94, 43, 0.12));
   }
+
   65% {
     opacity: 1;
     transform: translate3d(0, -5px, 0) scale(1.025) rotate(0.5deg);
     filter: drop-shadow(0 18px 34px rgba(27, 94, 43, 0.22));
   }
+
   100% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
@@ -2476,6 +2478,7 @@ video {
     opacity: 0;
     transform: translate3d(0, 22px, 0) scale(0.94);
   }
+
   100% {
     opacity: 1;
     transform: translate3d(0, 0, 0) scale(1);
@@ -2487,6 +2490,7 @@ video {
     opacity: 0;
     transform: translate3d(0, 8px, 0);
   }
+
   100% {
     opacity: 1;
     transform: translate3d(0, 0, 0);
@@ -3473,9 +3477,9 @@ video {
   top: 0;
   height: 84px;
   background: linear-gradient(to bottom,
-    var(--bg) 0%,
-    rgba(250, 251, 234, 0.72) 38%,
-    rgba(250, 251, 234, 0) 100%);
+      var(--bg) 0%,
+      rgba(250, 251, 234, 0.72) 38%,
+      rgba(250, 251, 234, 0) 100%);
   pointer-events: none;
   z-index: 1;
 }
@@ -3489,10 +3493,10 @@ video {
   bottom: 0;
   height: 120px;
   background: linear-gradient(to bottom,
-    rgba(250, 251, 234, 0) 0%,
-    rgba(250, 251, 234, 0.42) 48%,
-    rgba(250, 251, 234, 0.86) 82%,
-    var(--bg) 100%);
+      rgba(250, 251, 234, 0) 0%,
+      rgba(250, 251, 234, 0.42) 48%,
+      rgba(250, 251, 234, 0.86) 82%,
+      var(--bg) 100%);
   pointer-events: none;
   z-index: 1;
 }

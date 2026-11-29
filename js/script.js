@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', function () {
       heroVideo.load();
       const playPromise = heroVideo.play();
       if (playPromise !== undefined) {
-        playPromise.catch(function () {});
+        playPromise.catch(function () { });
       }
     }
   }
@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       stories_eyebrow: 'Peta perjalanan',
       stories_title: 'Dari Desa Bisa Kerja<br>Sambil <em>Keliling Dunia</em>',
-      stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai content creator, mendapat passive income dari produk digital, bekerja dengan klien lokal hingga internasional, dan bebas kerja dari mana saja sambil keliling dunia dan slow living di beberapa negara.',
+      stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai content creator, mendapat passive income dari produk digital, bekerja dengan klien lokal hingga internasional, bebas kerja dari mana saja sambil keliling dunia, dan slow living di beberapa negara.',
       stories_follow: 'Cerita selengkapnya',
 
       connect_eyebrow: 'MEDIA SOSIAL dan KONTEN',
@@ -788,7 +788,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const preImg = new Image();
         preImg.src = src;
         if (typeof preImg.decode === 'function') {
-          preImg.decode().catch(() => {});
+          preImg.decode().catch(() => { });
         }
       });
     });
