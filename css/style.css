@@ -1281,7 +1281,7 @@ video {
    ========================================================================== */
 .free-starter-section {
   background: var(--bg);
-  padding: 28px 0 36px;
+  padding: 40px 0 68px;
 }
 
 .free-starter-card {
@@ -1296,8 +1296,11 @@ video {
   border-radius: 28px;
   padding: clamp(24px, 3.6vw, 44px);
   color: var(--on-deep);
-  box-shadow: 0 22px 52px -10px rgba(27, 94, 43, 0.34),
-    inset 0 1px 1px rgba(255, 255, 255, 0.16);
+  box-shadow:
+    0 2px 6px rgba(27, 94, 43, 0.06),
+    0 10px 24px -6px rgba(27, 94, 43, 0.12),
+    0 22px 44px -14px rgba(27, 94, 43, 0.16),
+    inset 0 1px 1px rgba(255, 255, 255, 0.18);
 }
 
 .free-starter-card::before {
@@ -4617,7 +4620,7 @@ video {
   }
 
   .free-starter-section {
-    padding: 14px 0 24px;
+    padding: 24px 0 56px;
   }
 
   .free-starter-card {
