@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
       drawer_start: 'Join Komunitas WFA →',
       story_play: '▶ Putar',
 
-      pathways_title: 'Temukan Peluang Kerja dari <em>Seluruh Dunia</em>',
+      pathways_title: 'Temukan Peluang Kerja<br class="hero-br-desktop"> dari <em>Seluruh Dunia</em>',
       pathways_sub: 'Punya mimpi jadi digital nomad seperti aku? Temukan langkah awal untuk mendapatkan pekerjaan remote, klien lokal hingga internasional, dan membangun penghasilan dari mana saja.',
       free_intro_title: 'Ingin Punya Penghasilan dari <em>Produk Digital?</em>',
       free_intro_desc: 'Kamu nggak harus bekerja di kantor untuk mulai menghasilkan uang. Pelajari cara membuat dan menjual produk digital yang berpotensi menjadi sumber passive income. Cukup buat sekali, lalu jual berkali-kali.',
@@ -250,7 +250,7 @@ document.addEventListener('DOMContentLoaded', function () {
       ppb_mentees_desc: 'Let\'s grow your WFA journey together.',
       story_play: '▶ Play',
 
-      pathways_title: 'Find Work Opportunities <em>Around the World</em>',
+      pathways_title: 'Find Work Opportunities<br class="hero-br-desktop"> <em>Around the World</em>',
       pathways_sub: 'Dreaming of becoming a digital nomad like me? Discover your first steps to landing remote work, working with local and international clients, and building income from anywhere.',
       path_1_badge: 'Weekly Local Openings',
       path_1_heading: 'Find Local Remote Jobs',
