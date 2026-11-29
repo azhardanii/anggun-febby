@@ -62,10 +62,10 @@ document.addEventListener('DOMContentLoaded', function () {
       drawer_start: 'Join Komunitas WFA →',
       story_play: '▶ Putar',
 
-      pathways_title: 'Mulai dari Sini',
+      pathways_title: 'Mulai <em>dari Sini</em>',
       pathways_sub: 'Pilih langkah pertama yang paling sesuai dengan tujuanmu untuk mulai kerja fleksibel dan keliling dunia.',
       free_badge: '🎁 Gratis · Bayar Suka-Suka',
-      free_title: 'Mengenal WFA dari <span>Product Digital</span> with Lynk',
+      free_title: 'Mengenal WFA dari <span><em>Product Digital</em></span> with Lynk',
       free_desc: 'Baru mau mulai membangun penghasilan dari produk digital agar bisa kerja fleksibel dari mana saja? Mulai langkah pertamamu lewat panduan pengantar ini dengan sistem <strong>bayar suka-suka (mulai dari Rp 0)</strong>.',
       free_pt_1: 'Pengenalan ekosistem WFA dan peluang product digital',
       free_pt_2: 'Cara kerja praktis membangun aset digital di Lynk',
@@ -75,12 +75,12 @@ document.addEventListener('DOMContentLoaded', function () {
       free_note: 'Akses instan via Lynk.id',
 
       remote_pill: 'Remote Work dan Opportunities',
-      remote_title: 'Temukan Peluang Kerja di Seluruh Dunia',
+      remote_title: 'Temukan Peluang Kerja di <em>Seluruh Dunia</em>',
       remote_desc: 'Akses database lowongan, program, dan tools untuk bekerja dari mana saja.',
       remote_card_4: 'Work dan Travel Dashboard',
 
       toolkit_eyebrow: 'DIGITAL TOOLKIT dan TEMPLATES',
-      toolkit_title: 'WFA Tools dan Template Siap Pakai',
+      toolkit_title: 'WFA Tools dan Template <em>Siap Pakai</em>',
       toolkit_desc: 'Pilih template, database, asisten AI, hingga habit tracker pilihan yang paling kamu butuhkan untuk mempercepat langkah kerja remote-mu.',
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', function () {
       path_3_btn: 'Lihat Database Peluang',
 
       tools_eyebrow: 'PRODUK BUNDLE WFA',
-      tools_heading: 'Produk Bundle Pilihan',
+      tools_heading: 'Produk Bundle <em>Pilihan</em>',
       tools_desc: 'Paket lengkap panduan kerja remote, template kreator, AI assistant, dan tools WFA siap pakai untuk mulai berkarya dari mana aja.',
       filter_all: 'Semua Bundle',
       filter_creator: 'Creator',
@@ -123,12 +123,12 @@ document.addEventListener('DOMContentLoaded', function () {
       add_to_cart: 'Dapatkan Akses →',
 
       bundle_eyebrow: 'COACHING WFA',
-      bundle_title: 'Program Coaching WFA',
+      bundle_title: 'Program <em>Coaching WFA</em>',
       bundle_lead: 'Pilih kelas online paket terlengkap, mentoring private 1-on-1 via Zoom, atau kelas tatap muka eksklusif bersama tim Sekolah WFA.',
       coaching_btn: 'Daftar Coaching →',
 
       testi_eyebrow: 'KATA MEREKA',
-      testi_heading_swf: 'Teman belajar di Sekolah WFA yang berhasil memulai dan <br class="swf-br-desktop">berpenghasilan dari mana aja dengan sistem yang telah mereka pelajari.',
+      testi_heading_swf: 'Teman belajar di Sekolah WFA yang berhasil memulai dan <br class="swf-br-desktop">berpenghasilan <em>dari mana aja</em> dengan sistem yang telah mereka pelajari.',
       testi_stat: '★ 4.9/5 dari 1.000+ Alumni',
       testi_title: 'Cerita Nyata Dari Mereka',
       testi_sub: 'Cerita nyata dari teman-teman alumni Sekolah WFA yang sekarang bisa kerja dan berpenghasilan dari mana aja.',
@@ -139,17 +139,18 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_more: 'Lihat Semua Testimoni',
       testi_less: 'Tampilkan Lebih Sedikit',
 
+      travel_title: 'Let\'s Travel<br><em>Together!</em>',
       travel_lead: 'Jelajahi dunia, temukan pengalaman baru, dan ciptakan cerita seru <strong>bersama komunitas travelers</strong> yang punya visi yang sama.',
-      trips_title: 'Trip Selanjutnya',
+      trips_title: 'Trip <em>Selanjutnya</em>',
       trips_sub: 'Siap untuk petualangan berikutnya? Yuk, jalan bareng!',
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
 
       comm_eyebrow: 'KOMUNITAS PEKERJA WFA',
-      comm_title: 'Kerja Dari Mana Aja Lebih Seru Kalau Barengan.',
+      comm_title: 'Kerja Dari Mana Aja Lebih Seru <em>Kalau Barengan.</em>',
       comm_sub: 'Nggak perlu ngerasa sendirian. Di sini kita saling kenal, sharing tips hidup WFA, saling semangatin, sampai janjian coworking bareng.',
 
       collab_badge: '💼 BRAND COLLABORATION dan RATE CARD',
-      collab_title: 'Open Collaboration dan Rate Card',
+      collab_title: 'Open Collaboration dan <em>Rate Card</em>',
       collab_desc: 'Tertarik kolaborasi campaign, review akomodasi/destinasi, konten kreatif, atau sponsorship? Yuk minta rate card-ku.',
       collab_btn: 'Mulai Diskusi',
 
@@ -178,7 +179,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_bridge_btn: 'Ngobrol di Komunitas →',
 
       stories_eyebrow: 'Peta perjalanan',
-      stories_title: 'Dari Desa Bisa Kerja<br>Sambil Keliling Dunia',
+      stories_title: 'Dari Desa Bisa Kerja<br>Sambil <em>Keliling Dunia</em>',
       stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai content creator, mendapat passive income dari produk digital, bekerja dengan klien lokal hingga internasional, dan bebas kerja dari mana saja sambil keliling dunia dan slow living di beberapa negara.',
       stories_follow: 'Cerita selengkapnya',
       story_map_jp: 'Jepang',
@@ -199,7 +200,7 @@ document.addEventListener('DOMContentLoaded', function () {
       connect_yt_btn: 'Subscribe di YouTube ↗',
 
       faq_eyebrow: 'FAQ dan BANTUAN',
-      faq_title: 'Pertanyaan Umum',
+      faq_title: 'Pertanyaan <em>Umum</em>',
       faq_sub: 'Semua hal penting seputar akses produk, bimbingan, dan cara kolaborasi bersama Anggun.',
       faq_1_q: 'Produknya dikirim dalam bentuk apa?',
       faq_1_a: 'Semua panduan dan WFA tools tersedia dalam format digital (PDF, Notion template, spreadsheet) di Lynk.id. Link akses langsung aktif setelah pembayaran.',
@@ -211,7 +212,7 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_a: 'Kamu bisa gabung komunitas WFA gratis terlebih dulu atau langsung chat tim lewat WhatsApp untuk arahan produk yang paling sesuai.',
 
       news_badge: '✦ KOMUNITAS dan TIPS EKSKLUSIF',
-      news_title: 'Tips WFA dan Kolaborasi Langsung ke Emailmu',
+      news_title: 'Tips WFA dan Kolaborasi <em>Langsung ke Emailmu</em>',
       news_sub: 'Gabung komunitas dan dapatkan info lowongan kerja remote serta checklist WFA gratis.',
       newsletter_placeholder: 'Alamat email kamu',
       newsletter_btn: 'Gabung Gratis',
@@ -251,7 +252,7 @@ document.addEventListener('DOMContentLoaded', function () {
       ppb_mentees_desc: 'Let\'s grow your WFA journey together.',
       story_play: '▶ Play',
 
-      pathways_title: 'Start Here',
+      pathways_title: 'Start <em>Here</em>',
       pathways_sub: 'Choose the first step that best fits your goal to start working flexibly and traveling the world.',
       path_1_badge: 'Weekly Local Openings',
       path_1_heading: 'Find Local Remote Jobs',
@@ -267,7 +268,7 @@ document.addEventListener('DOMContentLoaded', function () {
       path_3_btn: 'Explore Database',
 
       free_badge: '🎁 Free · Pay What You Want',
-      free_title: 'Getting Started with WFA via <span>Digital Products</span> on Lynk',
+      free_title: 'Getting Started with WFA via <span><em>Digital Products</em></span> on Lynk',
       free_desc: 'Ready to start building digital product income so you can work flexibly from anywhere? Take your first step with this starter guide on a <strong>pay-what-you-want basis (starting from Rp 0)</strong>.',
       free_pt_1: 'Introduction to the WFA ecosystem and digital product opportunities',
       free_pt_2: 'Practical workflow to build your digital assets on Lynk',
@@ -277,16 +278,16 @@ document.addEventListener('DOMContentLoaded', function () {
       free_note: 'Instant access via Lynk.id',
 
       remote_pill: 'Remote Work and Opportunities',
-      remote_title: 'Discover Work Opportunities Worldwide',
+      remote_title: 'Discover Work Opportunities <em>Worldwide</em>',
       remote_desc: 'Access a curated database of remote jobs, global programs, and tools to work from anywhere.',
       remote_card_4: 'Work and Travel Dashboard',
 
       toolkit_eyebrow: 'DIGITAL TOOLKIT and TEMPLATES',
-      toolkit_title: 'Ready-to-Use WFA Tools and Templates',
+      toolkit_title: '<em>Ready-to-Use</em> WFA Tools and Templates',
       toolkit_desc: 'Pick the templates, databases, AI assistants, or habit trackers you need most to accelerate your remote work journey.',
 
       tools_eyebrow: 'WFA DIGITAL BUNDLES',
-      tools_heading: 'Featured WFA Bundles',
+      tools_heading: 'Featured <em>WFA Bundles</em>',
       tools_desc: 'Complete digital product bundles featuring remote-work guides, creator templates, AI assistants, and WFA tools ready to launch your location-independent life.',
       filter_all: 'All Bundles',
       filter_creator: 'Creator',
@@ -295,12 +296,12 @@ document.addEventListener('DOMContentLoaded', function () {
       add_to_cart: 'Get Access →',
 
       bundle_eyebrow: 'WFA COACHING',
-      bundle_title: 'WFA Coaching Programs',
+      bundle_title: 'WFA <em>Coaching Programs</em>',
       bundle_lead: 'Choose from our complete online bundle class, private 1-on-1 Zoom mentoring, or exclusive offline workshops with Sekolah WFA.',
       coaching_btn: 'Join Coaching →',
 
       testi_eyebrow: 'TESTIMONIALS',
-      testi_heading_swf: 'Friends who learned at Sekolah WFA and successfully started <br class="swf-br-desktop">earning from anywhere using the systems they mastered.',
+      testi_heading_swf: 'Friends who learned at Sekolah WFA and successfully started <br class="swf-br-desktop">earning <em>from anywhere</em> using the systems they mastered.',
       testi_stat: '★ 4.9/5 from 1,000+ Alumni',
       testi_title: 'Real Stories From Them',
       testi_sub: 'Real stories from Sekolah WFA alumni who now work and earn from anywhere.',
@@ -311,17 +312,18 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_more: 'See More Testimonials (+11 Stories)',
       testi_less: 'Show Top 3 Featured Stories',
 
+      travel_title: 'Let\'s Travel<br><em>Together!</em>',
       travel_lead: 'Explore the world, discover new experiences, and create unforgettable stories <strong>with a community of like-minded travelers</strong>.',
-      trips_title: 'Upcoming Trips',
+      trips_title: 'Upcoming <em>Trips</em>',
       trips_sub: 'Ready for your next adventure? Let\'s travel together!',
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
 
       comm_eyebrow: 'GLOBAL WFA COMMUNITY',
-      comm_title: 'Working From Anywhere Is Better Together.',
+      comm_title: 'Working From Anywhere Is <em>Better Together.</em>',
       comm_sub: 'You don’t have to build your WFA journey alone. Connect with fellow travelers, share WFA lifestyle tips, and co-work together.',
 
       collab_badge: '💼 BRAND COLLABORATION and RATE CARD',
-      collab_title: 'Open Collaboration and Rate Card',
+      collab_title: 'Open Collaboration and <em>Rate Card</em>',
       collab_desc: 'Interested in brand campaigns, accommodation or destination reviews, creative content, or sponsorships? Request my rate card.',
       collab_btn: 'Start a Conversation',
 
@@ -350,7 +352,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_bridge_btn: 'Chat in the Community →',
 
       stories_eyebrow: 'Travel Journey Map',
-      stories_title: 'From a Village Working<br>While Traveling the World',
+      stories_title: 'From a Village Working<br>While <em>Traveling the World</em>',
       stories_sub: 'I used to be a village kid fighting through scholarships just to stay in school. Today, I create content, earn passive income from digital products, work with local and international clients, and enjoy the freedom to work from anywhere while traveling the world and slow living across countries.',
       stories_follow: 'Read full story',
       story_map_jp: 'Japan',
@@ -371,7 +373,7 @@ document.addEventListener('DOMContentLoaded', function () {
       connect_yt_btn: 'Subscribe on YouTube ↗',
 
       faq_eyebrow: 'FAQ and HELP',
-      faq_title: 'Frequently Asked Questions',
+      faq_title: 'Frequently Asked <em>Questions</em>',
       faq_sub: 'Everything you need to know about product access, coaching, and collaborating with Anggun.',
       faq_1_q: 'How are the digital products delivered?',
       faq_1_a: 'All guides and tools are digital files (PDFs, Notion templates, spreadsheets) via Lynk.id with instant download access right after checkout.',
@@ -383,7 +385,7 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_a: 'Join the free WFA community first or chat via WhatsApp for recommendations on the best starting kit.',
 
       news_badge: '✦ EXCLUSIVE COMMUNITY and TIPS',
-      news_title: 'WFA Tips and Updates Straight to Your Inbox',
+      news_title: 'WFA Tips and Updates <em>Straight to Your Inbox</em>',
       news_sub: 'Join the community and get weekly remote opportunities plus a free WFA starter checklist.',
       newsletter_placeholder: 'Your email address',
       newsletter_btn: 'Join Free',

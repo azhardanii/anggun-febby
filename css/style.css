@@ -155,9 +155,17 @@ video {
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
-.section-heading em {
+.section-heading em,
+.free-starter-title em,
+.travel-hero-title em,
+.collab-cta-copy h2 em,
+.faq-heading em,
+.news-copy h2 em,
+.swf-testi-heading em {
+  font-family: inherit;
   font-style: italic;
-  color: var(--green);
+  font-weight: inherit;
+  color: inherit;
 }
 
 .section-lead {
