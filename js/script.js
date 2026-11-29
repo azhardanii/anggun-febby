@@ -797,7 +797,7 @@ document.addEventListener('DOMContentLoaded', function () {
       <div class="swf-testi-slide" data-index="${index}">
         <div class="swf-slide-active">
           <div class="swf-profile-stage">
-            <img class="swf-profile-img" src="${item.image}" alt="Testimonial ${escapeHtml(item.name)}" width="500" height="750" loading="eager" decoding="sync">
+            <img class="swf-profile-img" src="${item.image}" alt="Testimonial ${escapeHtml(item.name)}" width="500" height="420" loading="eager" decoding="sync">
           </div>
           <div class="swf-quote-box">
             <h3>${escapeHtml(item.name)}</h3>
@@ -831,12 +831,34 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  function syncSwfMobileHeight() {
+    if (!swfSlider || !swfTrack) return;
+    if (window.innerWidth >= 768) {
+      swfSlider.style.height = '';
+      return;
+    }
+    const activeBoxes = swfTrack.querySelectorAll('.swf-slide-active');
+    let maxH = 0;
+    activeBoxes.forEach((box) => {
+      if (box.offsetHeight > maxH) maxH = box.offsetHeight;
+    });
+    if (maxH > 0) {
+      swfSlider.style.height = (maxH + 80) + 'px';
+    }
+  }
+
   function updateSwfSlider() {
     if (!swfTrack) return;
     const lang = currentLang === 'en' ? 'en' : 'id';
-    const isMobile = window.innerWidth < 768;
-    const spacing = isMobile ? 160 : 340;
-    const baseY = 250;
+    const vw = window.innerWidth;
+    const isMobile = vw < 768;
+    const isTablet = vw >= 768 && vw < 1024;
+    const spacing = isMobile
+      ? Math.min(132, Math.max(106, Math.round(vw * 0.34)))
+      : isTablet
+        ? Math.min(300, Math.max(245, Math.round(vw * 0.32)))
+        : 340;
+    const baseY = isMobile ? 68 : 250;
 
     const slides = swfTrack.querySelectorAll('.swf-testi-slide');
     slides.forEach((slide, index) => {
@@ -857,16 +879,16 @@ document.addEventListener('DOMContentLoaded', function () {
         zIndex = 50;
         opacity = 1;
       } else if (Math.abs(offset) === 1) {
-        y = isMobile ? baseY - 80 : baseY - 120;
-        scale = isMobile ? 0.6 : 0.95;
+        y = isMobile ? 2 : baseY - 120;
+        scale = isMobile ? 0.92 : (isTablet ? 0.85 : 0.95);
         zIndex = 40;
-        opacity = 0.9;
+        opacity = 0.92;
       } else if (Math.abs(offset) === 2) {
         y = baseY - 200;
         scale = 0.75;
         zIndex = 30;
-        opacity = isMobile ? 0 : 0.7;
-        if (isMobile) pointerEvents = 'none';
+        opacity = (isMobile || isTablet) ? 0 : 0.7;
+        if (isMobile || isTablet) pointerEvents = 'none';
       } else {
         xExpr = `calc(-50% + ${offset > 0 ? 1500 : -1500}px)`;
         y = baseY - 300;
@@ -887,6 +909,8 @@ document.addEventListener('DOMContentLoaded', function () {
         quoteEl.textContent = lang === 'en' && item.textEn ? item.textEn : item.text;
       }
     });
+
+    syncSwfMobileHeight();
   }
 
   function handleSwfNext() {
@@ -948,6 +972,8 @@ document.addEventListener('DOMContentLoaded', function () {
   window.addEventListener('resize', function () {
     updateSwfSlider();
   });
+
+  window.addEventListener('load', syncSwfMobileHeight);
 
   startSwfAutoSlide();
 
