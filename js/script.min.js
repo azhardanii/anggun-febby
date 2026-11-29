@@ -128,6 +128,8 @@ document.addEventListener('DOMContentLoaded', function () {
       bundle_eyebrow: 'COACHING WFA',
       bundle_title: 'Program <em>Coaching WFA</em>',
       bundle_lead: 'Pilih kelas online paket terlengkap, mentoring private 1-on-1 via Zoom, atau kelas tatap muka eksklusif bersama tim Sekolah WFA.',
+      coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1.288+</span>',
+      coaching_proof_label: 'Teman Belajar yang<br>Telah Bergabung',
       coaching_btn: 'Daftar Coaching →',
 
       testi_eyebrow: 'KATA MEREKA',
@@ -266,7 +268,7 @@ document.addEventListener('DOMContentLoaded', function () {
       path_3_btn: 'Explore Database',
 
       free_intro_title: 'Want to Earn Income from <em>Digital Products?</em>',
-      free_intro_desc: 'You can earn daily passive income this way.<br class="hero-br-desktop"> Create once, then sell over and over again.',
+      free_intro_desc: 'You don’t have to work in an office to start making money. Learn how to create and sell digital products that can become a reliable source of passive income. Create once, sell over and over again.',
       free_intro_cta: 'Start Here',
       free_badge: '🎁 Free · Pay What You Want',
       free_title: 'Getting Started with WFA<br>via <span><em>Digital Products</em></span> on Lynk',
@@ -299,6 +301,8 @@ document.addEventListener('DOMContentLoaded', function () {
       bundle_eyebrow: 'WFA COACHING',
       bundle_title: 'WFA <em>Coaching Programs</em>',
       bundle_lead: 'Choose from our complete online bundle class, private 1-on-1 Zoom mentoring, or exclusive offline workshops with Sekolah WFA.',
+      coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1,288+</span>',
+      coaching_proof_label: 'Fellow Learners Who<br>Have Joined',
       coaching_btn: 'Join Coaching →',
 
       testi_eyebrow: 'TESTIMONIALS',
