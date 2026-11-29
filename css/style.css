@@ -655,13 +655,22 @@ video {
   font-family: var(--font-sans);
   font-size: clamp(13px, 0.9vw, 14.5px);
   color: var(--green);
-  max-width: min(39vw, 570px);
+  max-width: min(44vw, 640px);
   margin-bottom: 28px;
-  line-height: 1.5;
+  line-height: 1.55;
   font-weight: 400;
   letter-spacing: -0.01em;
   text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
-  text-wrap: pretty;
+}
+
+.hero-br-desktop {
+  display: inline;
+}
+
+@media (max-width: 900px) {
+  .hero-br-desktop {
+    display: none;
+  }
 }
 
 .hero-sub strong {

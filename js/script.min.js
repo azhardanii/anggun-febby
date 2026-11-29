@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
       hero_title: 'Work Anywhere.<br><em class="travel-brush">Travel</em> Everywhere.',
-      hero_sub: '<strong style="font-size:22px">Hai aku Anggun.</strong> Digital nomad yang <strong>kerjanya sambil keliling dunia</strong>. Aku bantu kamu membangun <strong>penghasilan</strong> dari dunia digital dan menemukan opportunity dari luar negeri, supaya kamu bebas traveling dan <strong>kerja dari mana saja</strong>.',
+      hero_sub: '<strong style="font-size:22px">Hai aku Anggun,</strong> seorang digital nomad yang bekerja sambil keliling dunia.<br class="hero-br-desktop"> Aku berbagi cara membangun penghasilan dari dunia digital<br class="hero-br-desktop"> dan menemukan peluang global agar kamu juga bisa bekerja dari mana saja.',
       hero_cta_primary: 'Jelajahi Peluang WFA',
       hero_cta_secondary: 'Mulai Coaching',
       hero_scroll: 'Scroll ke bawah',
@@ -234,7 +234,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
       hero_title: 'Work Anywhere.<br><em class="travel-brush">Travel</em> Everywhere.',
-      hero_sub: `<strong style="font-size:22px">Hi I'm Anggun.</strong> A digital nomad <strong>working from anywhere</strong>. I help you build <strong>income</strong> in the digital space and discover overseas opportunities, so you are free to travel and <strong>work from anywhere</strong>.`,
+      hero_sub: `<strong style="font-size:22px">Hi I'm Anggun,</strong> a digital nomad working while traveling the world.<br class="hero-br-desktop"> I share how to build income in the digital world<br class="hero-br-desktop"> and discover global opportunities so you can work from anywhere too.`,
       hero_cta_primary: 'Explore WFA Opportunities',
       hero_cta_secondary: 'Start Coaching',
       hero_scroll: 'Scroll down',
