@@ -1215,7 +1215,22 @@ video {
 }
 
 .pathway-card:nth-child(2) {
-  background: linear-gradient(120deg, var(--lime), var(--sun));
+  background: var(--sun);
+  border-color: rgba(255, 255, 255, 0.72);
+  border-bottom-color: rgba(27, 94, 43, 0.22);
+}
+
+.pathway-card:nth-child(2) .pathway-link {
+  background: var(--green);
+  color: #FFFFFF;
+  border-color: var(--green);
+  box-shadow: 0 8px 20px -4px rgba(27, 94, 43, 0.30);
+}
+
+.pathway-card:nth-child(2) .pathway-link:hover {
+  background: var(--deep);
+  color: #FFFFFF;
+  border-color: var(--deep);
 }
 
 .pathway-card:nth-child(3) {
@@ -1273,10 +1288,17 @@ video {
   flex: 0 0 auto;
 }
 
+.pathway-badge-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 2px;
+}
+
 .pathway-float-icon {
   position: relative;
   z-index: 2;
-  margin: 0 0 2px;
+  margin: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1288,6 +1310,29 @@ video {
   box-shadow: 0 6px 16px rgba(20, 50, 25, 0.14);
   font-size: 16px;
   line-height: 1;
+  flex-shrink: 0;
+}
+
+.pathway-badge-text {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  line-height: 1.1;
+}
+
+.pathway-card:nth-child(1) .pathway-badge-text {
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  color: #FFFFFF;
+}
+
+.pathway-card:nth-child(2) .pathway-badge-text {
+  background: rgba(27, 94, 43, 0.12);
+  border: 1px solid rgba(27, 94, 43, 0.24);
+  color: var(--deep);
 }
 
 .pathway-card h3 {
@@ -2255,8 +2300,9 @@ video {
 
 .bundles-head-row {
   display: grid;
-  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  grid-template-columns: minmax(0, 1.15fr) auto;
   align-items: center;
+  justify-content: space-between;
   gap: clamp(28px, 4.5vw, 64px);
   margin-bottom: 44px;
 }
@@ -2264,7 +2310,8 @@ video {
 .coaching-proof-widget {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: flex-end;
+  justify-self: end;
   gap: 10px;
   min-width: 0;
 }
@@ -2272,6 +2319,7 @@ video {
 .coaching-proof-avatars {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
 }
 
 .coaching-proof-avatars img {
@@ -2279,9 +2327,6 @@ video {
   height: 60px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2.5px solid var(--deep);
-  box-shadow: 0 0 0 2.5px rgba(255, 255, 255, 0.94), 0 8px 18px rgba(20, 50, 25, 0.16);
-  background: #FFFFFF;
   margin-left: -12px;
   position: relative;
   flex-shrink: 0;
@@ -2294,6 +2339,7 @@ video {
 .coaching-proof-stat-row {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 12px;
 }
 
@@ -4697,7 +4743,17 @@ video {
   }
 
   .bundles-head {
-    order: -1;
+    order: 0;
+  }
+
+  .coaching-proof-widget {
+    align-items: flex-start;
+    justify-self: start;
+  }
+
+  .coaching-proof-avatars,
+  .coaching-proof-stat-row {
+    justify-content: flex-start;
   }
 
   .remote-hub-visual {
@@ -5109,15 +5165,12 @@ video {
   }
 
   .bundles-head {
-    order: -1;
     margin-bottom: 0;
   }
 
   .coaching-proof-avatars img {
     width: 48px;
     height: 48px;
-    border-width: 2px;
-    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.94), 0 6px 14px rgba(20, 50, 25, 0.14);
     margin-left: -10px;
   }
 
