@@ -3009,14 +3009,10 @@ video {
 
 .travel-hashtag-highlight {
   display: inline-block;
-  margin-top: 8px;
+  margin-top: 6px;
   font-weight: 800;
+  font-size: 16px;
   color: var(--deep);
-  background: linear-gradient(135deg, rgba(247, 216, 74, 0.78) 0%, rgba(207, 229, 107, 0.62) 100%);
-  border: 1px solid rgba(46, 125, 63, 0.22);
-  padding: 4px 12px;
-  border-radius: 999px;
-  box-shadow: 0 4px 12px rgba(247, 216, 74, 0.28);
 }
 
 .travel-hero-btn,
