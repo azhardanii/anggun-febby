@@ -779,10 +779,24 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function buildSwfSlides() {
     if (!swfTrack) return;
+
+    // Eagerly preload & decode all testimonial images so auto-sliding never flashes blank
+    TESTIMONIALS.forEach((item) => {
+      [item.image, item.avatar].forEach((src) => {
+        const preImg = new Image();
+        preImg.src = src;
+        if (typeof preImg.decode === 'function') {
+          preImg.decode().catch(() => {});
+        }
+      });
+    });
+
     swfTrack.innerHTML = TESTIMONIALS.map((item, index) => `
       <div class="swf-testi-slide" data-index="${index}">
         <div class="swf-slide-active">
-          <img class="swf-profile-img" src="${item.image}" alt="Testimonial ${escapeHtml(item.name)}" width="500" height="750" loading="lazy">
+          <div class="swf-profile-stage">
+            <img class="swf-profile-img" src="${item.image}" alt="Testimonial ${escapeHtml(item.name)}" width="500" height="750" loading="eager" decoding="sync">
+          </div>
           <div class="swf-quote-box">
             <h3>${escapeHtml(item.name)}</h3>
             <p class="swf-quote-text"></p>
@@ -791,7 +805,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <div class="swf-slide-inactive">
           <div class="swf-avatar-ring">
             <div class="swf-avatar-inner">
-              <img src="${item.avatar}" alt="${escapeHtml(item.name)}" loading="lazy">
+              <img src="${item.avatar}" alt="${escapeHtml(item.name)}" loading="eager" decoding="async">
             </div>
           </div>
           <div class="swf-name-pill">${escapeHtml(item.name)}</div>
@@ -886,7 +900,7 @@ document.addEventListener('DOMContentLoaded', function () {
   function startSwfAutoSlide() {
     stopSwfAutoSlide();
     if (swfIsPaused || !swfTrack) return;
-    swfIntervalId = setInterval(handleSwfNext, 2500);
+    swfIntervalId = setInterval(handleSwfNext, 1500);
   }
 
   function stopSwfAutoSlide() {
