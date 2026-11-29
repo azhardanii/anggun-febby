@@ -128,14 +128,14 @@ document.addEventListener('DOMContentLoaded', function () {
       add_to_cart: 'Dapatkan Akses →',
 
       bundle_eyebrow: 'COACHING WFA',
-      bundle_title: 'Program <em>Coaching WFA</em>',
-      bundle_lead: 'Pilih kelas online paket terlengkap, mentoring private 1-on-1 via Zoom, atau kelas tatap muka eksklusif bersama tim Sekolah WFA.',
+      bundle_title: 'Ingin Mulai, tapi Masih Bingung <em>Harus dari Mana?</em>',
+      bundle_lead: 'Mari susun langkahmu bersamaku. Lewat coaching langsung, aku akan mendampingimu memahami content creation, produk digital, dan peluang kerja remote, dirancang sesuai tujuanmu.',
       coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1.288+</span>',
       coaching_proof_label: 'Teman Belajar yang<br>Telah Bergabung',
       coaching_btn: 'Daftar Coaching →',
 
       testi_eyebrow: 'KATA MEREKA',
-      testi_heading_swf: 'Teman belajar di Sekolah WFA yang berhasil memulai dan <br class="swf-br-desktop">berpenghasilan <em>dari mana aja</em> dengan sistem yang telah mereka pelajari.',
+      testi_heading_swf: 'Cerita Nyata <em>Dari Mereka</em>',
       testi_stat: '★ 4.9/5 dari 1.000+ Alumni',
       testi_title: 'Cerita Nyata Dari Mereka',
       testi_sub: 'Cerita nyata dari teman-teman alumni Sekolah WFA yang sekarang bisa kerja dan berpenghasilan dari mana aja.',
@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_less: 'Tampilkan Lebih Sedikit',
 
       travel_title: 'Let\'s Travel<br><em>Together!</em>',
-      travel_lead: 'Jelajahi dunia, temukan pengalaman baru, dan ciptakan cerita seru <strong>bersama komunitas travelers</strong> yang punya visi yang sama.',
+      travel_lead: 'Biar hidup nggak cuma soal kerja, yuk ambil jeda, ciptakan cerita, dan jelajahi dunia bareng aku.<br><strong class="travel-hashtag-highlight">Bersama #BisaKelilingDunia</strong>',
       trips_title: 'Trip <em>Selanjutnya</em>',
       trips_sub: 'Siap untuk petualangan berikutnya? Yuk, jalan bareng!',
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
@@ -303,14 +303,14 @@ document.addEventListener('DOMContentLoaded', function () {
       add_to_cart: 'Get Access →',
 
       bundle_eyebrow: 'WFA COACHING',
-      bundle_title: 'WFA <em>Coaching Programs</em>',
-      bundle_lead: 'Choose from our complete online bundle class, private 1-on-1 Zoom mentoring, or exclusive offline workshops with Sekolah WFA.',
+      bundle_title: 'Want to Start, but Still Unsure <em>Where to Begin?</em>',
+      bundle_lead: 'Let’s map out your next steps together. Through live coaching, I will guide you through content creation, digital products, and remote work opportunities, tailored to your goals.',
       coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1,288+</span>',
       coaching_proof_label: 'Fellow Learners Who<br>Have Joined',
       coaching_btn: 'Join Coaching →',
 
       testi_eyebrow: 'TESTIMONIALS',
-      testi_heading_swf: 'Friends who learned at Sekolah WFA and successfully started <br class="swf-br-desktop">earning <em>from anywhere</em> using the systems they mastered.',
+      testi_heading_swf: 'Real Stories <em>From Them</em>',
       testi_stat: '★ 4.9/5 from 1,000+ Alumni',
       testi_title: 'Real Stories From Them',
       testi_sub: 'Real stories from Sekolah WFA alumni who now work and earn from anywhere.',
@@ -322,7 +322,7 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_less: 'Show Top 3 Featured Stories',
 
       travel_title: 'Let\'s Travel<br><em>Together!</em>',
-      travel_lead: 'Explore the world, discover new experiences, and create unforgettable stories <strong>with a community of like-minded travelers</strong>.',
+      travel_lead: 'So life isn’t just about work, take a pause, create stories, and explore the world with me.<br><strong class="travel-hashtag-highlight">Together #BisaKelilingDunia</strong>',
       trips_title: 'Upcoming <em>Trips</em>',
       trips_sub: 'Ready for your next adventure? Let\'s travel together!',
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
