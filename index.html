@@ -433,36 +433,45 @@
       </section>
 
       <!-- ================================================================
-           SECTION 4: TESTIMONI (14 CERITA NYATA ALUMNI SEKOLAH WFA)
+           SECTION 4: TESTIMONI (PORTED FROM SEKOLAHWFA - CURVED SMILE CAROUSEL)
            ================================================================ -->
-      <section class="section reviews-section" id="reviews">
-        <div class="wrap">
-          <div class="reviews-head reveal-up">
-            <div class="reviews-eyebrow-row">
-              <span class="section-pill" data-i18n="testi_eyebrow">KATA MEREKA</span>
-              <span class="testi-stat-pill" data-i18n="testi_stat">★ 4.9/5 dari 1.000+ Alumni</span>
-            </div>
-            <h2 class="section-heading" data-i18n="testi_title">Cerita Nyata Dari Mereka</h2>
-            <p class="section-lead" data-i18n="testi_sub">Cerita nyata dari 14 teman alumni Sekolah WFA yang sekarang
-              bisa kerja dan berpenghasilan dari mana aja.</p>
+      <section class="swf-testi-section" id="reviews">
+        <div class="swf-testi-glow" aria-hidden="true"></div>
+        <div class="swf-testi-valley" aria-hidden="true">
+          <svg viewBox="0 0 1440 700" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="valleyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#26D7C4" />
+                <stop offset="100%" stop-color="#ffffff" />
+              </linearGradient>
+            </defs>
+            <path d="M0,0 Q720,350 1440,0 L1440,700 L0,700 Z" fill="url(#valleyGradient)" fill-opacity="0.5" />
+          </svg>
+        </div>
 
-            <div class="testi-filter-bar" id="testi-filter-bar">
-              <button type="button" class="testi-filter-pill active" data-testi-filter="all" data-i18n="testi_filter_all">Semua Cerita (14)</button>
-              <button type="button" class="testi-filter-pill" data-testi-filter="nomad" data-i18n="testi_filter_nomad">✈️ Nomad dan Traveling (5)</button>
-              <button type="button" class="testi-filter-pill" data-testi-filter="creator" data-i18n="testi_filter_creator">💼 Creator dan Bisnis (4)</button>
-              <button type="button" class="testi-filter-pill" data-testi-filter="beginner" data-i18n="testi_filter_beginner">🌱 Pemula dan Transisi (5)</button>
-            </div>
-          </div>
+        <div class="swf-testi-head">
+          <h2 class="swf-testi-heading" data-i18n="testi_heading_swf">
+            Teman belajar di Sekolah WFA yang berhasil memulai dan <br class="swf-br-desktop">
+            berpenghasilan dari mana aja dengan sistem yang telah mereka pelajari.
+          </h2>
+        </div>
 
-          <!-- Featured 3 Testimonial cards by default; expands to all 14 on click -->
-          <div class="testi-masonry is-collapsed" id="testi-grid"></div>
+        <div class="swf-testi-slider" id="swf-testi-slider">
+          <button type="button" class="swf-testi-nav swf-testi-prev" id="swf-testi-prev" aria-label="Testimoni Sebelumnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m12 19-7-7 7-7" />
+              <path d="M19 12H5" />
+            </svg>
+          </button>
 
-          <div class="testi-more-wrap" id="testi-more-wrap">
-            <button type="button" class="btn testi-more-btn" id="testi-more-btn" aria-expanded="false">
-              <span class="testi-more-label">Lihat Lebih Banyak Testimoni (+11 Cerita)</span>
-              <span class="testi-more-icon" aria-hidden="true">✦</span>
-            </button>
-          </div>
+          <button type="button" class="swf-testi-nav swf-testi-next" id="swf-testi-next" aria-label="Testimoni Berikutnya">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+
+          <div class="swf-testi-track" id="swf-testi-track"></div>
         </div>
       </section>
 

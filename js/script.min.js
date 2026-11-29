@@ -128,6 +128,7 @@ document.addEventListener('DOMContentLoaded', function () {
       coaching_btn: 'Daftar Coaching →',
 
       testi_eyebrow: 'KATA MEREKA',
+      testi_heading_swf: 'Teman belajar di Sekolah WFA yang berhasil memulai dan <br class="swf-br-desktop">berpenghasilan dari mana aja dengan sistem yang telah mereka pelajari.',
       testi_stat: '★ 4.9/5 dari 1.000+ Alumni',
       testi_title: 'Cerita Nyata Dari Mereka',
       testi_sub: 'Cerita nyata dari teman-teman alumni Sekolah WFA yang sekarang bisa kerja dan berpenghasilan dari mana aja.',
@@ -293,6 +294,7 @@ document.addEventListener('DOMContentLoaded', function () {
       coaching_btn: 'Join Coaching →',
 
       testi_eyebrow: 'TESTIMONIALS',
+      testi_heading_swf: 'Friends who learned at Sekolah WFA and successfully started <br class="swf-br-desktop">earning from anywhere using the systems they mastered.',
       testi_stat: '★ 4.9/5 from 1,000+ Alumni',
       testi_title: 'Real Stories From Them',
       testi_sub: 'Real stories from Sekolah WFA alumni who now work and earn from anywhere.',
@@ -624,330 +626,314 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // ==========================================================================
-  // 4. TESTIMONIALS (ALUMNI SEKOLAH WFA - 14 CERITA LENGKAP dan FILTERABLE)
+  // 4. TESTIMONIALS (PORTED FROM SEKOLAHWFA - CURVED SMILE CAROUSEL, 2.5S AUTO)
   // ==========================================================================
   const TESTIMONIALS = [
     {
       id: 1,
       name: 'Ibun Aif',
       handle: '@aifarifah',
-      category: 'creator',
-      role: 'Content Creator',
-      badge: 'Monetisasi Konten',
-      badgeEn: 'Content Monetization',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-aif.webp',
-      text: 'Duh gimana ya, seneng banget rasanya. Dulu tuh aku cuma bisa bikin konten, tapi gak ngerti gimana cara monetize dengan bener. Nah Sekolah WFA ini ngajarin semua hal itu, dari strategi, eksekusi, sampe cara dapetin penghasilan dari mana aja. Dan yang paling aku suka, mereka ngajarin dengan cara yang fun, gak boring. Mentor-mentornya juga asik, bisa diajak diskusi kapan aja. Pokoknya materinya daging semua deh!',
+      avatar: 'assets/testi/avatar-aif.webp',
+      image: 'assets/testi/profileig-aif.webp',
+      text: "Duh gimana ya, seneng banget rasanya. Dulu tuh aku cuma bisa bikin konten, tapi gak ngerti gimana cara monetize dengan bener. Nah Sekolah WFA ini ngajarin semua hal itu—dari strategi, eksekusi, sampe cara dapetin penghasilan dari mana aja. Dan yang paling aku suka, mereka ngajarin dengan cara yang fun, gak boring. Mentor-mentornya juga asik, bisa diajak diskusi kapan aja. Pokoknya materinya daging semua deh!",
       textEn: 'I feel so grateful! I used to only know how to make content without knowing how to properly monetize it. Sekolah WFA taught me everything from strategy and execution to earning income from anywhere. Best of all, the lessons are super fun, never boring, and the mentors are always approachable!'
     },
     {
       id: 2,
-      name: 'Kadafi Devayana',
-      handle: '@kadafidevayana',
-      category: 'creator',
-      role: 'Personal Branding Strategist',
-      badge: 'Strategic dan Proven',
-      badgeEn: 'Strategic and Proven',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-kadafi.webp',
-      text: 'Sebagai seseorang yang udah berkecimpung di dunia personal branding cukup lama, aku bisa bilang Sekolah WFA punya kurikulum yang terstruktur. Mereka ngerti betul ekosistem digital yang sebenarnya. Bukan janji-janji muluk yang ngga masuk akal. Approach-nya strategic, actionable, dan yang paling penting, proven! Aku personally recommend untuk profesional yang ingin serius di bidang digital.',
-      textEn: 'Having worked in personal branding for quite a while, I can say Sekolah WFA has a genuinely structured curriculum. They truly understand the digital ecosystem without empty hype. The approach is strategic, actionable, and proven. I personally recommend it for professionals serious about building in the digital space.'
+      name: 'Raden Anggie',
+      handle: '@radengie',
+      avatar: 'assets/testi/avatar-anggie.webp',
+      image: 'assets/testi/profileig-anggie.webp',
+      text: "Awalnya sih agak ragu ya, namanya juga modal nekat, apalagi sebelumnya aku pernah ikut kelas gini zonkk banget! Tapi pas udah masuk, wahhh ternyata beneran berkualitas. Sistemnya rapi, step by step jelas. Dan yang bikin kaget, dalam waktu sebulan aja aku udah dapet 10 juta pertama ku! Gak nyangka secepatnya itu. Sekarang income aku lebih stabil, dan yang paling penting, aku happy karena bisa atur waktu sendiri. Thank God mempertemukan ku dengan Sekolah WFA!",
+      textEn: 'I was skeptical at first after disappointing classes elsewhere, but the step-by-step system here was genuinely high quality. To my surprise, within just one month I hit my first 10 million IDR milestone and now have flexible control over my own schedule!'
     },
     {
       id: 3,
       name: 'Asran Shady',
       handle: '@gashady',
-      category: 'nomad',
-      role: 'Jurnalis dan Mobile Worker',
-      roleEn: 'Journalist and Mobile Worker',
-      badge: 'Fleksibilitas Kerja',
-      badgeEn: 'Work Flexibility',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-asran.webp',
-      text: 'Sebagai orang yang pekerjaannya mobile, saya butuh skill yang bisa mendukung fleksibilitas itu. Sekolah WFA memberikan perspektif baru tentang bagaimana saya bisa diversifikasi pekerjaan tanpa meninggalkan passion saya di dunia jurnalistik. Kurikulumnya applicable, dan saya bisa langsung praktek. Kalau ditanya worth it atau tidak, jawabannya absolutely worth it.',
+      avatar: 'assets/testi/avatar-asran.webp',
+      image: 'assets/testi/profileig-asran.webp',
+      text: "Sebagai orang yang pekerjaannya mobile, saya butuh skill yang bisa mendukung fleksibilitas itu. Sekolah WFA memberikan perspektif baru tentang bagaimana saya bisa diversifikasi pekerjaan tanpa meninggalkan passion saya di dunia jurnalistik. Kurikulumnya applicable, dan saya bisa langsung praktek. Kalau ditanya worth it atau tidak, jawabannya absolutely worth it.",
       textEn: 'Working on the move means I need skills that support true flexibility. Sekolah WFA gave me a fresh perspective on diversifying my income without leaving my passion for journalism. Everything is practical and immediately actionable, absolutely worth it.'
     },
     {
       id: 4,
       name: 'Clara',
       handle: '@ceritadigitalclara',
-      category: 'beginner',
-      role: 'Digital Newbie to Action',
-      badge: 'Lepas Mental Block',
-      badgeEn: 'Broke Mental Block',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-clara.webp',
-      text: 'Guys, jujur sebenernya aku tuh udah mulai nyemplung, tapi sempet stuck dan ragu banget buat lanjut karena ngerasa super newbie di dunia digital. Tapi untungnya setelah belajar di Sekolah WFA, akar permasalahanku bener-bener dibedah tuntas! Akhirnya aku bisa lepas dari mental block, dan sekarang malah jadi makin pede buat action. Ternyata kuncinya bukan cuma di skill, tapi di pola pikir yang bener. Thanks banget ilmunya!',
+      avatar: 'assets/testi/avatar-clara.webp',
+      image: 'assets/testi/profileig-clara.webp',
+      text: "Guys, jujur sebenernya aku tuh udah mulai nyemplung, tapi sempet stuck dan ragu banget buat lanjut karena ngerasa super newbie di dunia digital. Tapi untungnya setelah belajar di Sekolah WFA, akar permasalahanku bener-bener dibedah tuntas! Akhirnya aku bisa lepas dari mental block, dan sekarang malah jadi makin pede buat action. Ternyata kuncinya bukan cuma di skill, tapi di pola pikir yang bener. Thanks banget ilmunya!",
       textEn: 'Honestly, I had tried jumping in before but felt stuck and full of doubt as a total beginner. After learning at Sekolah WFA, every root issue was unpacked clearly. I finally broke through my mental block and feel confident taking action now!'
     },
     {
       id: 5,
-      name: 'Amanda Mindiw',
-      handle: '@amanddanf',
-      category: 'nomad',
-      role: 'Ex-Agency Nomad',
-      badge: 'Bebas dari Kantor',
-      badgeEn: 'Location Free',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-mindiw.webp',
-      text: 'Okay so. Aku kan udah kerja di beberapa agency, handle brand-brand gede juga. Kirain udah expert lah ya. Tapi pas ikut Sekolah WFA, Aku nyadar masih banyak yang bisa di-improve. Mereka tuh ngasih framework yang bikin kerjaan aku jauh lebih efisien. Plus, sekarang aku udah gak perlu stuck di kantor. Bisa kerja dari coffee shop, dari rumah, bahkan dari luar kota. Best decision ever sih ini.',
-      textEn: 'After working at several agencies handling big brands, I thought I already knew it all. Joining Sekolah WFA showed me how much more efficient my workflow could be. Now I am no longer stuck in an office, and I can work from cafes, home, or out of town. Best decision ever!'
+      name: 'David Lo',
+      handle: '@davidlo.fit',
+      avatar: 'assets/testi/avatar-david.webp',
+      image: 'assets/testi/profileig-david.webp',
+      text: "Gue udah coba berbagai course online, tapi Sekolah WFA beda level sih. Mereka tuh praktis banget, langsung to the point. Gak pake basa-basi teori yang bikin ngantuk. Sekarang gue bisa dapetin income dari mana aja, meanwhile gue lagi workout di gym manapun yang gue mau. Life's good, man.",
+      textEn: 'I have tried many online courses, and Sekolah WFA is on another level, straight to the point without dry theory. Now I earn income from anywhere while keeping my training routine wherever I go.'
     },
     {
       id: 6,
       name: 'Dimas Ramadhan',
       handle: '@dimasramadhan',
-      category: 'nomad',
-      role: 'Travel Creator',
-      badge: 'Travel Creator Sistem',
-      badgeEn: 'Creator Systems',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-dimas.webp',
-      text: 'Jadi ceritanya gue kan udah lama banget jadi travel creator ya. Kira-kira udah ngerti semua lah. Eh pas ikut Sekolah WFA, ternyata banyak banget yang masih missing. Especially soal sistemnya. Mereka ngajarin hal-hal yang gak pernah kepikiran sama gue sebelumnya. Dan yang gue suka, kak Anggun itu humble, gak sok tau. Pokoknya recommended deh kalau lo serius.',
+      avatar: 'assets/testi/avatar-dimas.webp',
+      image: 'assets/testi/profileig-dimas.webp',
+      text: "Jadi ceritanya gue kan udah lama banget jadi travel creator ya. Kira-kira udah ngerti semua lah. Eh pas ikut Sekolah WFA, ternyata banyak banget yang masih missing. Especially soal sistemnya. Mereka ngajarin hal-hal yang gak pernah kepikiran sama gue sebelumnya. Dan yang gue suka, kak Anggun itu humble, gak sok tau. Pokoknya recommended deh kalau lo serius.",
       textEn: 'Even after years as a travel creator, joining Sekolah WFA revealed how many systems I was still missing. They teach frameworks I had never thought of before, and Anggun is genuinely humble and down to earth. Highly recommended if you are serious.'
     },
     {
       id: 7,
-      name: 'Mia Aulia',
-      handle: '@miaauliaa.p',
-      category: 'nomad',
-      role: 'WFA Enthusiast',
-      badge: 'Networking Komunitas',
-      badgeEn: 'Community Network',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-mia.webp',
-      text: 'Komunitasnya aktif banget. Gak cuma belajar materinya doang, tapi juga bisa networking sama temen-temen se-visi dari berbagai macam background berbeda-beda yang kerjanya WFA, jadi ngebuka peluang kolaborasi yang aku butuhin banget selama ini.',
-      textEn: 'The community is super active! Beyond the learning materials, you get to network with like-minded remote workers from all kinds of backgrounds, opening up real collaboration opportunities.'
+      name: 'Sherly Fanny',
+      handle: '@fannykondoh',
+      avatar: 'assets/testi/avatar-fanny.webp',
+      image: 'assets/testi/profileig-fanny.webp',
+      text: "Pas gue lagi masa-masa berat dulu, gue sadar banget pentingnya punya kerjaan yang fleksibel. Dan WFA ini literally ngasih semua yang gue butuhin. Dari mulai skill sampai support system-nya. Gue nangis beberapa kali lho waktu belajar, bukan karena susah, tapi karena grateful aja akhirnya nemu tempat yang bener-bener understand our needs as digital workers.",
+      textEn: 'During a tough season in my life, having flexible remote work meant everything. Sekolah WFA gave me both the practical skills and an incredible support system that truly understands digital workers.'
     },
     {
       id: 8,
       name: 'Fuad Rizal',
       handle: '@fuadekspor',
-      category: 'creator',
-      role: 'Praktisi Bisnis Ekspor',
-      roleEn: 'Export Business Practitioner',
-      badge: 'Digitalisasi Bisnis',
-      badgeEn: 'Business Digitalization',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-fuad.webp',
-      text: 'Kak, saya jujur ya. Awalnya mikir, lah ini kok kayak kursus-kursus online pada umumnya. Tapi ternyata beda jauh. Mereka tuh detail banget ngajarinnya, dan bisa disesuaikan sama industri kita. Saya kan di bidang ekspor, tradisional banget. Eh mereka bisa breakdown gimana cara digitalisasinya. Mantap pokoknya. Sekarang kerjaan saya jauh lebih ringan, bisnis makin lancar.',
+      avatar: 'assets/testi/avatar-fuad.webp',
+      image: 'assets/testi/profileig-fuad.webp',
+      text: "Kak, saya jujur ya. Awalnya mikir, lah ini kok kayak kursus-kursus online pada umumnya. Tapi ternyata beda jauh. Mereka tuh detail banget ngajarinnya, dan bisa disesuaikan sama industri kita. Saya kan di bidang ekspor, tradisional banget. Eh mereka bisa breakdown gimana cara digitalisasinya. Mantap pokoknya. Sekarang kerjaan saya jauh lebih ringan, bisnis makin lancar.",
       textEn: 'To be honest, I first thought it would be like any typical online course, but it was completely different. Coming from the traditional export industry, they broke down exactly how to digitalize my business. Now my workflow is lighter and smoother.'
     },
     {
       id: 9,
       name: 'Hana Puji',
       handle: '@hana.ph',
-      category: 'nomad',
-      role: 'Nomad in Istanbul',
-      badge: 'Living in Istanbul',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-hana.webp',
+      avatar: 'assets/testi/avatar-hana.webp',
+      image: 'assets/testi/profileig-hana.webp',
       text: "Gue tuh dari dulu pengen banget bisa kerja sambil traveling gitu kan. Nah, Sekolah WFA ini jawaban banget sih buat mimpi gue. Mereka ngajarin everything you need to know dari nol sampai bisa profit. Dan gak cuma ngajarin doang, tapi juga kasih insight tentang lifestyle-nya gimana. Now I'm living in Istanbul, working with clients from Indonesia, dan hidup gue so much better. Literally living the dream!",
       textEn: 'I always dreamed of working while traveling, and Sekolah WFA made that possible, teaching everything from zero to profitable plus the real nomad lifestyle. Now I live in Istanbul working with clients remotely. Literally living the dream!'
     },
     {
       id: 10,
-      name: 'Raden Anggie',
-      handle: '@radengie',
-      category: 'beginner',
-      role: 'WFA Freelancer',
-      badge: '10 Juta Pertama/Bulan',
-      badgeEn: 'First 10M IDR/Month',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-anggie.webp',
-      text: 'Awalnya sih agak ragu ya, namanya juga modal nekat, apalagi sebelumnya aku pernah ikut kelas gini zonkk banget! Tapi pas udah masuk, wahhh ternyata beneran berkualitas. Sistemnya rapi, step by step jelas. Dan yang bikin kaget, dalam waktu sebulan aja aku udah dapet 10 juta pertama ku! Gak nyangka secepatnya itu. Sekarang income aku lebih stabil, dan yang paling penting, aku happy karena bisa atur waktu sendiri. Thank God mempertemukan ku dengan Sekolah WFA!',
-      textEn: 'I was skeptical at first after disappointing classes elsewhere, but the step-by-step system here was genuinely high quality. To my surprise, within just one month I hit my first 10 million IDR milestone and now have flexible control over my own schedule!'
+      name: 'Kadafi Devayana',
+      handle: '@kadafidevayana',
+      avatar: 'assets/testi/avatar-kadafi.webp',
+      image: 'assets/testi/profileig-kadafi.webp',
+      text: "Sebagai seseorang yang udah berkecimpung di dunia personal branding cukup lama, aku bisa bilang Sekolah WFA punya kurikulum yang terstruktur. Mereka ngerti betul ekosistem digital yang sebenarnya. Bukan janji-janji muluk yang ngga masuk akal. Approach-nya strategic, actionable, dan yang paling penting, proven! Aku personally recommend untuk profesional yang ingin serius di bidang digital.",
+      textEn: 'Having worked in personal branding for quite a while, I can say Sekolah WFA has a genuinely structured curriculum. They truly understand the digital ecosystem without empty hype. The approach is strategic, actionable, and proven. I personally recommend it for professionals serious about building in the digital space.'
     },
     {
       id: 11,
-      name: 'Sherly Fanny',
-      handle: '@fannykondoh',
-      category: 'beginner',
-      role: 'Flexible Digital Worker',
-      badge: 'Support System Juara',
-      badgeEn: 'Amazing Support System',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-fanny.webp',
-      text: 'Pas gue lagi masa-masa berat dulu, gue sadar banget pentingnya punya kerjaan yang fleksibel. Dan WFA ini literally ngasih semua yang gue butuhin. Dari mulai skill sampai support system-nya. Gue nangis beberapa kali lho waktu belajar, bukan karena susah, tapi karena grateful aja akhirnya nemu tempat yang bener-bener understand our needs as digital workers.',
-      textEn: 'During a tough season in my life, having flexible remote work meant everything. Sekolah WFA gave me both the practical skills and an incredible support system that truly understands digital workers.'
+      name: 'Mia Aulia',
+      handle: '@miaauliaa.p',
+      avatar: 'assets/testi/avatar-mia.webp',
+      image: 'assets/testi/profileig-mia.webp',
+      text: "Komunitasnya aktif banget. Gak cuma belajar materinya doang, tapi juga bisa networking sama temen-temen se-visi dari berbagai macam background berbeda-beda yang kerjanya WFA, jadi ngebuka peluang kolaborasi yang aku butuhin banget selama ini.",
+      textEn: 'The community is super active! Beyond the learning materials, you get to network with like-minded remote workers from all kinds of backgrounds, opening up real collaboration opportunities.'
     },
     {
       id: 12,
-      name: 'David Lo',
-      handle: '@davidlo.fit',
-      category: 'nomad',
-      role: 'Fitness Coach dan Remote Worker',
-      roleEn: 'Fitness Coach and Remote Worker',
-      badge: 'Praktis dan To The Point',
-      badgeEn: 'Practical and Direct',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-david.webp',
-      text: "Gue udah coba berbagai course online, tapi Sekolah WFA beda level sih. Mereka tuh praktis banget, langsung to the point. Gak pake basa-basi teori yang bikin ngantuk. Sekarang gue bisa dapetin income dari mana aja, meanwhile gue lagi workout di gym manapun yang gue mau. Life's good, man.",
-      textEn: 'I have tried many online courses, and Sekolah WFA is on another level, straight to the point without dry theory. Now I earn income from anywhere while keeping my training routine wherever I go.'
+      name: 'Amanda Mindiw',
+      handle: '@amanddanf',
+      avatar: 'assets/testi/avatar-mindiw.webp',
+      image: 'assets/testi/profileig-mindiw.webp',
+      text: "Okay so. Aku kan udah kerja di beberapa agency, handle brand-brand gede juga. Kirain udah expert lah ya. Tapi pas ikut Sekolah WFA, Aku nyadar masih banyak yang bisa di-improve. Mereka tuh ngasih framework yang bikin kerjaan aku jauh lebih efisien. Plus, sekarang aku udah gak perlu stuck di kantor. Bisa kerja dari coffee shop, dari rumah, bahkan dari luar kota. Best decision ever sih ini.",
+      textEn: 'After working at several agencies handling big brands, I thought I already knew it all. Joining Sekolah WFA showed me how much more efficient my workflow could be. Now I am no longer stuck in an office, and I can work from cafes, home, or out of town. Best decision ever!'
     },
     {
       id: 13,
       name: 'Uci Afterhours',
       handle: '@digital.afterhours',
-      category: 'creator',
-      role: 'Educator dan Community Builder',
-      roleEn: 'Educator and Community Builder',
-      badge: 'Ramah Pemula',
-      badgeEn: 'Beginner Friendly',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-suci.webp',
-      text: 'Hai semuanya! Jadi aku tuh passionate banget soal empower perempuan di bidang digital. Dan Sekolah WFA ini align banget sama misi aku. Yang bikin seneng, mereka tuh gak elitist. Bahasa yang dipakai juga gampang dipahami, cocok banget buat pemula. Aku udah ajak temen-temen di komunitas aku, dan mereka pada excited semua. Thankful banget nemu tempat belajar yang supportive kayak gini!',
+      avatar: 'assets/testi/avatar-suci.webp',
+      image: 'assets/testi/profileig-suci.webp',
+      text: "Hai semuanya! Jadi aku tuh passionate banget soal empower perempuan di bidang digital. Dan Sekolah WFA ini align banget sama misi aku. Yang bikin seneng, mereka tuh gak elitist. Bahasa yang dipakai juga gampang dipahami, cocok banget buat pemula. Aku udah ajak temen-temen di komunitas aku, dan mereka pada excited semua. Thankful banget nemu tempat belajar yang supportive kayak gini!",
       textEn: 'I am passionate about empowering women in the digital space, and Sekolah WFA aligns so closely with that mission. Zero elitism, easy-to-follow language for beginners, and such a supportive community!'
     },
     {
       id: 14,
       name: 'Yetti Oktarina',
       handle: '@rinaprana',
-      category: 'beginner',
-      role: 'Lubuklinggau to Global',
-      badge: 'Klien Luar Daerah',
-      badgeEn: 'Out-of-Town Clients',
-      avatar: 'https://sekolahwfa.com/img/testi/avatar-yetti.webp',
-      text: 'Permisi ya, mau sharing dikit. Aku dari Lubuklinggau, kadang suka insecure juga sih karena jauh dari kota besar. Tapi sejak ikut Sekolah WFA, mindset aku berubah total. Ternyata lokasi tuh bukan penghalang. Materinya lengkap, bisa diakses kapan aja, dan mentor-mentornya baik-baik banget mau jawab pertanyaan. Sekarang aku udah berani ambil project dari klien luar daerah. Alhamdulillah banget deh pokoknya!',
+      avatar: 'assets/testi/avatar-yetti.webp',
+      image: 'assets/testi/profileig-yetti.webp',
+      text: "Permisi ya, mau sharing dikit. Aku dari Lubuklinggau, kadang suka insecure juga sih karena jauh dari kota besar. Tapi sejak ikut Sekolah WFA, mindset aku berubah total. Ternyata lokasi tuh bukan penghalang. Materinya lengkap, bisa diakses kapan aja, dan mentor-mentornya baik-baik banget mau jawab pertanyaan. Sekarang aku udah berani ambil project dari klien luar daerah. Alhamdulillah banget deh pokoknya!",
       textEn: 'Living far from major cities used to make me feel insecure, but Sekolah WFA completely shifted my mindset. Location is never a barrier, and I now confidently take on projects from clients across different regions!'
     }
   ];
 
-  const FEATURED_TESTI_IDS = [2, 6, 5]; // Kadafi, Dimas, Mindiw
-  let activeTestiFilter = 'all';
-  let testiExpanded = false;
-  const testiGrid = document.getElementById('testi-grid');
-  const testiMoreWrap = document.getElementById('testi-more-wrap');
-  const testiMoreBtn = document.getElementById('testi-more-btn');
+  const swfTrack = document.getElementById('swf-testi-track');
+  const swfSlider = document.getElementById('swf-testi-slider');
+  const swfPrevBtn = document.getElementById('swf-testi-prev');
+  const swfNextBtn = document.getElementById('swf-testi-next');
+
+  let swfActiveIndex = 2;
+  let swfIsPaused = false;
+  let swfIntervalId = null;
 
   const escapeHtml = (str) =>
     String(str).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
-  function buildTestiCardHtml(t, animIndex) {
-    const lang = currentLang === 'en' ? 'en' : 'id';
-    const initial = escapeHtml(t.name.charAt(0).toUpperCase());
-    const cleanHandle = escapeHtml(t.handle);
-    const igUser = cleanHandle.replace('@', '');
-    const isAnimated = typeof animIndex === 'number' && animIndex >= 0;
-    const animClass = isAnimated ? ' is-immersive-enter' : '';
-    const animStyle = isAnimated ? ` style="--reveal-delay:${animIndex * 45}ms"` : '';
-    const badgeText = lang === 'en' && t.badgeEn ? t.badgeEn : (t.badge || (lang === 'en' ? 'Verified Alumni' : 'Alumni Terverifikasi'));
-    const roleText = lang === 'en' && t.roleEn ? t.roleEn : (t.role || 'Alumni Sekolah WFA');
-    const quoteText = lang === 'en' && t.textEn ? t.textEn : t.text;
-    return `
-      <figure class="testi-card${animClass}" data-category="${t.category}" data-testi-id="${t.id}"${animStyle}>
-        <div class="testi-card-head">
-          <div class="stars" aria-label="5 bintang">★★★★★</div>
-          <span class="testi-verified-pill">${escapeHtml(badgeText)}</span>
-        </div>
-        <p class="testi-quote">“${escapeHtml(quoteText)}”</p>
-        <figcaption class="testi-person">
-          <img class="testi-avatar" src="${t.avatar}" alt="${escapeHtml(t.name)}" loading="lazy" width="48" height="48"
-            data-initial="${initial}">
-          <div class="testi-meta">
-            <strong class="testi-name">${escapeHtml(t.name)}</strong>
-            <span class="testi-role">${escapeHtml(roleText)}</span>
-            <a href="https://instagram.com/${igUser}" target="_blank" rel="noopener noreferrer" class="testi-handle">${cleanHandle} ↗</a>
+  function getSwfOffset(index) {
+    const total = TESTIMONIALS.length;
+    let offset = index - swfActiveIndex;
+    if (offset > total / 2) offset -= total;
+    if (offset < -total / 2) offset += total;
+    return offset;
+  }
+
+  function buildSwfSlides() {
+    if (!swfTrack) return;
+    swfTrack.innerHTML = TESTIMONIALS.map((item, index) => `
+      <div class="swf-testi-slide" data-index="${index}">
+        <div class="swf-slide-active">
+          <img class="swf-profile-img" src="${item.image}" alt="Testimonial ${escapeHtml(item.name)}" width="500" height="750" loading="lazy">
+          <div class="swf-quote-box">
+            <h3>${escapeHtml(item.name)}</h3>
+            <p class="swf-quote-text"></p>
           </div>
-        </figcaption>
-      </figure>
-    `;
-  }
+        </div>
+        <div class="swf-slide-inactive">
+          <div class="swf-avatar-ring">
+            <div class="swf-avatar-inner">
+              <img src="${item.avatar}" alt="${escapeHtml(item.name)}" loading="lazy">
+            </div>
+          </div>
+          <div class="swf-name-pill">${escapeHtml(item.name)}</div>
+        </div>
+      </div>
+    `).join('');
 
-  function bindAvatarFallbacks(scope) {
-    const root = scope || testiGrid;
-    if (!root) return;
-    root.querySelectorAll('.testi-avatar').forEach((img) => {
-      if (img.dataset.boundFallback) return;
-      img.dataset.boundFallback = '1';
-      img.addEventListener('error', function () {
-        const badge = document.createElement('span');
-        badge.className = 'testi-avatar-fallback';
-        badge.textContent = img.dataset.initial || '✦';
-        img.replaceWith(badge);
-      }, { once: true });
-    });
-  }
-
-  function updateMoreButton() {
-    if (!testiMoreWrap || !testiMoreBtn) return;
-    const lang = currentLang === 'en' ? 'en' : 'id';
-    const showBtn = activeTestiFilter === 'all';
-    testiMoreWrap.style.display = showBtn ? 'flex' : 'none';
-    const label = testiMoreBtn.querySelector('.testi-more-label');
-    const icon = testiMoreBtn.querySelector('.testi-more-icon');
-    testiMoreBtn.setAttribute('aria-expanded', testiExpanded ? 'true' : 'false');
-    if (label) {
-      label.textContent = testiExpanded
-        ? (lang === 'en' ? 'Show Top 3 Featured Stories' : 'Tampilkan 3 Cerita Utama')
-        : (lang === 'en' ? 'See More Testimonials (+11 Stories)' : 'Lihat Lebih Banyak Testimoni (+11 Cerita)');
-    }
-    if (icon) {
-      icon.textContent = testiExpanded ? '↑' : '✦';
-    }
-  }
-
-  function renderTestimonials(filterKey, animateNew) {
-    if (!testiGrid) return;
-    activeTestiFilter = filterKey || activeTestiFilter;
-
-    let visible;
-    const isCollapsedAll = activeTestiFilter === 'all' && !testiExpanded;
-
-    if (isCollapsedAll) {
-      visible = FEATURED_TESTI_IDS
-        .map((id) => TESTIMONIALS.find((t) => t.id === id))
-        .filter(Boolean);
-    } else if (activeTestiFilter === 'all') {
-      const featured = FEATURED_TESTI_IDS
-        .map((id) => TESTIMONIALS.find((t) => t.id === id))
-        .filter(Boolean);
-      const others = TESTIMONIALS.filter((t) => !FEATURED_TESTI_IDS.includes(t.id));
-      visible = featured.concat(others);
-    } else {
-      visible = TESTIMONIALS.filter((t) => t.category === activeTestiFilter);
-    }
-
-    testiGrid.classList.toggle('is-collapsed', isCollapsedAll);
-
-    // When expanding from the initial 3 featured cards, keep them intact at the top and append the rest smoothly
-    if (animateNew && activeTestiFilter === 'all' && testiExpanded && testiGrid.children.length === FEATURED_TESTI_IDS.length) {
-      const others = TESTIMONIALS.filter((t) => !FEATURED_TESTI_IDS.includes(t.id));
-      const frag = document.createElement('div');
-      frag.innerHTML = others.map((t, idx) => buildTestiCardHtml(t, idx)).join('');
-      const newCards = Array.from(frag.children);
-      requestAnimationFrame(() => {
-        newCards.forEach((card) => {
-          card.addEventListener('animationend', () => {
-            card.classList.remove('is-immersive-enter');
-            card.style.willChange = 'auto';
-          }, { once: true });
-          testiGrid.appendChild(card);
-        });
-        bindAvatarFallbacks(testiGrid);
+    swfTrack.querySelectorAll('.swf-testi-slide').forEach((slide) => {
+      slide.addEventListener('click', function () {
+        const idx = Number(slide.getAttribute('data-index'));
+        const offset = getSwfOffset(idx);
+        if (offset === -1) {
+          handleSwfPrev();
+        } else if (offset === 1) {
+          handleSwfNext();
+        } else if (offset !== 0) {
+          swfActiveIndex = idx;
+          updateSwfSlider();
+        }
       });
-      updateMoreButton();
-      return;
+    });
+  }
+
+  function updateSwfSlider() {
+    if (!swfTrack) return;
+    const lang = currentLang === 'en' ? 'en' : 'id';
+    const isMobile = window.innerWidth < 768;
+    const spacing = isMobile ? 160 : 340;
+    const baseY = 250;
+
+    const slides = swfTrack.querySelectorAll('.swf-testi-slide');
+    slides.forEach((slide, index) => {
+      const item = TESTIMONIALS[index];
+      const offset = getSwfOffset(index);
+      const isActive = offset === 0;
+
+      let xExpr = `calc(-50% + ${offset * spacing}px)`;
+      let y = 0;
+      let scale = 1;
+      let zIndex = 0;
+      let opacity = 1;
+      let pointerEvents = 'auto';
+
+      if (isActive) {
+        y = baseY;
+        scale = 1;
+        zIndex = 50;
+        opacity = 1;
+      } else if (Math.abs(offset) === 1) {
+        y = isMobile ? baseY - 80 : baseY - 120;
+        scale = isMobile ? 0.6 : 0.95;
+        zIndex = 40;
+        opacity = 0.9;
+      } else if (Math.abs(offset) === 2) {
+        y = baseY - 200;
+        scale = 0.75;
+        zIndex = 30;
+        opacity = isMobile ? 0 : 0.7;
+        if (isMobile) pointerEvents = 'none';
+      } else {
+        xExpr = `calc(-50% + ${offset > 0 ? 1500 : -1500}px)`;
+        y = baseY - 300;
+        scale = 0;
+        zIndex = 0;
+        opacity = 0;
+        pointerEvents = 'none';
+      }
+
+      slide.classList.toggle('is-active', isActive);
+      slide.style.transform = `translate3d(${xExpr}, ${y}px, 0) scale(${scale})`;
+      slide.style.zIndex = String(zIndex);
+      slide.style.opacity = String(opacity);
+      slide.style.pointerEvents = pointerEvents;
+
+      const quoteEl = slide.querySelector('.swf-quote-text');
+      if (quoteEl && item) {
+        quoteEl.textContent = lang === 'en' && item.textEn ? item.textEn : item.text;
+      }
+    });
+  }
+
+  function handleSwfNext() {
+    swfActiveIndex = (swfActiveIndex + 1) % TESTIMONIALS.length;
+    updateSwfSlider();
+  }
+
+  function handleSwfPrev() {
+    swfActiveIndex = (swfActiveIndex - 1 + TESTIMONIALS.length) % TESTIMONIALS.length;
+    updateSwfSlider();
+  }
+
+  function startSwfAutoSlide() {
+    stopSwfAutoSlide();
+    if (swfIsPaused || !swfTrack) return;
+    swfIntervalId = setInterval(handleSwfNext, 2500);
+  }
+
+  function stopSwfAutoSlide() {
+    if (swfIntervalId) {
+      clearInterval(swfIntervalId);
+      swfIntervalId = null;
     }
-
-    testiGrid.innerHTML = visible.map((t, idx) => {
-      if (animateNew) {
-        const isFeatured = activeTestiFilter === 'all' && FEATURED_TESTI_IDS.includes(t.id);
-        const animIdx = isFeatured ? -1 : (activeTestiFilter === 'all' ? idx - FEATURED_TESTI_IDS.length : idx);
-        return buildTestiCardHtml(t, animIdx >= 0 ? animIdx : -1);
-      }
-      return buildTestiCardHtml(t, -1);
-    }).join('');
-
-    bindAvatarFallbacks(testiGrid);
-    updateMoreButton();
   }
 
-  if (testiMoreBtn) {
-    testiMoreBtn.addEventListener('click', function () {
-      testiExpanded = !testiExpanded;
-      renderTestimonials('all', testiExpanded);
-      if (!testiExpanded) {
-        document.getElementById('reviews')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
+  function renderTestimonials() {
+    if (!swfTrack) return;
+    if (!swfTrack.children.length) {
+      buildSwfSlides();
+    }
+    updateSwfSlider();
+  }
+
+  if (swfPrevBtn) {
+    swfPrevBtn.addEventListener('click', function () {
+      handleSwfPrev();
+      startSwfAutoSlide();
     });
   }
 
-  document.querySelectorAll('#testi-filter-bar .testi-filter-pill').forEach(function (pill) {
-    pill.addEventListener('click', function () {
-      document.querySelectorAll('#testi-filter-bar .testi-filter-pill').forEach((p) => p.classList.remove('active'));
-      pill.classList.add('active');
-      const key = pill.getAttribute('data-testi-filter') || 'all';
-      renderTestimonials(key, key !== 'all' || testiExpanded);
+  if (swfNextBtn) {
+    swfNextBtn.addEventListener('click', function () {
+      handleSwfNext();
+      startSwfAutoSlide();
     });
+  }
+
+  if (swfSlider) {
+    swfSlider.addEventListener('mouseenter', function () {
+      swfIsPaused = true;
+      stopSwfAutoSlide();
+    });
+    swfSlider.addEventListener('mouseleave', function () {
+      swfIsPaused = false;
+      startSwfAutoSlide();
+    });
+  }
+
+  window.addEventListener('resize', function () {
+    updateSwfSlider();
   });
+
+  startSwfAutoSlide();
 
   // ==========================================================================
   // 5. APPLY LANGUAGE dan BIND SWITCHER
