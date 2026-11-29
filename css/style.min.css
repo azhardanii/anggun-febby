@@ -148,9 +148,11 @@ video {
   font-family: var(--font-serif);
   font-size: clamp(24px, 3vw, 33px);
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
   margin-bottom: 10px;
   color: var(--green);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 .section-heading em {
@@ -630,7 +632,7 @@ video {
   line-height: 1.06;
   color: var(--green);
   margin-bottom: 18px;
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 .hero-title .travel-brush {
@@ -1360,9 +1362,12 @@ video {
 .free-starter-title {
   font-family: var(--font-serif);
   font-size: clamp(22px, 2.3vw, 30px);
-  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
   color: #FFFFFF;
   margin-bottom: 12px;
+  text-shadow: 0 2px 10px rgba(14, 46, 20, 0.35);
 }
 
 .free-starter-title span {
@@ -2062,7 +2067,7 @@ video {
 
 .bundles-head .section-heading {
   color: var(--green);
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
   margin-bottom: 14px;
 }
 
@@ -2535,9 +2540,12 @@ video {
 .travel-hero-title {
   font-family: var(--font-serif);
   font-size: clamp(32px, 4vw, 48px);
-  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.06;
   color: var(--deep);
   margin-bottom: 16px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 .travel-hero-lead {
@@ -2752,9 +2760,12 @@ video {
 .travel-banner-heading-row h3 {
   font-family: var(--font-serif);
   font-size: clamp(22px, 2.3vw, 28px);
-  line-height: 1.15;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
   color: var(--deep);
   margin: 0;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 20px rgba(255, 243, 176, 0.4);
 }
 
 .travel-banner-copy p {
@@ -3733,11 +3744,14 @@ video {
 }
 
 .collab-cta-copy h2 {
+  font-family: var(--font-serif);
   font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
   color: var(--deep);
-  line-height: 1.22;
+  line-height: 1.14;
   margin: 0 0 10px;
-  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.45);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 .collab-cta-copy p {
@@ -3793,10 +3807,14 @@ video {
 }
 
 .faq-heading {
+  font-family: var(--font-serif);
   font-size: clamp(24px, 3vw, 33px);
   font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
   color: var(--green);
   margin-bottom: 10px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 .faq-list {
@@ -3927,10 +3945,14 @@ video {
 }
 
 .news-copy h2 {
+  font-family: var(--font-serif);
   font-size: clamp(22px, 2.8vw, 30px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
   color: var(--green);
-  line-height: 1.25;
+  line-height: 1.14;
   margin: 0 0 10px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 .news-copy p {
@@ -4279,7 +4301,6 @@ video {
   }
 
   .pathways-trio,
-  .free-starter-card,
   .bgrid,
   .coaching-grid,
   .remote-hub-mini-grid {
@@ -4287,6 +4308,7 @@ video {
   }
 
   .story-grid,
+  .free-starter-card,
   .remote-hub-grid,
   .travel-hero-grid,
   .upcoming-trips-grid,
@@ -4328,7 +4350,37 @@ video {
   }
 
   .section {
-    padding: 56px 0;
+    padding: 44px 0;
+  }
+
+  .section-heading,
+  .faq-heading,
+  .collab-cta-copy h2,
+  .news-copy h2 {
+    font-size: clamp(21px, 5.6vw, 26px);
+  }
+
+  .section-lead,
+  .free-starter-desc,
+  .free-starter-points li,
+  .remote-hub-copy .section-lead,
+  .travel-hero-lead,
+  .travel-banner-copy p,
+  .collab-cta-copy p,
+  .news-copy p,
+  .dest-bridge-card p,
+  .faq-body p {
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
+
+  .pathway-desc,
+  .toolkit-subtitle,
+  .dest-editorial-blurb,
+  .trip-date,
+  .testi-quote {
+    font-size: 12px;
+    line-height: 1.48;
   }
 
   .hero-stage {
@@ -4392,11 +4444,15 @@ video {
   }
 
   .hero-sub {
-    font-size: clamp(12.5px, 3.4vw, 14px) !important;
+    font-size: 12.5px !important;
     line-height: 1.48 !important;
     margin-bottom: 22px !important;
     max-width: min(86vw, 440px) !important;
     width: auto !important;
+  }
+
+  .hero-sub strong {
+    font-size: 16px !important;
   }
 
   .hero-cta-row {
@@ -4429,24 +4485,66 @@ video {
   }
 
   .free-starter-section {
-    padding: 16px 0 28px;
+    padding: 14px 0 24px;
   }
 
   .free-starter-card {
-    padding: 22px 18px;
+    grid-template-columns: 1fr;
+    padding: 18px 16px;
     border-radius: 22px;
-    gap: 20px;
+    gap: 18px;
+  }
+
+  .free-starter-float-badge {
+    top: 14px;
+    left: 14px;
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  .free-starter-pill {
+    font-size: 10.5px;
+    padding: 4px 11px;
+    margin-bottom: 10px;
+  }
+
+  .free-starter-title,
+  .remote-hub-copy .section-heading,
+  .travel-banner-heading-row h3 {
+    font-size: clamp(20px, 5.2vw, 24px);
+  }
+
+  .free-starter-points {
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .free-starter-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
   }
 
   .free-starter-btn {
     width: 100%;
     justify-content: center;
+    padding: 13px 20px;
+    font-size: 14px;
   }
 
+  .free-starter-price-note {
+    align-items: center;
+    text-align: center;
+  }
+
+  .pathways-trio,
+  .bgrid,
+  .coaching-grid,
   .products-grid,
   .toolkit-grid,
   .dest-cards-grid {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .testi-masonry,
@@ -4464,26 +4562,36 @@ video {
   }
 
   .remote-hub-card {
-    padding: 22px 18px;
+    padding: 18px 16px;
     border-radius: 22px;
   }
 
+  .remote-hub-badge {
+    top: 14px;
+    left: 14px;
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
   .remote-hub-grid {
-    gap: 20px;
+    gap: 18px;
   }
 
   .remote-hub-btn {
     width: 100%;
     justify-content: center;
+    padding: 13px 20px;
+    font-size: 14px;
   }
 
   .remote-hub-mini-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 8px;
+    margin-bottom: 16px;
   }
 
   .remote-mini-card {
-    padding: 10px 10px;
+    padding: 10px 9px;
     gap: 8px;
   }
 
@@ -4494,22 +4602,32 @@ video {
   }
 
   .remote-mini-card strong {
-    font-size: 11.5px;
+    font-size: 11px;
   }
 
   .travel-hero-grid {
-    gap: 24px;
-    margin-bottom: 42px;
+    gap: 22px;
+    margin-bottom: 36px;
+  }
+
+  .travel-hero-title {
+    font-size: clamp(26px, 7vw, 34px);
   }
 
   .travel-hero-btn,
   .travel-banner-btn {
     width: 100%;
     justify-content: center;
+    padding: 13px 20px;
+    font-size: 14px;
   }
 
   .travel-hero-collage {
-    padding: 18px 8px 20px 0;
+    padding: 8px 12px 22px 0;
+  }
+
+  .travel-photo-main {
+    width: 90%;
   }
 
   .travel-photo-inset {
@@ -4517,9 +4635,9 @@ video {
   }
 
   .travel-community-banner {
-    padding: 22px 18px;
+    padding: 20px 16px;
     border-radius: 22px;
-    gap: 22px;
+    gap: 20px;
   }
 
   .story-grid {
@@ -4560,13 +4678,51 @@ video {
   }
 
   .news {
-    padding: 28px;
+    padding: 22px 18px;
+    border-radius: 22px;
+    gap: 18px;
+  }
+
+  .news-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .news-form input {
+    min-width: 0;
+    width: 100%;
+    font-size: 13.5px;
+    padding: 12px 16px;
+  }
+
+  .news-form .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 14px;
   }
 
   .collab-cta-card {
-    padding: 28px 20px;
+    padding: 22px 18px;
     border-radius: 22px;
-    gap: 20px;
+    gap: 18px;
+  }
+
+  .dest-bridge-card {
+    padding: 20px 16px;
+  }
+
+  .faq-item {
+    padding: 16px 16px;
+    border-radius: 16px;
+  }
+
+  .faq-num {
+    font-size: 16px;
+  }
+
+  .faq-q-text {
+    font-size: 14px;
   }
 
   .collab-cta-action {
