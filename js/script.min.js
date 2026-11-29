@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', function () {
     id: {
       nav_tools: 'WFA Tools',
       nav_bundle: 'Coaching',
-      nav_reviews: 'Cerita Nyata Dari Mereka',
+      nav_reviews: 'Testimoni',
       nav_destinations: 'Trip',
       nav_journal: 'Travel Journal',
       nav_story: 'Ceritaku',
@@ -64,6 +64,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
       pathways_title: 'Mulai <em>dari Sini</em>',
       pathways_sub: 'Pilih langkah pertama yang paling sesuai dengan tujuanmu untuk mulai kerja fleksibel dan keliling dunia.',
+      free_intro_title: 'Ingin Punya Penghasilan dari <em>Produk Digital?</em>',
+      free_intro_desc: 'Kamu nggak harus bekerja di kantor untuk mulai menghasilkan uang. Pelajari cara membuat dan menjual produk digital yang berpotensi menjadi sumber passive income. Cukup buat sekali, lalu jual berkali-kali.',
+      free_intro_cta: 'Mulai dari Sini',
       free_badge: '🎁 Gratis · Bayar Suka-Suka',
       free_title: 'Mengenal WFA dari <span><em>Product Digital</em></span> with Lynk',
       free_desc: 'Baru mau mulai membangun penghasilan dari produk digital agar bisa kerja fleksibel dari mana saja? Mulai langkah pertamamu lewat panduan pengantar ini dengan sistem <strong>bayar suka-suka (mulai dari Rp 0)</strong>.',
@@ -148,6 +151,7 @@ document.addEventListener('DOMContentLoaded', function () {
       comm_eyebrow: 'KOMUNITAS PEKERJA WFA',
       comm_title: 'Kerja Dari Mana Aja Lebih Seru <em>Kalau Barengan.</em>',
       comm_sub: 'Nggak perlu ngerasa sendirian. Di sini kita saling kenal, sharing tips hidup WFA, saling semangatin, sampai janjian coworking bareng.',
+      comm_tag_2: '☕ Coworking dan Coffee Sessions',
 
       collab_badge: '💼 BRAND COLLABORATION dan RATE CARD',
       collab_title: 'Open Collaboration dan <em>Rate Card</em>',
@@ -209,7 +213,7 @@ document.addEventListener('DOMContentLoaded', function () {
       news_title: 'Tips WFA dan Kolaborasi <em>Langsung ke Emailmu</em>',
       news_sub: 'Gabung komunitas dan dapatkan info lowongan kerja remote serta checklist WFA gratis.',
       newsletter_placeholder: 'Alamat email kamu',
-      newsletter_btn: 'Gabung Gratis',
+      newsletter_btn: 'Gabung Gratis →',
       back_to_top: 'Kembali ke atas ↑',
 
       floating_full: 'Komunitas WFA 💬',
@@ -261,6 +265,9 @@ document.addEventListener('DOMContentLoaded', function () {
       path_3_desc: 'Database of 111+ programs across 35 countries: paid trips, free hotel stays, UGC, and remote work.',
       path_3_btn: 'Explore Database',
 
+      free_intro_title: 'Want to Earn Income from <em>Digital Products?</em>',
+      free_intro_desc: 'You don’t have to work in an office to start making money. Learn how to create and sell digital products that can become a reliable source of passive income. Create once, sell over and over again.',
+      free_intro_cta: 'Start Here',
       free_badge: '🎁 Free · Pay What You Want',
       free_title: 'Getting Started with WFA via <span><em>Digital Products</em></span> on Lynk',
       free_desc: 'Ready to start building digital product income so you can work flexibly from anywhere? Take your first step with this starter guide on a <strong>pay-what-you-want basis (starting from Rp 0)</strong>.',
@@ -315,6 +322,7 @@ document.addEventListener('DOMContentLoaded', function () {
       comm_eyebrow: 'GLOBAL WFA COMMUNITY',
       comm_title: 'Working From Anywhere Is <em>Better Together.</em>',
       comm_sub: 'You don’t have to build your WFA journey alone. Connect with fellow travelers, share WFA lifestyle tips, and co-work together.',
+      comm_tag_2: '☕ Coworking and Coffee Sessions',
 
       collab_badge: '💼 BRAND COLLABORATION and RATE CARD',
       collab_title: 'Open Collaboration and <em>Rate Card</em>',
@@ -376,7 +384,7 @@ document.addEventListener('DOMContentLoaded', function () {
       news_title: 'WFA Tips and Updates <em>Straight to Your Inbox</em>',
       news_sub: 'Join the community and get weekly remote opportunities plus a free WFA starter checklist.',
       newsletter_placeholder: 'Your email address',
-      newsletter_btn: 'Join Free',
+      newsletter_btn: 'Join Free →',
       back_to_top: 'Back to top ↑',
 
       floating_full: 'WFA Community 💬',
@@ -483,10 +491,10 @@ document.addEventListener('DOMContentLoaded', function () {
           'Habit Tracker Jalur Langit Full Version'
         ],
         en: [
-          'Proposal Rahasia Jalur Langit',
+          'Jalur Langit Secret Proposal',
           'Habit Tracker Full Version (Mood, Sleep, Hydration)',
           '40-Day WFA Work Challenge Project',
-          'Habit Tracker Jalur Langit Full Version'
+          'Jalur Langit Habit Tracker (Full Version)'
         ]
       },
       price: 89000,
@@ -910,6 +918,13 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
 
+    if (swfPrevBtn) {
+      swfPrevBtn.setAttribute('aria-label', lang === 'en' ? 'Previous Testimonial' : 'Testimoni Sebelumnya');
+    }
+    if (swfNextBtn) {
+      swfNextBtn.setAttribute('aria-label', lang === 'en' ? 'Next Testimonial' : 'Testimoni Berikutnya');
+    }
+
     syncSwfMobileHeight();
   }
 
@@ -1317,7 +1332,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (newsletterMsg) {
       newsletterMsg.textContent =
         currentLang === 'en'
-          ? 'Thank you! Check your inbox for WFA updates dan checklist.'
+          ? 'Thank you! Check your inbox for WFA updates and your checklist.'
           : 'Terima kasih! Cek emailmu untuk update dan checklist WFA terbaru.';
     }
     newsletterForm.reset();
