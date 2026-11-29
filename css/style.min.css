@@ -1111,7 +1111,7 @@ video {
    ========================================================================== */
 .pathways-band {
   background: var(--bg);
-  padding: 56px 0 42px;
+  padding: 56px 0 84px;
 }
 
 .pathways-layout {
@@ -1145,23 +1145,23 @@ video {
   min-width: 0;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
+  gap: 24px;
   align-items: stretch;
 }
 
 .pathway-card {
   position: relative;
+  overflow: visible;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(250, 252, 244, 0.82) 50%, rgba(255, 255, 255, 0.90) 100%);
   border: 1.5px solid rgba(255, 255, 255, 0.95);
   border-bottom: 1.5px solid rgba(46, 125, 63, 0.15);
   border-right: 1.5px solid rgba(255, 255, 255, 0.65);
-  border-radius: 24px;
-  padding: 12px 12px 20px;
+  border-radius: 26px;
+  padding: 22px 20px 0;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
   color: var(--green);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
   box-shadow: 0 14px 34px -6px rgba(20, 50, 25, 0.10),
     0 4px 12px rgba(27, 94, 43, 0.06),
     inset 0 1.5px 2px 0 rgba(255, 255, 255, 1);
@@ -1171,7 +1171,7 @@ video {
 
 .pathway-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 24px 48px -6px rgba(20, 50, 25, 0.18),
+  box-shadow: 0 24px 48px -6px rgba(20, 50, 25, 0.16),
     0 6px 16px rgba(27, 94, 43, 0.08),
     inset 0 2px 2.5px 0 rgba(255, 255, 255, 1);
 }
@@ -1189,40 +1189,62 @@ video {
 }
 
 .pathway-media-square {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  border-radius: 16px;
+  position: relative;
+  z-index: 3;
+  width: calc(100% + 12px);
+  margin: 14px 0 -28px -4px;
+  aspect-ratio: 1.18 / 1;
+  border-radius: 18px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.75);
-  background: rgba(255, 255, 255, 0.55);
+  border: 5px solid #FFFFFF;
+  background: #FFFFFF;
+  box-shadow:
+    0 16px 36px -6px rgba(18, 46, 24, 0.24),
+    0 6px 14px rgba(18, 46, 24, 0.12);
+  transform: rotate(-5.5deg);
+  transform-origin: center center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .pathway-media-square img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 52%;
   display: block;
   transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+.pathway-card:nth-child(1) .pathway-media-square img {
+  object-position: center 62%;
+}
+
+.pathway-card:hover .pathway-media-square {
+  transform: rotate(-1.5deg) translateY(-4px) scale(1.02);
+  box-shadow:
+    0 22px 44px -6px rgba(18, 46, 24, 0.28),
+    0 8px 18px rgba(18, 46, 24, 0.14);
+}
+
 .pathway-card:hover .pathway-media-square img {
-  transform: scale(1.05);
+  transform: scale(1.04);
 }
 
 .pathway-card-body {
-  padding: 0 8px;
+  position: relative;
+  z-index: 2;
+  padding: 0 2px 10px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  flex: 1;
+  gap: 9px;
+  flex: 0 0 auto;
 }
 
 .pathway-float-icon {
   position: relative;
   z-index: 2;
-  margin-top: -18px;
-  margin-bottom: 2px;
+  margin: 0 0 2px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1237,18 +1259,17 @@ video {
 }
 
 .pathway-card h3 {
-  font: 800 15px/1.25 var(--font-sans);
-  color: var(--green);
-  letter-spacing: -0.01em;
+  font: 800 17px/1.25 var(--font-sans);
+  color: var(--deep);
+  letter-spacing: -0.015em;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
 }
 
 .pathway-desc {
-  font-size: 12px;
-  line-height: 1.48;
+  font-size: 12.5px;
+  line-height: 1.5;
   color: rgba(20, 60, 30, 0.9);
   font-weight: 500;
-  flex: 1;
 }
 
 .pathway-link {
@@ -1257,13 +1278,13 @@ video {
   align-self: flex-start;
   gap: 6px;
   font-weight: 750;
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--green);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(246, 251, 245, 0.62) 100%);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(246, 251, 245, 0.68) 100%);
   border: 1.5px solid rgba(255, 255, 255, 0.98);
   border-bottom: 1.5px solid rgba(46, 125, 63, 0.25);
   border-radius: 999px;
-  padding: 7px 13px;
+  padding: 8px 14px;
   margin-top: 4px;
   box-shadow: 0 6px 18px -3px rgba(20, 50, 25, 0.12);
   transition: all 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -4738,7 +4759,7 @@ video {
   }
 
   .pathways-band {
-    padding: 40px 0 24px;
+    padding: 40px 0 68px;
   }
 
   .free-starter-section {
@@ -4794,7 +4815,21 @@ video {
     text-align: center;
   }
 
-  .pathways-trio,
+  .pathways-trio {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .pathway-card {
+    padding: 20px 18px 0;
+  }
+
+  .pathway-media-square {
+    width: 100%;
+    margin: 12px 0 -22px 0;
+    transform: rotate(-4deg);
+  }
+
   .bgrid,
   .coaching-grid,
   .products-grid,
