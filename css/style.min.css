@@ -2372,9 +2372,29 @@ video {
 }
 
 .bundles-head .section-heading {
-  color: var(--green);
-  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
+  font-size: clamp(34px, 3.8vw, 52px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--deep);
+  text-shadow:
+    0 1.5px 2px rgba(255, 255, 255, 0.95),
+    0 0 28px rgba(255, 251, 224, 0.88),
+    0 8px 22px rgba(27, 94, 43, 0.14);
   margin-bottom: 14px;
+}
+
+.bundles-head .section-heading em {
+  display: inline;
+  padding: 0 6px;
+  border-radius: 6px;
+  background: linear-gradient(180deg,
+    transparent 52%,
+    rgba(255, 255, 255, 0.72) 52%,
+    rgba(255, 255, 255, 0.72) 92%,
+    transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .bundles-head .section-lead {
@@ -5166,6 +5186,11 @@ video {
 
   .bundles-head {
     margin-bottom: 0;
+  }
+
+  .bundles-head .section-heading {
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.08;
   }
 
   .coaching-proof-avatars img {
