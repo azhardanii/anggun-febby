@@ -3397,6 +3397,42 @@ button:hover .cta-circle-icon {
   }
 }
 
+.community-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.community-join-btn {
+  background: linear-gradient(120deg, #74BA43 0%, var(--lime) 48%, var(--sun) 100%);
+  color: var(--deep) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  border-bottom-color: rgba(46, 125, 63, 0.25);
+  padding: 14px 18px 14px 32px;
+  gap: 13px;
+  font-size: clamp(17px, 1.5vw, 20px);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  box-shadow:
+    0 14px 32px -6px rgba(46, 125, 63, 0.28),
+    0 4px 16px rgba(207, 229, 107, 0.42),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.85);
+  transition: transform 0.25s var(--ease-fluid), box-shadow 0.25s var(--ease-fluid), filter 0.25s ease;
+}
+
+.community-join-btn:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 18px 38px -6px rgba(46, 125, 63, 0.36),
+    0 6px 20px rgba(247, 216, 74, 0.5);
+  filter: brightness(1.03);
+}
+
+.community-join-btn .cta-circle-icon {
+  width: 34px;
+  height: 34px;
+}
+
 .marquee-container {
   display: flex;
   flex-direction: column;
@@ -5285,6 +5321,17 @@ button:hover .cta-circle-icon {
   .marquee-container,
   .marquee-row {
     gap: 26px;
+  }
+
+  .community-cta-wrap {
+    margin-top: 36px;
+  }
+
+  .community-join-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 18px 14px 24px;
+    font-size: 17px;
   }
 
   .travel-hero-collage-left {
