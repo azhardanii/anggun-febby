@@ -273,7 +273,9 @@ video {
 }
 
 .cta-circle-icon--green,
-.coaching-card .btn:hover .cta-circle-icon {
+.coaching-card .btn:hover .cta-circle-icon,
+.dest-card:hover .dest-card-btn .cta-circle-icon,
+.dest-card-btn:hover .cta-circle-icon {
   background: linear-gradient(135deg, var(--green) 0%, var(--deep) 100%);
   color: var(--sun);
   box-shadow: 0 4px 10px rgba(27, 94, 43, 0.26), inset 0 1px 1px rgba(255, 255, 255, 0.25);
@@ -3606,18 +3608,23 @@ button:hover .cta-circle-icon {
 }
 
 .dest-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
+  background: linear-gradient(145deg, #F7D84A 0%, var(--lime) 52%, #7FC54D 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.72);
+  border-bottom-color: rgba(27, 94, 43, 0.2);
   border-radius: 20px;
   padding: 12px;
   display: flex;
   flex-direction: column;
   cursor: pointer;
-  transition: transform 0.25s var(--ease-fluid);
+  box-shadow: 0 18px 42px -10px rgba(27, 94, 43, 0.18),
+    inset 0 1px 1px rgba(255, 255, 255, 0.65);
+  transition: transform 0.25s var(--ease-fluid), box-shadow 0.25s var(--ease-fluid);
 }
 
 .dest-card:hover {
   transform: translateY(-4px);
+  box-shadow: 0 24px 50px -10px rgba(27, 94, 43, 0.26),
+    inset 0 1px 1px rgba(255, 255, 255, 0.8);
 }
 
 .dest-photo {
@@ -3638,13 +3645,13 @@ button:hover .cta-circle-icon {
   position: absolute;
   top: 10px;
   left: 10px;
-  background: var(--surface);
-  border: 1px solid var(--green);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(27, 94, 43, 0.22);
   padding: 3px 10px;
   border-radius: 999px;
   font-size: 11px;
   font-weight: 700;
-  color: var(--green);
+  color: var(--deep);
 }
 
 .dest-body {
@@ -3663,12 +3670,12 @@ button:hover .cta-circle-icon {
 
 .dest-title-row h3 {
   font-size: 19px;
-  color: var(--green);
+  color: var(--deep);
 }
 
 .dest-flag-pill {
-  background: var(--bg);
-  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(27, 94, 43, 0.16);
   border-radius: 999px;
   padding: 4px 8px;
   display: inline-flex;
@@ -3681,14 +3688,16 @@ button:hover .cta-circle-icon {
   font-weight: 750;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #557A5A;
+  color: var(--deep);
+  opacity: 0.85;
   margin-bottom: 2px;
 }
 
 .dest-editorial-blurb {
   font-size: 13px;
+  font-weight: 500;
   line-height: 1.5;
-  color: #3D5840;
+  color: var(--deep);
   margin: 6px 0 12px;
   flex: 1;
 }
@@ -3697,15 +3706,17 @@ button:hover .cta-circle-icon {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px;
-  border-top: 1px dashed var(--line);
+  border-top: 1px dashed rgba(27, 94, 43, 0.25);
   padding: 10px 0;
   margin-bottom: 12px;
 }
 
 .dest-fact {
-  background: var(--bg);
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.9);
   border-radius: 10px;
   padding: 7px 10px;
+  box-shadow: 0 2px 8px rgba(20, 48, 31, 0.06);
 }
 
 .dest-fact-wide {
@@ -3717,13 +3728,13 @@ button:hover .cta-circle-icon {
   font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--green);
-  opacity: 0.8;
+  color: var(--deep);
+  opacity: 0.78;
 }
 
 .dest-fact strong {
   font-size: 12px;
-  color: var(--green);
+  color: var(--deep);
 }
 
 .dest-card-btn {
@@ -3731,21 +3742,32 @@ button:hover .cta-circle-icon {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  background: var(--bg);
-  border: 1px solid rgba(46, 125, 63, 0.25);
-  border-radius: 12px;
-  padding: 10px 14px;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--green);
+  gap: 10px;
+  background: linear-gradient(135deg, rgba(46, 125, 63, 0.96) 0%, rgba(27, 94, 43, 0.94) 100%);
+  color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  border-bottom-color: rgba(27, 94, 43, 0.35);
+  border-radius: 999px;
+  padding: 10px 14px 10px 20px;
+  font-size: 13.5px;
+  font-weight: 750;
   cursor: pointer;
-  transition: all 0.2s ease;
+  box-shadow: 0 8px 20px -4px rgba(20, 50, 25, 0.25);
+  transition: all 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.dest-card:hover .dest-card-btn {
-  background: var(--green);
-  color: #FFFFFF;
-  border-color: var(--green);
+.dest-card:hover .dest-card-btn,
+.dest-card-btn:hover {
+  background: linear-gradient(135deg, rgba(247, 216, 74, 0.98) 0%, rgba(230, 200, 55, 0.95) 100%);
+  color: var(--deep);
+  border-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 26px -2px rgba(27, 94, 43, 0.28),
+    inset 0 1.5px 1.5px rgba(255, 255, 255, 0.9);
+}
+
+.dest-card:hover .dest-card-btn .cta-circle-icon,
+.dest-card-btn:hover .cta-circle-icon {
+  transform: translate(2px, -2px);
 }
 
 /* ==========================================================================
