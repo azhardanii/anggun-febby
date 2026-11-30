@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
       hero_title: 'Work Anywhere.<br><em class="travel-brush">Travel</em> Everywhere.',
-      hero_sub: '<strong style="font-size:22px">Hai aku Anggun,</strong> seorang <em>digital nomad</em> yang bekerja sambil keliling dunia.<br class="hero-br-desktop"> Aku berbagi cara membangun penghasilan dari dunia digital<br class="hero-br-desktop"> dan menemukan peluang global agar kamu juga bisa <em>bekerja dari mana saja</em>.',
+      hero_sub: '<strong style="font-size:22px">Hai aku Anggun,</strong> seorang <em>digital nomad</em> yang bekerja sambil keliling dunia.<br class="hero-br-desktop"> Aku berbagi cara mendapatkan penghasilan dari dunia digital<br class="hero-br-desktop"> dan menemukan peluang global agar kamu bisa <em>bekerja dari mana saja</em>.',
       hero_cta_primary: 'Peluang WFA',
       hero_cta_secondary: 'Mulai Coaching',
       hero_cta_travel: 'Travel With Me',
