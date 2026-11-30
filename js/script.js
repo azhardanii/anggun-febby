@@ -124,14 +124,14 @@ document.addEventListener('DOMContentLoaded', function () {
       filter_creator: 'Creator',
       filter_wfa: 'Traveller',
       filter_income: 'AI dan Manifesting',
-      add_to_cart: 'Dapatkan Akses →',
+      add_to_cart: 'Dapatkan Akses',
 
       bundle_eyebrow: 'COACHING WFA',
       bundle_title: 'Ingin Mulai, tapi Masih Bingung <em>Harus dari Mana?</em>',
       bundle_lead: 'Mari susun langkahmu bersamaku. Lewat coaching langsung, aku akan mendampingimu memahami content creation, produk digital, dan peluang kerja remote, dirancang sesuai tujuanmu.',
       coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1.288+</span>',
       coaching_proof_label: 'Teman Belajar yang<br>Telah Bergabung',
-      coaching_btn: 'Daftar Coaching →',
+      coaching_btn: 'Daftar Coaching',
 
       testi_eyebrow: 'KATA MEREKA',
       testi_heading_swf: 'Cerita Nyata <em>Dari Mereka</em>',
@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_nz_btn: 'Buka Field Guide NZ',
       dest_bridge_title: 'Mau rekomendasi kafe atau kota lainnya?',
       dest_bridge_desc: 'Aku sering sharing spot kerja tersembunyi, update visa nomad, dan suasana kafe baru di grup WhatsApp.',
-      dest_bridge_btn: 'Ngobrol di Komunitas →',
+      dest_bridge_btn: 'Ngobrol di Komunitas',
 
       stories_eyebrow: 'Peta perjalanan',
       stories_title: 'Dari Desa Bisa Kerja<br>Sambil <em>Keliling Dunia</em>',
@@ -218,7 +218,7 @@ document.addEventListener('DOMContentLoaded', function () {
       news_title: 'Tips WFA dan Kolaborasi <em>Langsung ke Emailmu</em>',
       news_sub: 'Gabung komunitas dan dapatkan info lowongan kerja remote serta checklist WFA gratis.',
       newsletter_placeholder: 'Alamat email kamu',
-      newsletter_btn: 'Gabung Gratis →',
+      newsletter_btn: 'Gabung Gratis',
       back_to_top: 'Kembali ke atas ↑',
 
       floating_full: 'Komunitas WFA 💬',
@@ -300,14 +300,14 @@ document.addEventListener('DOMContentLoaded', function () {
       filter_creator: 'Creator',
       filter_wfa: 'Traveller',
       filter_income: 'AI and Manifesting',
-      add_to_cart: 'Get Access →',
+      add_to_cart: 'Get Access',
 
       bundle_eyebrow: 'WFA COACHING',
       bundle_title: 'Want to Start, but Still Unsure <em>Where to Begin?</em>',
       bundle_lead: 'Let’s map out your next steps together. Through live coaching, I will guide you through content creation, digital products, and remote work opportunities, tailored to your goals.',
       coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1,288+</span>',
       coaching_proof_label: 'Fellow Learners Who<br>Have Joined',
-      coaching_btn: 'Join Coaching →',
+      coaching_btn: 'Join Coaching',
 
       testi_eyebrow: 'TESTIMONIALS',
       testi_heading_swf: 'Real Stories <em>From Them</em>',
@@ -361,7 +361,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_nz_btn: 'Open NZ Field Guide',
       dest_bridge_title: 'Looking for recommendations in other cities?',
       dest_bridge_desc: 'I regularly share hidden work spots, cafe reviews, and visa tips in our WhatsApp group.',
-      dest_bridge_btn: 'Chat in the Community →',
+      dest_bridge_btn: 'Chat in the Community',
 
       stories_eyebrow: 'Travel Journey Map',
       stories_title: 'From a Village Working<br>While <em>Traveling the World</em>',
@@ -394,7 +394,7 @@ document.addEventListener('DOMContentLoaded', function () {
       news_title: 'WFA Tips and Updates <em>Straight to Your Inbox</em>',
       news_sub: 'Join the community and get weekly remote opportunities plus a free WFA starter checklist.',
       newsletter_placeholder: 'Your email address',
-      newsletter_btn: 'Join Free →',
+      newsletter_btn: 'Join Free',
       back_to_top: 'Back to top ↑',
 
       floating_full: 'WFA Community 💬',
@@ -564,11 +564,14 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   ];
 
+  const CTA_CIRCLE_ARROW_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>';
+  const CTA_CIRCLE_ARROW_SM_SVG = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></svg>';
+
   const toolkitGrid = document.getElementById('toolkit-grid');
   function renderToolkit() {
     if (!toolkitGrid) return;
     const lang = currentLang === 'en' ? 'en' : 'id';
-    const ctaLabel = (translations[lang] && translations[lang].add_to_cart) || 'Dapatkan Akses →';
+    const ctaLabel = (translations[lang] && translations[lang].add_to_cart) || 'Dapatkan Akses';
     toolkitGrid.innerHTML = TOOLKIT_ITEMS.map((t) => `
       <article class="toolkit-card reveal-up">
         <div class="toolkit-thumb">
@@ -585,6 +588,7 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
             <a href="${t.url}" target="_blank" rel="noopener noreferrer" class="btn btn-toolkit-buy">
               <span>${ctaLabel}</span>
+              <span class="cta-circle-icon cta-circle-icon--green cta-circle-icon--sm" aria-hidden="true">${CTA_CIRCLE_ARROW_SM_SVG}</span>
             </a>
           </div>
         </div>
@@ -629,6 +633,7 @@ document.addEventListener('DOMContentLoaded', function () {
               </div>
               <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="btn btn-full btn-product-buy">
                 <span>${ctaLabel}</span>
+                <span class="cta-circle-icon cta-circle-icon--yellow" aria-hidden="true">${CTA_CIRCLE_ARROW_SVG}</span>
               </a>
             </div>
           </article>
