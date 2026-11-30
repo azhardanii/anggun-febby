@@ -216,10 +216,7 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_q: 'Bagaimana kalau aku masih bingung mulai dari mana?',
       faq_4_a: 'Kamu bisa gabung komunitas WFA gratis terlebih dulu atau langsung chat tim lewat WhatsApp untuk arahan produk yang paling sesuai.',
 
-      back_to_top: 'Kembali ke atas ↑',
-
-      floating_full: 'Komunitas WFA 💬',
-      floating_short: 'Join',
+      floating_top: 'ke Atas',
       modal_btn: 'Lihat WFA Tools Buat Traveling'
     },
     en: {
@@ -389,10 +386,7 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_q: 'What if I’m unsure where to begin?',
       faq_4_a: 'Join the free WFA community first or chat via WhatsApp for recommendations on the best starting kit.',
 
-      back_to_top: 'Back to top ↑',
-
-      floating_full: 'WFA Community 💬',
-      floating_short: 'Join',
+      floating_top: 'to Top',
       modal_btn: 'Explore WFA Tools For Traveling'
     }
   };
@@ -1057,7 +1051,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // 5. SCROLL PROGRESS, FLOATING BUTTON dan MOBILE DRAWER
   // ==========================================================================
   const progressBar = document.getElementById('reading-progress');
-  const floatingBtn = document.getElementById('floating-join-wfa');
+  const floatingBtn = document.getElementById('floating-scroll-top');
   const heroSection = document.getElementById('hero');
   const siteHeader = document.querySelector('.site-header');
 
@@ -1092,7 +1086,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  document.getElementById('back-to-top')?.addEventListener('click', function (e) {
+  floatingBtn?.addEventListener('click', function (e) {
     e.preventDefault();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
