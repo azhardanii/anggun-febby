@@ -870,6 +870,7 @@ button:hover .cta-circle-icon {
 
 .btn-hero-outline--left {
   transform-origin: center left;
+  animation-delay: 0.9s;
 }
 
 .btn-hero-outline::before {
@@ -902,6 +903,7 @@ button:hover .cta-circle-icon {
 
 .btn-hero-outline--left::after {
   background: radial-gradient(circle at 15% 80%, rgba(247, 216, 74, 0.55) 0%, rgba(255, 255, 255, 0.25) 40%, transparent 70%);
+  animation-delay: 0.9s;
 }
 
 .btn-hero-outline:hover {
@@ -940,15 +942,20 @@ button:hover .cta-circle-icon {
 }
 
 .hero-click-icon--left {
-  left: -46px;
+  left: -36px;
   right: auto;
-  bottom: -38px;
-  rotate: -52deg;
+  bottom: -32px;
+  width: 58px;
+  height: 38px;
+  rotate: -48deg;
 }
 
 .hero-click-icon--left .hero-curved-arrow-svg {
+  width: 58px;
+  height: 38px;
   transform-origin: 80% 40%;
   animation-name: heroCurvedArrowNudgeLeft;
+  animation-delay: 0.9s;
 }
 
 @keyframes heroCurvedArrowNudge {
@@ -5195,17 +5202,25 @@ button:hover .cta-circle-icon {
     bottom: -44px;
   }
 
-  .hero-click-icon--left {
-    left: -30px;
-    right: auto;
-    bottom: -32px;
-    rotate: -60deg;
-  }
-
   .hero-click-icon .hero-curved-arrow-svg,
   .hero-click-icon svg {
     width: 60px;
     height: 38px;
+  }
+
+  .hero-click-icon--left {
+    width: 44px;
+    height: 28px;
+    left: -18px;
+    right: auto;
+    bottom: -24px;
+    rotate: -55deg;
+  }
+
+  .hero-click-icon--left .hero-curved-arrow-svg,
+  .hero-click-icon--left svg {
+    width: 44px;
+    height: 28px;
   }
 
   .pathways-band {
