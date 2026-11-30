@@ -3404,8 +3404,9 @@ button:hover .cta-circle-icon {
 }
 
 .community-join-btn {
-  background: linear-gradient(120deg, #74BA43 0%, var(--lime) 48%, var(--sun) 100%);
-  color: var(--deep) !important;
+  background: linear-gradient(120deg, #2E7D3F 0%, #5CA638 55%, #DFB300 100%);
+  color: #FFFFFF !important;
+  text-shadow: 0 1px 3px rgba(20, 48, 31, 0.32);
   border: 1.5px solid rgba(255, 255, 255, 0.9);
   border-bottom-color: rgba(46, 125, 63, 0.25);
   padding: 14px 18px 14px 32px;
