@@ -3946,10 +3946,10 @@ button:hover .cta-circle-icon {
 
 .dest-bridge-card h3 {
   font-family: var(--font-serif);
-  font-size: clamp(31px, 3.8vw, 52px);
+  font-size: clamp(22px, 2.3vw, 32px);
   font-weight: 800;
-  line-height: 1.09;
-  letter-spacing: -0.022em;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   margin: 0;
   color: var(--deep);
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
@@ -4934,10 +4934,14 @@ button:hover .cta-circle-icon {
   }
 
   .toolkit-section .section-heading,
-  .collab-cta-copy h2,
-  .dest-bridge-card h3 {
+  .collab-cta-copy h2 {
     font-size: clamp(28px, 7.5vw, 38px);
     line-height: 1.1;
+  }
+
+  .dest-bridge-card h3 {
+    font-size: clamp(20px, 5.4vw, 26px);
+    line-height: 1.16;
   }
 
   .pathways-intro .section-heading,
@@ -5129,11 +5133,11 @@ button:hover .cta-circle-icon {
   }
 
   .collab-cta-section {
-    padding: 68px 0 96px;
+    padding: 28px 0 96px;
   }
 
   .faq-section {
-    padding: 88px 0 98px;
+    padding: 80px 0 44px;
   }
 
   .free-starter-card {

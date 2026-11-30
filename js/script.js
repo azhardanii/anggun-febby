@@ -63,10 +63,10 @@ document.addEventListener('DOMContentLoaded', function () {
       story_play: '▶ Putar',
 
       pathways_title: 'Temukan Peluang Kerja<br class="hero-br-desktop"> dari <em>Seluruh Dunia</em>',
-      pathways_sub: 'Punya mimpi jadi digital nomad seperti aku? Temukan langkah awal untuk mendapatkan pekerjaan remote, klien lokal hingga internasional, dan membangun penghasilan dari mana saja.',
+      pathways_sub: 'Punya mimpi jadi <em>digital nomad</em> seperti aku? Temukan langkah awal untuk mendapatkan pekerjaan <em>remote</em>, klien lokal hingga internasional, dan membangun penghasilan dari mana saja.',
       pathways_cta: 'Mulai dari Sini',
       free_intro_title: 'Ingin Punya Penghasilan dari <em>Produk Digital?</em>',
-      free_intro_desc: 'Kamu bisa dapet passive income harian dengan cara ini.<br class="hero-br-desktop"> Cukup buat sekali, lalu jual berkali-kali.',
+      free_intro_desc: 'Kamu bisa dapet <em>passive income</em> harian dengan cara ini.<br class="hero-br-desktop"> Cukup buat sekali, lalu jual berkali-kali.',
       free_intro_cta: 'Pelajari dari Sini',
       free_badge: '🎁 Gratis · Bayar Suka-Suka',
       free_title: 'Mengenal WFA dari<br><span><em>Product Digital</em></span> with Lynk',
@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
       hero_title: 'Work Anywhere.<br><em class="travel-brush">Travel</em> Everywhere.',
-      hero_sub: '<strong style="font-size:22px">Hai aku Anggun,</strong> seorang digital nomad yang bekerja sambil keliling dunia.<br class="hero-br-desktop"> Aku berbagi cara membangun penghasilan dari dunia digital<br class="hero-br-desktop"> dan menemukan peluang global agar kamu juga bisa bekerja dari mana saja.',
+      hero_sub: '<strong style="font-size:22px">Hai aku Anggun,</strong> seorang <em>digital nomad</em> yang bekerja sambil keliling dunia.<br class="hero-br-desktop"> Aku berbagi cara membangun penghasilan dari dunia digital<br class="hero-br-desktop"> dan menemukan peluang global agar kamu juga bisa <em>bekerja dari mana saja</em>.',
       hero_cta_primary: 'Jelajahi Peluang WFA',
       hero_cta_secondary: 'Mulai Coaching',
       hero_scroll: 'Scroll ke bawah',
@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       bundle_eyebrow: 'COACHING WFA',
       bundle_title: 'Ingin Mulai, tapi Masih Bingung <em>Harus dari Mana?</em>',
-      bundle_lead: 'Mari susun langkahmu bersamaku. Lewat coaching langsung, aku akan mendampingimu memahami content creation, produk digital, dan peluang kerja remote, dirancang sesuai tujuanmu.',
+      bundle_lead: 'Mari susun langkahmu bersamaku. Lewat <em>coaching</em> langsung, aku akan mendampingimu memahami <em>content creation</em>, produk digital, dan peluang kerja <em>remote</em>, dirancang sesuai tujuanmu.',
       coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1.288+</span>',
       coaching_proof_label: 'Teman Belajar yang<br>Telah Bergabung',
       coaching_btn: 'Daftar Coaching',
@@ -184,12 +184,12 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_nz_blurb: 'Bekerja dikelilingi pegunungan salju dan danau alpine Queenstown. Destinasi impian untuk deep work dan mindful remote living sejati.',
       dest_nz_cost: '$1.200 - $2.000 / bln',
       dest_nz_btn: 'Buka Field Guide NZ',
-      dest_bridge_title: 'Mau Rekomendasi <em>Kota atau Negara</em> Lainnya?',
+      dest_bridge_title: 'Mau Rekomendasi<br><em>Kota atau Negara</em> Lainnya?',
       dest_bridge_btn: 'Ngobrol di Komunitas',
 
       stories_eyebrow: 'Cerita Perjalanan',
       stories_title: 'Dari Desa Bisa Kerja<br>Sambil <em>Keliling Dunia</em>',
-      stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai content creator, mendapat passive income dari produk digital, bekerja dengan klien lokal hingga internasional, bebas kerja dari mana saja sambil keliling dunia, dan slow living di beberapa negara.',
+      stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai <em>content creator</em>, mendapat <em>passive income</em> dari produk digital, bekerja dengan <em>klien lokal hingga internasional</em>, bebas kerja dari mana saja sambil keliling dunia, dan slow living di beberapa negara.',
       stories_follow: 'Cerita Selengkapnya',
 
       connect_eyebrow: 'MEDIA SOSIAL dan KONTEN',
@@ -234,7 +234,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
       hero_title: 'Work Anywhere.<br><em class="travel-brush">Travel</em> Everywhere.',
-      hero_sub: `<strong style="font-size:22px">Hi I'm Anggun,</strong> a digital nomad working while traveling the world.<br class="hero-br-desktop"> I share how to build income in the digital world<br class="hero-br-desktop"> and discover global opportunities so you can work from anywhere too.`,
+      hero_sub: `<strong style="font-size:22px">Hi I'm Anggun,</strong> a <em>digital nomad</em> working while traveling the world.<br class="hero-br-desktop"> I share how to build income in the digital world<br class="hero-br-desktop"> and discover global opportunities so you can <em>work from anywhere</em> too.`,
       hero_cta_primary: 'Explore WFA Opportunities',
       hero_cta_secondary: 'Start Coaching',
       hero_scroll: 'Scroll down',
@@ -251,7 +251,7 @@ document.addEventListener('DOMContentLoaded', function () {
       story_play: '▶ Play',
 
       pathways_title: 'Find Work Opportunities<br class="hero-br-desktop"> <em>Around the World</em>',
-      pathways_sub: 'Dreaming of becoming a digital nomad like me? Discover your first steps to landing remote work, working with local and international clients, and building income from anywhere.',
+      pathways_sub: 'Dreaming of becoming a <em>digital nomad</em> like me? Discover your first steps to landing <em>remote</em> work, working with local and international clients, and building income from anywhere.',
       pathways_cta: 'Start Here',
       path_1_label: 'Local',
       path_1_badge: 'Weekly Local Openings',
@@ -269,7 +269,7 @@ document.addEventListener('DOMContentLoaded', function () {
       path_3_btn: 'Explore Database',
 
       free_intro_title: 'Want to Earn Income from <em>Digital Products?</em>',
-      free_intro_desc: 'You don’t have to work in an office to start making money. Learn how to create and sell digital products that can become a reliable source of passive income. Create once, sell over and over again.',
+      free_intro_desc: 'You don’t have to work in an office to start making money. Learn how to create and sell digital products that can become a reliable source of <em>passive income</em>. Create once, sell over and over again.',
       free_intro_cta: 'Learn from Here',
       free_badge: '🎁 Free · Pay What You Want',
       free_title: 'Getting Started with WFA<br>via <span><em>Digital Products</em></span> on Lynk',
@@ -299,7 +299,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       bundle_eyebrow: 'WFA COACHING',
       bundle_title: 'Want to Start, but Still Unsure <em>Where to Begin?</em>',
-      bundle_lead: 'Let’s map out your next steps together. Through live coaching, I will guide you through content creation, digital products, and remote work opportunities, tailored to your goals.',
+      bundle_lead: 'Let’s map out your next steps together. Through live <em>coaching</em>, I will guide you through <em>content creation</em>, digital products, and <em>remote</em> work opportunities, tailored to your goals.',
       coaching_proof_num: '<span class="proof-amp">&amp;</span> <span class="proof-digits">1,288+</span>',
       coaching_proof_label: 'Fellow Learners Who<br>Have Joined',
       coaching_btn: 'Join Coaching',
@@ -355,12 +355,12 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_nz_blurb: 'Work surrounded by snow-capped peaks and Queenstown’s alpine lakes. A dream destination for deep work and mindful remote living.',
       dest_nz_cost: '$1,200 - $2,000 / mo',
       dest_nz_btn: 'Open NZ Field Guide',
-      dest_bridge_title: 'Want Recommendations for <em>Other Cities or Countries?</em>',
+      dest_bridge_title: 'Want Recommendations for<br><em>Other Cities or Countries?</em>',
       dest_bridge_btn: 'Chat in the Community',
 
       stories_eyebrow: 'Travel Journey Map',
       stories_title: 'From a Village Working<br>While <em>Traveling the World</em>',
-      stories_sub: 'I used to be a village kid fighting through scholarships just to stay in school. Today, I create content, earn passive income from digital products, work with local and international clients, and enjoy the freedom to work from anywhere while traveling the world and slow living across countries.',
+      stories_sub: 'I used to be a village kid fighting through scholarships just to stay in school. Today, I create <em>content</em>, earn <em>passive income</em> from digital products, work with <em>local and international clients</em>, and enjoy the freedom to work from anywhere while traveling the world and slow living across countries.',
       stories_follow: 'Read Full Story',
 
       connect_eyebrow: 'SOCIALS and CONTENT',
