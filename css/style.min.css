@@ -832,6 +832,18 @@ button:hover .cta-circle-icon {
   box-shadow: 0 4px 10px rgba(20, 48, 31, 0.24), inset 0 1px 1px rgba(255, 255, 255, 0.72);
 }
 
+.hero-cta-row .btn.btn-hero-icon-left {
+  padding: 12px 24px 12px 14px;
+}
+
+.hero-cta-row .btn.btn-hero-icon-right-down:hover .cta-circle-icon {
+  transform: translate(2px, 2px);
+}
+
+.hero-cta-row .btn.btn-hero-icon-left:hover .cta-circle-icon {
+  transform: translate(-2px, 2px);
+}
+
 .hero-btn-cue-wrap {
   position: relative;
   display: inline-flex;
@@ -5161,6 +5173,10 @@ button:hover .cta-circle-icon {
   .hero-cta-row .btn:not(.btn-hero-outline) {
     padding: 9px 11px 9px 18px;
     gap: 8px;
+  }
+
+  .hero-cta-row .btn.btn-hero-icon-left {
+    padding: 9px 18px 9px 11px;
   }
 
   .hero-cta-row .cta-circle-icon {
