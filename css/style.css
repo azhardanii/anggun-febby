@@ -1151,11 +1151,11 @@ video {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: clamp(28px, 3.6vw, 48px);
+  gap: clamp(24px, 2.8vw, 40px);
 }
 
 .pathways-intro {
-  flex: 0 0 42%;
+  flex: 0 0 58%;
   min-width: 0;
   text-align: left;
   max-width: none;
@@ -1172,19 +1172,27 @@ video {
 .pathways-intro .section-lead {
   font-size: 15px;
   line-height: 1.6;
-  max-width: 48ch;
+  max-width: 52ch;
   margin: 0;
 }
 
 .pathways-layout .remote-hub-card {
-  flex: 1 1 58%;
+  flex: 1 1 42%;
   min-width: 0;
-  padding: clamp(22px, 2.4vw, 32px);
+  padding: clamp(20px, 2.2vw, 28px);
 }
 
 .pathways-layout .remote-hub-grid {
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 20px;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.pathways-layout .remote-hub-visual {
+  order: -1;
+}
+
+.pathways-layout .remote-hub-laptop img {
+  aspect-ratio: 16 / 10;
 }
 
 .pathways-layout .remote-mini-card {
@@ -1203,6 +1211,8 @@ video {
 }
 
 .pathways-layout .remote-hub-btn {
+  width: 100%;
+  justify-content: center;
   padding: 12px 20px;
   font-size: 14px;
 }
@@ -1541,10 +1551,15 @@ video {
 
 .remote-hub-visual {
   min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
 }
 
 .remote-hub-laptop {
   position: relative;
+  width: 100%;
   border-radius: 22px;
   padding: 8px;
   background: rgba(255, 255, 255, 0.96);
@@ -1566,9 +1581,6 @@ video {
 }
 
 .remote-hub-badge {
-  position: absolute;
-  top: 18px;
-  left: 18px;
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -4523,7 +4535,7 @@ video {
 
   .pathways-intro {
     flex: none;
-    max-width: 720px;
+    max-width: 100%;
     order: -1;
   }
 
@@ -4536,6 +4548,18 @@ video {
   .pathways-layout .remote-hub-grid {
     grid-template-columns: 1.08fr 0.92fr;
     gap: clamp(24px, 4vw, 48px);
+  }
+
+  .pathways-layout .remote-hub-visual {
+    order: 0;
+  }
+
+  .pathways-layout .remote-hub-laptop img {
+    aspect-ratio: 1 / 1;
+  }
+
+  .pathways-layout .remote-hub-btn {
+    width: auto;
   }
 
   .products-grid,
@@ -4631,7 +4655,8 @@ video {
     justify-content: flex-start;
   }
 
-  .remote-hub-visual {
+  .remote-hub-visual,
+  .pathways-layout .remote-hub-visual {
     order: -1;
   }
 
@@ -4885,8 +4910,6 @@ video {
   }
 
   .remote-hub-badge {
-    top: 14px;
-    left: 14px;
     font-size: 11px;
     padding: 5px 12px;
   }

@@ -78,7 +78,6 @@ document.addEventListener('DOMContentLoaded', function () {
       free_note: 'Akses instan via Lynk.id',
 
       remote_pill: 'Remote Work dan Opportunities',
-      remote_title: 'Temukan Peluang Kerja di <em>Seluruh Dunia</em>',
       remote_desc: 'Akses database lowongan, program, dan tools untuk bekerja dari mana saja.',
       remote_card_4: 'Work dan Travel Dashboard',
 
@@ -284,7 +283,6 @@ document.addEventListener('DOMContentLoaded', function () {
       free_note: 'Instant access via Lynk.id',
 
       remote_pill: 'Remote Work and Opportunities',
-      remote_title: 'Discover Work Opportunities <em>Worldwide</em>',
       remote_desc: 'Access a curated database of remote jobs, global programs, and tools to work from anywhere.',
       remote_card_4: 'Work and Travel Dashboard',
 
