@@ -1208,6 +1208,14 @@ video {
   margin: 0;
 }
 
+.pathways-start-cta {
+  margin-top: 20px;
+}
+
+.pathways-start-cta:hover .free-starter-intro-icon {
+  transform: translateX(3px);
+}
+
 .pathways-layout .remote-hub-card {
   flex: 1 1 42%;
   min-width: 0;
@@ -2865,26 +2873,27 @@ video {
 
 .travel-hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.25fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 0.9fr);
   gap: clamp(24px, 3vw, 44px);
   align-items: center;
   margin-bottom: 58px;
 }
 
-.travel-hero-left {
+.travel-hero-collage-left {
+  position: relative;
   min-width: 0;
-  padding: 6px;
+  padding: 8px 20px 26px 0;
 }
 
 .travel-photo-side {
   margin: 0;
-  width: 100%;
+  width: 88%;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.14);
   border-radius: 20px;
   padding: 8px;
   box-shadow: 0 18px 42px rgba(20, 50, 25, 0.12);
-  transform: rotate(1.6deg);
+  transform: rotate(-1.6deg);
 }
 
 .travel-photo-side img {
@@ -2912,7 +2921,7 @@ video {
   font-weight: 800;
   letter-spacing: -0.01em;
   line-height: 1.2;
-  color: var(--deep);
+  color: var(--green);
   padding: 9px 22px;
   border-radius: 999px;
   max-width: 100%;
@@ -2939,7 +2948,7 @@ video {
   font-weight: 700;
   letter-spacing: -0.015em;
   line-height: 1.14;
-  color: var(--deep);
+  color: var(--green);
   margin-bottom: 12px;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
@@ -2947,13 +2956,39 @@ video {
 .travel-hero-subtitle {
   font-size: clamp(15px, 1.25vw, 17px);
   line-height: 1.56;
-  color: #364B3A;
+  color: var(--green);
   max-width: 400px;
   margin: 0 auto 22px;
 }
 
 .travel-hashtag-cta {
   justify-content: center;
+  gap: 11px;
+  padding: 10px 14px 10px 24px;
+  background: linear-gradient(135deg, var(--green) 0%, #246D34 100%);
+  color: var(--bg);
+}
+
+.travel-hashtag-cta:hover {
+  background: linear-gradient(135deg, #246D34 0%, var(--deep) 100%);
+}
+
+.travel-hashtag-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FFF3B0 0%, var(--sun) 100%);
+  color: var(--green);
+  box-shadow: 0 4px 10px rgba(20, 48, 31, 0.24), inset 0 1px 1px rgba(255, 255, 255, 0.72);
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease-fluid);
+}
+
+.travel-hashtag-cta:hover .travel-hashtag-icon {
+  transform: translate(2px, -2px);
 }
 
 .travel-banner-btn {
@@ -2971,20 +3006,20 @@ video {
   box-shadow: 0 16px 32px -4px rgba(27, 94, 43, 0.38);
 }
 
-.travel-hero-collage {
-  position: relative;
-  padding: 8px 20px 26px 0;
+.travel-hero-right {
+  min-width: 0;
+  padding: 6px;
 }
 
 .travel-photo-main {
   margin: 0;
-  width: 88%;
+  width: 100%;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.14);
   border-radius: 20px;
   padding: 8px;
   box-shadow: 0 18px 42px rgba(20, 50, 25, 0.12);
-  transform: rotate(-1.6deg);
+  transform: rotate(1.6deg);
 }
 
 .travel-photo-main img {
@@ -2999,8 +3034,8 @@ video {
   right: 0;
   bottom: 0;
   margin: 0;
-  width: 40%;
-  max-width: 210px;
+  width: 44%;
+  max-width: 200px;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.16);
   border-radius: 18px;
@@ -3078,7 +3113,7 @@ video {
   left: 12px;
   bottom: 12px;
   background: rgba(255, 255, 255, 0.94);
-  color: var(--deep);
+  color: var(--green);
   font-size: 12px;
   font-weight: 700;
   padding: 4px 12px;
@@ -3096,7 +3131,7 @@ video {
 .trip-card-body h4 {
   font-family: var(--font-serif);
   font-size: 19px;
-  color: var(--deep);
+  color: var(--green);
   margin: 0 0 6px;
 }
 
@@ -5073,10 +5108,15 @@ video {
     margin-bottom: 36px;
   }
 
-  .travel-hero-left {
-    max-width: 340px;
+  .travel-hero-collage-left {
+    padding: 8px 12px 22px 0;
+    max-width: 420px;
     margin: 0 auto;
     width: 100%;
+  }
+
+  .travel-photo-side {
+    width: 90%;
   }
 
   .travel-hero-badge {
@@ -5095,15 +5135,11 @@ video {
     font-size: 14px;
   }
 
-  .travel-hero-collage {
-    padding: 8px 12px 22px 0;
-    max-width: 420px;
+  .travel-hero-right {
+    max-width: 340px;
     margin: 0 auto;
     width: 100%;
-  }
-
-  .travel-photo-main {
-    width: 90%;
+    padding: 6px;
   }
 
   .travel-photo-inset {

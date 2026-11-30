@@ -64,9 +64,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
       pathways_title: 'Temukan Peluang Kerja<br class="hero-br-desktop"> dari <em>Seluruh Dunia</em>',
       pathways_sub: 'Punya mimpi jadi digital nomad seperti aku? Temukan langkah awal untuk mendapatkan pekerjaan remote, klien lokal hingga internasional, dan membangun penghasilan dari mana saja.',
+      pathways_cta: 'Mulai dari Sini',
       free_intro_title: 'Ingin Punya Penghasilan dari <em>Produk Digital?</em>',
       free_intro_desc: 'Kamu bisa dapet passive income harian dengan cara ini.<br class="hero-br-desktop"> Cukup buat sekali, lalu jual berkali-kali.',
-      free_intro_cta: 'Mulai dari Sini',
+      free_intro_cta: 'Pelajari dari Sini',
       free_badge: '🎁 Gratis · Bayar Suka-Suka',
       free_title: 'Mengenal WFA dari<br><span><em>Product Digital</em></span> with Lynk',
       free_desc: 'Baru mau mulai membangun penghasilan dari produk digital agar bisa kerja fleksibel dari mana saja? Mulai langkah pertamamu lewat panduan pengantar ini dengan sistem <strong>bayar suka-suka (mulai dari Rp 0)</strong>.',
@@ -256,6 +257,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       pathways_title: 'Find Work Opportunities<br class="hero-br-desktop"> <em>Around the World</em>',
       pathways_sub: 'Dreaming of becoming a digital nomad like me? Discover your first steps to landing remote work, working with local and international clients, and building income from anywhere.',
+      pathways_cta: 'Start Here',
       path_1_label: 'Local',
       path_1_badge: 'Weekly Local Openings',
       path_1_heading: 'Find Local Remote Jobs',
@@ -273,7 +275,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       free_intro_title: 'Want to Earn Income from <em>Digital Products?</em>',
       free_intro_desc: 'You don’t have to work in an office to start making money. Learn how to create and sell digital products that can become a reliable source of passive income. Create once, sell over and over again.',
-      free_intro_cta: 'Start Here',
+      free_intro_cta: 'Learn from Here',
       free_badge: '🎁 Free · Pay What You Want',
       free_title: 'Getting Started with WFA<br>via <span><em>Digital Products</em></span> on Lynk',
       free_desc: 'Ready to start building digital product income so you can work flexibly from anywhere? Take your first step with this starter guide on a <strong>pay-what-you-want basis (starting from Rp 0)</strong>.',
