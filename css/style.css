@@ -192,6 +192,7 @@ video {
 .free-starter-title em,
 .travel-hero-title em,
 .collab-cta-copy h2 em,
+.dest-bridge-card h3 em,
 .faq-heading em,
 .swf-testi-heading em {
   font-family: inherit;
@@ -2033,8 +2034,8 @@ button:hover .cta-circle-icon {
 
 .book-stage {
   position: relative;
-  background: linear-gradient(145deg, #FFF7CC 0%, #FCEB9C 100%);
-  border: 1px solid var(--line);
+  background: linear-gradient(135deg, #FFE458 0%, #F7D84A 48%, #DFBE26 100%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
   border-radius: 14px;
   height: 220px;
   display: flex;
@@ -3896,31 +3897,62 @@ button:hover .cta-circle-icon {
 }
 
 .dest-bridge-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 24px 28px;
+  background: linear-gradient(135deg,
+      rgba(255, 255, 255, 0.86) 0%,
+      rgba(255, 243, 176, 0.72) 52%,
+      rgba(207, 229, 107, 0.56) 100%);
+  backdrop-filter: blur(18px) saturate(190%) brightness(104%);
+  -webkit-backdrop-filter: blur(18px) saturate(190%) brightness(104%);
+  border: 1.5px solid rgba(255, 255, 255, 0.96);
+  border-bottom-color: rgba(46, 125, 63, 0.22);
+  border-right-color: rgba(255, 255, 255, 0.65);
+  box-shadow:
+    0 12px 28px -6px rgba(27, 94, 43, 0.20),
+    0 4px 14px rgba(247, 216, 74, 0.34),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.98),
+    inset 0 -1.5px 2px rgba(46, 125, 63, 0.08);
+  border-radius: 26px;
+  padding: clamp(24px, 3vw, 36px) clamp(24px, 3.6vw, 44px);
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 20px;
+  transition: transform 0.25s var(--ease-fluid), box-shadow 0.25s var(--ease-fluid), background 0.25s ease;
+}
+
+.dest-bridge-card:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg,
+      rgba(255, 255, 255, 0.94) 0%,
+      rgba(255, 243, 176, 0.88) 52%,
+      rgba(207, 229, 107, 0.72) 100%);
+  box-shadow:
+    0 16px 34px -6px rgba(27, 94, 43, 0.26),
+    0 6px 18px rgba(247, 216, 74, 0.44),
+    inset 0 1.5px 2px rgba(255, 255, 255, 1);
+}
+
+.dest-bridge-card > div {
+  flex: 1 1 520px;
+  min-width: 0;
 }
 
 .dest-bridge-card .btn {
   padding: 10px 14px 10px 22px;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .dest-bridge-card h3 {
-  font-size: 20px;
-  margin-bottom: 4px;
-  color: var(--green);
-}
-
-.dest-bridge-card p {
-  font-size: 14px;
-  color: var(--green);
+  font-family: var(--font-serif);
+  font-size: clamp(31px, 3.8vw, 52px);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -0.022em;
+  margin: 0;
+  color: var(--deep);
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
 /* ==========================================================================
@@ -4902,7 +4934,8 @@ button:hover .cta-circle-icon {
   }
 
   .toolkit-section .section-heading,
-  .collab-cta-copy h2 {
+  .collab-cta-copy h2,
+  .dest-bridge-card h3 {
     font-size: clamp(28px, 7.5vw, 38px);
     line-height: 1.1;
   }
@@ -4913,10 +4946,15 @@ button:hover .cta-circle-icon {
   .upcoming-trips-head .section-heading,
   .community-header .section-heading,
   .products-section .section-heading,
-  .dest-header .section-heading,
   .faq-heading {
     font-size: clamp(34px, 9vw, 48px);
     line-height: 1.08;
+  }
+
+  .dest-header .section-heading {
+    font-size: clamp(19px, 5.1vw, 36px);
+    line-height: 1.14;
+    white-space: nowrap;
   }
 
   .free-starter-intro {
@@ -4931,10 +4969,19 @@ button:hover .cta-circle-icon {
   .travel-hero-lead,
   .travel-banner-copy p,
   .collab-cta-copy p,
-  .dest-bridge-card p,
   .faq-body p {
     font-size: 12.5px;
     line-height: 1.5;
+  }
+
+  .dest-header .section-lead {
+    font-size: clamp(9.2px, 2.48vw, 13px);
+    line-height: 1.45;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+    max-width: none;
+    margin-left: -10px;
+    margin-right: -10px;
   }
 
   .pathway-desc,
@@ -5321,8 +5368,13 @@ button:hover .cta-circle-icon {
   }
 
   .dest-bridge-card {
-    padding: 20px 16px;
+    padding: 24px 20px;
     margin-top: 42px;
+  }
+
+  .dest-bridge-card .btn {
+    width: 100%;
+    justify-content: center;
   }
 
   .faq-list {

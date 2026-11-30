@@ -184,8 +184,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_nz_blurb: 'Bekerja dikelilingi pegunungan salju dan danau alpine Queenstown. Destinasi impian untuk deep work dan mindful remote living sejati.',
       dest_nz_cost: '$1.200 - $2.000 / bln',
       dest_nz_btn: 'Buka Field Guide NZ',
-      dest_bridge_title: 'Mau rekomendasi kafe atau kota lainnya?',
-      dest_bridge_desc: 'Aku sering sharing spot kerja tersembunyi, update visa nomad, dan suasana kafe baru di grup WhatsApp.',
+      dest_bridge_title: 'Mau Rekomendasi <em>Kota atau Negara</em> Lainnya?',
       dest_bridge_btn: 'Ngobrol di Komunitas',
 
       stories_eyebrow: 'Cerita Perjalanan',
@@ -356,8 +355,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_nz_blurb: 'Work surrounded by snow-capped peaks and Queenstown’s alpine lakes. A dream destination for deep work and mindful remote living.',
       dest_nz_cost: '$1,200 - $2,000 / mo',
       dest_nz_btn: 'Open NZ Field Guide',
-      dest_bridge_title: 'Looking for recommendations in other cities?',
-      dest_bridge_desc: 'I regularly share hidden work spots, cafe reviews, and visa tips in our WhatsApp group.',
+      dest_bridge_title: 'Want Recommendations for <em>Other Cities or Countries?</em>',
       dest_bridge_btn: 'Chat in the Community',
 
       stories_eyebrow: 'Travel Journey Map',
