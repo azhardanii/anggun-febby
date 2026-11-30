@@ -2933,9 +2933,9 @@ button:hover .cta-circle-icon {
   margin: 0 auto;
   width: 82%;
   background: #FFFFFF;
-  border: 1px solid rgba(46, 125, 63, 0.14);
-  border-radius: 20px;
-  padding: 8px;
+  border: 1px solid rgba(46, 125, 63, 0.10);
+  border-radius: 16px;
+  padding: 4px;
   box-shadow: 0 18px 42px rgba(20, 50, 25, 0.12);
   transform: rotate(-1.6deg);
 }
@@ -2943,7 +2943,7 @@ button:hover .cta-circle-icon {
 .travel-photo-side img {
   width: 100%;
   height: auto;
-  border-radius: 14px;
+  border-radius: 13px;
   display: block;
 }
 
@@ -3059,9 +3059,9 @@ button:hover .cta-circle-icon {
   margin: 0;
   width: 100%;
   background: #FFFFFF;
-  border: 1px solid rgba(46, 125, 63, 0.14);
-  border-radius: 20px;
-  padding: 8px;
+  border: 1px solid rgba(46, 125, 63, 0.10);
+  border-radius: 16px;
+  padding: 4px;
   box-shadow: 0 18px 42px rgba(20, 50, 25, 0.12);
   transform: rotate(1.6deg);
 }
@@ -3069,21 +3069,21 @@ button:hover .cta-circle-icon {
 .travel-photo-main img {
   width: 100%;
   height: auto;
-  border-radius: 14px;
+  border-radius: 13px;
   display: block;
 }
 
 .travel-photo-inset {
   position: absolute;
-  right: 12%;
+  right: 0;
   bottom: 0;
   margin: 0;
   width: 35%;
   max-width: 162px;
   background: #FFFFFF;
-  border: 1px solid rgba(46, 125, 63, 0.16);
-  border-radius: 18px;
-  padding: 6px;
+  border: 1px solid rgba(46, 125, 63, 0.10);
+  border-radius: 14px;
+  padding: 3px;
   box-shadow: 0 16px 36px rgba(20, 50, 25, 0.18);
   transform: rotate(3.2deg);
   z-index: 2;
@@ -3092,7 +3092,7 @@ button:hover .cta-circle-icon {
 .travel-photo-inset img {
   width: 100%;
   height: auto;
-  border-radius: 13px;
+  border-radius: 11px;
   display: block;
 }
 
@@ -3104,9 +3104,9 @@ button:hover .cta-circle-icon {
   width: 34%;
   max-width: 155px;
   background: #FFFFFF;
-  border: 1px solid rgba(46, 125, 63, 0.16);
-  border-radius: 18px;
-  padding: 6px;
+  border: 1px solid rgba(46, 125, 63, 0.10);
+  border-radius: 14px;
+  padding: 3px;
   box-shadow: 0 16px 36px rgba(20, 50, 25, 0.18);
   transform: rotate(-4deg);
   z-index: 2;
@@ -3115,7 +3115,7 @@ button:hover .cta-circle-icon {
 .travel-photo-inset-left img {
   width: 100%;
   height: auto;
-  border-radius: 13px;
+  border-radius: 11px;
   display: block;
 }
 
@@ -5225,7 +5225,7 @@ button:hover .cta-circle-icon {
   .travel-photo-inset {
     width: 36%;
     max-width: 155px;
-    right: 10%;
+    right: 0;
   }
 
   .travel-photo-inset-left {
