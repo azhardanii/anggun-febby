@@ -155,9 +155,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
       comm_eyebrow: 'Komunitas Pekerja WFA',
       comm_title: 'Work And Travel <em>Better Together</em>',
-      comm_sub: 'Temukan koneksi baru bersama remote worker, creator, dan traveler.',
+      comm_sub: 'Temukan koneksi baru bersama remote worker, creator, dan traveler. Let\'s earn, learn, and explore together!',
 
-      collab_badge: '💼 BRAND COLLABORATION',
+      collab_badge: '💼 Collaboration',
       collab_title: 'Punya Ide Seru?<br><em>Mari Wujudkan Bersama!</em>',
       collab_desc: 'Terbuka untuk kolaborasi dengan brand, bisnis, dan partner yang ingin menciptakan karya serta pengalaman bermakna bersama.',
       collab_btn: 'Mulai Diskusi',
@@ -330,9 +330,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
       comm_eyebrow: 'Global WFA Community',
       comm_title: 'Work And Travel <em>Better Together</em>',
-      comm_sub: 'Find new connections with remote workers, creators, and travelers.',
+      comm_sub: 'Find new connections with remote workers, creators, and travelers. Let\'s earn, learn, and explore together!',
 
-      collab_badge: '💼 BRAND COLLABORATION',
+      collab_badge: '💼 Collaboration',
       collab_title: 'Have an Exciting Idea?<br><em>Let’s Bring It to Life Together!</em>',
       collab_desc: 'Open for collaboration with brands, businesses, and partners who want to create meaningful work and experiences together.',
       collab_btn: 'Start a Conversation',
