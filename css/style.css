@@ -4946,11 +4946,11 @@ button:hover .cta-circle-icon {
 
 @media (max-width: 768px) {
   .wrap {
-    padding: 0 24px;
+    padding: 0 28px;
   }
 
   .section {
-    padding: 68px 0;
+    padding: 84px 0;
   }
 
   .section-heading,
@@ -5098,19 +5098,19 @@ button:hover .cta-circle-icon {
   }
 
   .pathways-band {
-    padding: 58px 0 56px;
+    padding: 72px 0 72px;
   }
 
   .pathways-layout {
-    gap: 28px;
+    gap: 36px;
   }
 
   .free-starter-section {
-    padding: 56px 0 68px;
+    padding: 72px 0 84px;
   }
 
   .free-starter-intro {
-    margin-bottom: 30px;
+    margin-bottom: 36px;
   }
 
   .bundles-section,
@@ -5118,24 +5118,29 @@ button:hover .cta-circle-icon {
   .travel-together-section,
   .community-section,
   .dest-section {
-    padding: 68px 0;
+    padding: 84px 0;
   }
 
   .toolkit-section,
   .products-section {
-    padding: 62px 0;
+    padding: 76px 0;
+  }
+
+  .products-header,
+  .dest-header {
+    margin-bottom: 32px;
   }
 
   .collab-cta-section {
-    padding: 52px 0 60px;
+    padding: 68px 0 76px;
   }
 
   .faq-section {
-    padding: 60px 0 72px;
+    padding: 76px 0 88px;
   }
 
   .cta-news-section {
-    padding: 56px 0 72px;
+    padding: 68px 0 88px;
   }
 
   .free-starter-card {
@@ -5192,7 +5197,7 @@ button:hover .cta-circle-icon {
   .upcoming-trips-grid,
   .dest-cards-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 32px;
   }
 
   .closing-action-card {
@@ -5205,7 +5210,7 @@ button:hover .cta-circle-icon {
 
   .coaching-grid {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 36px;
   }
 
   .remote-hub-card {
@@ -5255,8 +5260,8 @@ button:hover .cta-circle-icon {
 
   .remote-hub-mini-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 8px;
-    margin-bottom: 16px;
+    gap: 12px;
+    margin-bottom: 18px;
   }
 
   .remote-mini-card {
@@ -5275,12 +5280,17 @@ button:hover .cta-circle-icon {
   }
 
   .travel-hero-grid {
-    gap: 30px;
-    margin-bottom: 52px;
+    gap: 36px;
+    margin-bottom: 64px;
   }
 
   .upcoming-trips-head {
-    margin-bottom: 32px;
+    margin-bottom: 36px;
+  }
+
+  .marquee-container,
+  .marquee-row {
+    gap: 22px;
   }
 
   .travel-hero-collage-left {
@@ -5375,11 +5385,11 @@ button:hover .cta-circle-icon {
 
   .dest-bridge-card {
     padding: 20px 16px;
-    margin-top: 28px;
+    margin-top: 36px;
   }
 
   .faq-list {
-    gap: 14px;
+    gap: 18px;
   }
 
   .faq-item {
@@ -5414,8 +5424,8 @@ button:hover .cta-circle-icon {
 
   .bundles-head-row {
     grid-template-columns: 1fr;
-    gap: 20px;
-    margin-bottom: 28px;
+    gap: 24px;
+    margin-bottom: 36px;
   }
 
   .bundles-head {
