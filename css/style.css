@@ -3368,6 +3368,16 @@ button:hover .cta-circle-icon {
   margin-bottom: 12px;
 }
 
+.community-header .section-lead {
+  max-width: none;
+}
+
+@media (min-width: 1024px) {
+  .community-header .section-lead {
+    white-space: nowrap;
+  }
+}
+
 .marquee-container {
   display: flex;
   flex-direction: column;
