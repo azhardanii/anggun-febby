@@ -1957,9 +1957,9 @@ button:hover .cta-circle-icon {
 }
 
 .toolkit-section .section-heading {
-  font-size: clamp(24px, 2.8vw, 38px);
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  font-size: clamp(31px, 3.8vw, 52px);
+  line-height: 1.09;
+  letter-spacing: -0.022em;
   margin-bottom: 12px;
 }
 
@@ -4240,7 +4240,7 @@ button:hover .cta-circle-icon {
   padding: 68px 52px;
   min-height: 310px;
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
+  grid-template-columns: 1.45fr 0.55fr;
   gap: 32px;
   align-items: center;
   box-shadow: 0 20px 48px -8px rgba(46, 125, 63, 0.22);
@@ -4267,12 +4267,12 @@ button:hover .cta-circle-icon {
 
 .collab-cta-copy h2 {
   font-family: var(--font-serif);
-  font-size: clamp(22px, 2.8vw, 30px);
+  font-size: clamp(31px, 3.8vw, 52px);
   font-weight: 800;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.022em;
   color: var(--deep);
-  line-height: 1.14;
-  margin: 0 0 10px;
+  line-height: 1.09;
+  margin: 0 0 12px;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85), 0 0 22px rgba(255, 243, 176, 0.45);
 }
 
@@ -4934,14 +4934,14 @@ button:hover .cta-circle-icon {
     padding: 96px 0;
   }
 
-  .section-heading,
-  .collab-cta-copy h2 {
+  .section-heading {
     font-size: clamp(21px, 5.6vw, 26px);
   }
 
-  .toolkit-section .section-heading {
-    font-size: clamp(22px, 6vw, 30px);
-    line-height: 1.12;
+  .toolkit-section .section-heading,
+  .collab-cta-copy h2 {
+    font-size: clamp(28px, 7.5vw, 38px);
+    line-height: 1.1;
   }
 
   .pathways-intro .section-heading,
