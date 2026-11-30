@@ -2034,8 +2034,8 @@ button:hover .cta-circle-icon {
 
 .book-stage {
   position: relative;
-  background: linear-gradient(135deg, #FFE458 0%, #F7D84A 48%, #DFBE26 100%);
-  border: 1px solid rgba(255, 255, 255, 0.65);
+  background: linear-gradient(135deg, #FFE458 0%, #F7D84A 65%, #F2C938 100%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
   border-radius: 14px;
   height: 220px;
   display: flex;
