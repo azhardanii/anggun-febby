@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function () {
       travel_subtitle: 'ciptakan cerita, dan jelajahi dunia bareng aku.',
       travel_hashtag: 'Bersama #BisaKelilingDunia',
       trips_title: 'Trip <em>Selanjutnya</em>',
-      trips_sub: 'Siap untuk petualangan berikutnya? Yuk, jalan bareng!',
+      trips_sub: 'Siap untuk petualangan berikutnya?',
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
 
       comm_eyebrow: 'KOMUNITAS PEKERJA WFA',
@@ -324,7 +324,7 @@ document.addEventListener('DOMContentLoaded', function () {
       travel_subtitle: 'create stories, and explore the world with me.',
       travel_hashtag: 'Together #BisaKelilingDunia',
       trips_title: 'Upcoming <em>Trips</em>',
-      trips_sub: 'Ready for your next adventure? Let\'s travel together!',
+      trips_sub: 'Ready for your next adventure?',
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
 
       comm_eyebrow: 'GLOBAL WFA COMMUNITY',

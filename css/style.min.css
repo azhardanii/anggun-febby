@@ -3025,8 +3025,8 @@ video {
   margin-bottom: 28px;
 }
 
-.upcoming-trips-head .section-pill {
-  margin-bottom: 10px;
+.upcoming-trips-head .upcoming-trips-badge {
+  margin-bottom: 14px;
 }
 
 .upcoming-trips-head .section-heading {
@@ -3113,20 +3113,31 @@ video {
   justify-content: center;
   gap: 6px;
   width: 100%;
-  padding: 10px 16px;
+  padding: 12px 20px;
   border-radius: 999px;
-  border: 1.5px solid rgba(46, 125, 63, 0.35);
-  background: transparent;
-  color: var(--deep);
-  font-size: 13.5px;
+  font-size: 14.5px;
   font-weight: 750;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  background: linear-gradient(135deg, rgba(247, 216, 74, 0.98) 0%, rgba(230, 200, 55, 0.95) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--green);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  border-bottom: 1.5px solid rgba(217, 164, 0, 0.35);
+  box-shadow: 0 6px 18px -2px rgba(217, 164, 0, 0.24),
+    inset 0 1.5px 1.5px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 2px rgba(217, 164, 0, 0.14);
+  transition: all 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .trip-card-btn:hover {
-  background: var(--green);
+  background: linear-gradient(135deg, rgba(46, 125, 63, 0.95) 0%, rgba(30, 95, 45, 0.90) 100%);
   color: #FFFFFF;
-  border-color: var(--green);
+  border-color: rgba(255, 255, 255, 0.65);
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 26px -2px rgba(20, 50, 25, 0.30),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.5),
+    inset 0 -1.5px 2px rgba(27, 94, 43, 0.25);
+  transform: translateY(-2px);
 }
 
 .travel-community-banner {
