@@ -838,6 +838,10 @@ button:hover .cta-circle-icon {
   align-items: center;
 }
 
+.hero-btn-cue-wrap--left {
+  margin-left: 42px;
+}
+
 .btn-hero-outline {
   position: relative;
   overflow: hidden;
@@ -5170,6 +5174,7 @@ button:hover .cta-circle-icon {
 
   .hero-btn-cue-wrap--left {
     margin-left: 44px;
+    margin-bottom: 24px;
   }
 
   .hero-click-icon {
@@ -5183,7 +5188,7 @@ button:hover .cta-circle-icon {
   .hero-click-icon--left {
     left: -38px;
     right: auto;
-    bottom: -36px;
+    bottom: -30px;
     rotate: -45deg;
   }
 
