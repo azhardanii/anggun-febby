@@ -3031,11 +3031,11 @@ video {
 
 .travel-photo-inset {
   position: absolute;
-  right: 0;
+  right: 8%;
   bottom: 0;
   margin: 0;
-  width: 44%;
-  max-width: 200px;
+  width: 56%;
+  max-width: 265px;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.16);
   border-radius: 18px;
@@ -5144,7 +5144,9 @@ video {
   }
 
   .travel-photo-inset {
-    width: 44%;
+    width: 54%;
+    max-width: 220px;
+    right: 6%;
   }
 
   .travel-community-banner {
