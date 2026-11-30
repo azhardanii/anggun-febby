@@ -928,7 +928,7 @@ button:hover .cta-circle-icon {
 .hero-click-icon {
   position: absolute;
   rotate: 25deg;
-  right: -122px;
+  right: -110px;
   bottom: -50px;
   width: 86px;
   height: 56px;
@@ -5205,7 +5205,7 @@ button:hover .cta-circle-icon {
     width: 50px;
     rotate: 45deg;
     height: 38px;
-    right: -80px;
+    right: -64px;
     bottom: -52px;
   }
 
