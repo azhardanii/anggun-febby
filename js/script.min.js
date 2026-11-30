@@ -164,8 +164,8 @@ document.addEventListener('DOMContentLoaded', function () {
       collab_btn: 'Mulai Diskusi',
 
       dest_eyebrow: 'Catatan Perjalanan',
-      dest_title: 'Mau Buka Laptop di<br><em>Mana Hari Ini?</em>',
-      dest_sub: 'Kumpulan kota dan negara yang pernah aku singgahi buat kerja remote. Ada info WiFi kafe, kisaran biaya hidup, sampai urusan visa.',
+      dest_title: 'Work from Anywhere,<br><em>Live as a Digital Nomad</em>',
+      dest_sub: 'Temukan inspirasi destinasi untuk bekerja sambil menjelajahi dunia,<br>lengkap dengan panduan biaya hidup di berbagai kota dan negara.',
       dest_search_placeholder: 'Cari negara, kota, atau kafe ramah nomad...',
       dest_popular_label: 'Populer:',
       dest_chip_all: 'Semua Destinasi',
@@ -177,9 +177,10 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_tokyo_cost: '$1.200 - $2.000 / bln',
       dest_tokyo_wifi: '150+ Mbps · Safe dan Focused',
       dest_tokyo_btn: 'Buka Field Guide Tokyo',
-      dest_ny_blurb: 'Ritme cepat dan denyut energi global. Ruang kerja kreatif industrial di Brooklyn dan akses networking brand internasional tanpa batas.',
-      dest_ny_cost: '$2.500+ / bln',
-      dest_ny_btn: 'Buka Field Guide NYC',
+      dest_vn_blurb: 'Kafe berkarakter di Da Nang dan Hoi An dengan biaya hidup terjangkau, internet ngebut, dan komunitas nomad yang aktif.',
+      dest_vn_cost: '$550 - $1.000 / bln',
+      dest_vn_wifi: '100+ Mbps · Cafe Culture',
+      dest_vn_btn: 'Buka Field Guide Vietnam',
       dest_nz_blurb: 'Bekerja dikelilingi pegunungan salju dan danau alpine Queenstown. Destinasi impian untuk deep work dan mindful remote living sejati.',
       dest_nz_cost: '$1.200 - $2.000 / bln',
       dest_nz_btn: 'Buka Field Guide NZ',
@@ -214,11 +215,6 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_q: 'Bagaimana kalau aku masih bingung mulai dari mana?',
       faq_4_a: 'Kamu bisa gabung komunitas WFA gratis terlebih dulu atau langsung chat tim lewat WhatsApp untuk arahan produk yang paling sesuai.',
 
-      news_badge: '✦ Komunitas dan Tips Eksklusif',
-      news_title: 'Tips WFA dan Kolaborasi <em>Langsung ke Emailmu</em>',
-      news_sub: 'Gabung komunitas dan dapatkan info lowongan kerja remote serta checklist WFA gratis.',
-      newsletter_placeholder: 'Alamat email kamu',
-      newsletter_btn: 'Gabung Gratis',
       back_to_top: 'Kembali ke atas ↑',
 
       floating_full: 'Komunitas WFA 💬',
@@ -340,8 +336,8 @@ document.addEventListener('DOMContentLoaded', function () {
       collab_btn: 'Start a Conversation',
 
       dest_eyebrow: 'Travel Logs',
-      dest_title: 'Where Do You Want<br><em>to Work Today?</em>',
-      dest_sub: 'Notes from cities and countries I’ve worked from around the world. Cafe Wi-Fi speeds, living costs, work vibes, and visa tips.',
+      dest_title: 'Work from Anywhere,<br><em>Live as a Digital Nomad</em>',
+      dest_sub: 'Find destination inspiration to work while exploring the world,<br>complete with living-cost guides across cities and countries.',
       dest_search_placeholder: 'Search country, city, or nomad cafe...',
       dest_popular_label: 'Popular:',
       dest_chip_all: 'All Destinations',
@@ -353,9 +349,10 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_tokyo_cost: '$1,200 - $2,000 / mo',
       dest_tokyo_wifi: '150+ Mbps · Safe and Focused',
       dest_tokyo_btn: 'Open Tokyo Field Guide',
-      dest_ny_blurb: 'Fast-paced global energy. Industrial creative workspaces in Brooklyn and limitless international brand networking.',
-      dest_ny_cost: '$2,500+ / mo',
-      dest_ny_btn: 'Open NYC Field Guide',
+      dest_vn_blurb: 'Vibrant cafes in Da Nang and Hoi An with affordable living costs, fast internet, and a thriving digital nomad community.',
+      dest_vn_cost: '$550 - $1,000 / mo',
+      dest_vn_wifi: '100+ Mbps · Cafe Culture',
+      dest_vn_btn: 'Open Vietnam Field Guide',
       dest_nz_blurb: 'Work surrounded by snow-capped peaks and Queenstown’s alpine lakes. A dream destination for deep work and mindful remote living.',
       dest_nz_cost: '$1,200 - $2,000 / mo',
       dest_nz_btn: 'Open NZ Field Guide',
@@ -390,11 +387,6 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_q: 'What if I’m unsure where to begin?',
       faq_4_a: 'Join the free WFA community first or chat via WhatsApp for recommendations on the best starting kit.',
 
-      news_badge: '✦ Exclusive Community and Tips',
-      news_title: 'WFA Tips and Updates <em>Straight to Your Inbox</em>',
-      news_sub: 'Join the community and get weekly remote opportunities plus a free WFA starter checklist.',
-      newsletter_placeholder: 'Your email address',
-      newsletter_btn: 'Join Free',
       back_to_top: 'Back to top ↑',
 
       floating_full: 'WFA Community 💬',
@@ -1194,28 +1186,28 @@ document.addEventListener('DOMContentLoaded', function () {
         en: 'Tokyo’s safety and quiet transport are unmatched. Rent a Pocket Wi-Fi and explore work-friendly kissaten cafes!'
       }
     },
-    'new york': {
-      title: 'New York',
-      country: { id: 'Amerika Serikat', en: 'United States' },
-      flag: 'https://flagcdn.com/w40/us.png',
-      photo: 'assets/new_york.webp',
-      score: { id: '★ 8.5 / 10 Skor Nomad', en: '★ 8.5 / 10 Nomad Score' },
-      cost: '$2,500+ / mo',
+    vietnam: {
+      title: 'Vietnam',
+      country: { id: 'Asia Tenggara (Da Nang dan Hoi An)', en: 'Southeast Asia (Da Nang and Hoi An)' },
+      flag: 'https://flagcdn.com/w40/vn.png',
+      photo: 'assets/vietnam.jpg',
+      score: { id: '★ 8.8 / 10 Skor Nomad', en: '★ 8.8 / 10 Nomad Score' },
+      cost: '$550 - $1,000 / mo',
       wifi: {
-        id: '120+ Mbps · Tersedia gratis di coffee shop dan perpustakaan kota',
-        en: '120+ Mbps · Readily available in coffee shops and libraries'
+        id: '100+ Mbps · Fiber dan Wi-Fi kencang di kafe kerja',
+        en: '100+ Mbps · Fast fiber and cafe Wi-Fi everywhere'
       },
       visa: {
-        id: 'ESTA Visa Waiver atau Visa Turis B1/B2',
-        en: 'ESTA Visa Waiver or B1/B2 Visitor Visa'
+        id: 'E-Visa hingga 90 Hari atau Bebas Visa ASEAN 30 Hari',
+        en: 'E-Visa up to 90 Days or 30-day Visa Exemption'
       },
       spots: {
-        id: 'Brooklyn Public Library, kafe di DUMBO dan Flatiron',
-        en: 'Brooklyn Public Library, DUMBO and Flatiron cafes'
+        id: 'Kafe tepi pantai My Khe Da Nang, Hoi An dan District 1 Saigon',
+        en: 'My Khe beachfront cafes in Da Nang, Hoi An and District 1 Saigon'
       },
       tip: {
-        id: 'Energi kreatifnya luar biasa! Kerja dari kafe di Williamsburg atau DUMBO sambil nikmatin pemandangan skyline Manhattan.',
-        en: 'Endless creative energy! Work from coffee shops in Williamsburg or DUMBO for inspiring skyline views.'
+        id: 'Sewa studio dekat Pantai My Khe di Da Nang dan nikmati budaya ngopi spesialti Vietnam sambil kerja fokus!',
+        en: 'Stay near My Khe Beach in Da Nang and enjoy Vietnam’s specialty coffee culture for ultra-productive mornings!'
       }
     },
     'new zealand': {
@@ -1338,21 +1330,8 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // ==========================================================================
-  // 8. NEWSLETTER FORM dan SCROLL REVEAL
+  // 8. SOCIAL CYCLE dan SCROLL REVEAL
   // ==========================================================================
-  const newsletterForm = document.getElementById('newsletter-form');
-  const newsletterMsg = document.getElementById('newsletter-msg');
-  newsletterForm?.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (newsletterMsg) {
-      newsletterMsg.textContent =
-        currentLang === 'en'
-          ? 'Thank you! Check your inbox for WFA updates and your checklist.'
-          : 'Terima kasih! Cek emailmu untuk update dan checklist WFA terbaru.';
-    }
-    newsletterForm.reset();
-  });
-
   const cycleFrames = [
     'assets/foto-anggun (1).webp',
     'assets/foto-anggun (2).webp',
