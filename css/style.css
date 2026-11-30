@@ -1294,7 +1294,8 @@ button:hover .cta-circle-icon {
 .pathways-layout .remote-hub-btn {
   width: 100%;
   justify-content: center;
-  padding: 16px 26px;
+  padding: 13px 18px 13px 24px;
+  gap: 11px;
   font-size: 16px;
 }
 
@@ -1741,7 +1742,8 @@ button:hover .cta-circle-icon {
   background: linear-gradient(135deg, #FFE458 0%, #F7D84A 65%, #F2C938 100%);
   color: var(--deep) !important;
   border: 1.5px solid rgba(255, 255, 255, 0.92) !important;
-  padding: 16px 32px;
+  padding: 13px 16px 13px 26px;
+  gap: 11px;
   font-size: 16px;
   font-weight: 800;
   box-shadow: 0 14px 32px -4px rgba(14, 46, 20, 0.38), 0 0 0 2px rgba(255, 255, 255, 0.65);
@@ -3942,11 +3944,11 @@ button:hover .cta-circle-icon {
 .story-map-cta {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   background: var(--deep);
   color: var(--bg);
   text-decoration: none;
-  padding: 13px 25px;
+  padding: 10px 14px 10px 24px;
   border-radius: 999px;
   font-weight: 600;
   font-size: 14px;
@@ -3958,18 +3960,6 @@ button:hover .cta-circle-icon {
   background: #13461E;
   transform: translateY(-2px);
   box-shadow: 0 14px 28px rgba(27, 94, 43, 0.28);
-}
-
-.story-map-cta b {
-  display: grid;
-  place-items: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: var(--sun);
-  color: var(--deep);
-  font-size: 11px;
-  font-weight: 800;
 }
 
 .story-map-visual-col {
@@ -5228,7 +5218,8 @@ button:hover .cta-circle-icon {
     width: 100%;
     justify-content: center;
     text-align: center;
-    padding: 17px 24px;
+    padding: 14px 18px 14px 22px;
+    gap: 11px;
     font-size: 16.5px;
   }
 

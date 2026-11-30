@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', function () {
       remote_card_4: 'Work dan Travel Dashboard',
 
       toolkit_eyebrow: 'Digital Toolkit dan Templates',
-      toolkit_title: 'WFA Tools dan Template <em>Siap Pakai</em>',
+      toolkit_title: 'WFA Tools dan Template <em>Buat Kamu</em>',
       toolkit_desc: 'Pilih template, database, asisten AI, hingga habit tracker pilihan yang paling kamu butuhkan untuk mempercepat langkah kerja remote-mu.',
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
@@ -189,7 +189,7 @@ document.addEventListener('DOMContentLoaded', function () {
       stories_eyebrow: 'Peta perjalanan',
       stories_title: 'Dari Desa Bisa Kerja<br>Sambil <em>Keliling Dunia</em>',
       stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai content creator, mendapat passive income dari produk digital, bekerja dengan klien lokal hingga internasional, bebas kerja dari mana saja sambil keliling dunia, dan slow living di beberapa negara.',
-      stories_follow: 'Cerita selengkapnya',
+      stories_follow: 'Cerita Selengkapnya',
 
       connect_eyebrow: 'MEDIA SOSIAL dan KONTEN',
       connect_title: 'Intip Keseharian dan Konten Terbaruku',
@@ -289,7 +289,7 @@ document.addEventListener('DOMContentLoaded', function () {
       remote_card_4: 'Work and Travel Dashboard',
 
       toolkit_eyebrow: 'Digital Toolkit and Templates',
-      toolkit_title: '<em>Ready-to-Use</em> WFA Tools and Templates',
+      toolkit_title: 'WFA Tools and Templates <em>For You</em>',
       toolkit_desc: 'Pick the templates, databases, AI assistants, or habit trackers you need most to accelerate your remote work journey.',
 
       tools_eyebrow: 'WFA Digital Bundles',
@@ -364,7 +364,7 @@ document.addEventListener('DOMContentLoaded', function () {
       stories_eyebrow: 'Travel Journey Map',
       stories_title: 'From a Village Working<br>While <em>Traveling the World</em>',
       stories_sub: 'I used to be a village kid fighting through scholarships just to stay in school. Today, I create content, earn passive income from digital products, work with local and international clients, and enjoy the freedom to work from anywhere while traveling the world and slow living across countries.',
-      stories_follow: 'Read full story',
+      stories_follow: 'Read Full Story',
 
       connect_eyebrow: 'SOCIALS and CONTENT',
       connect_title: 'See My Daily Life and Latest Content',
