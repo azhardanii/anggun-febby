@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function () {
       remote_desc: 'Akses database lowongan, program, dan tools untuk bekerja dari mana saja.',
       remote_card_4: 'Work dan Travel Dashboard',
 
-      toolkit_eyebrow: 'DIGITAL TOOLKIT dan TEMPLATES',
+      toolkit_eyebrow: 'Digital Toolkit dan Templates',
       toolkit_title: 'WFA Tools dan Template <em>Siap Pakai</em>',
       toolkit_desc: 'Pilih template, database, asisten AI, hingga habit tracker pilihan yang paling kamu butuhkan untuk mempercepat langkah kerja remote-mu.',
 
@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', function () {
       path_3_desc: 'Database 111+ program di 35 negara: paid trip, free hotel stay, UGC, hingga remote work untuk kerja sambil keliling dunia.',
       path_3_btn: 'Lihat Database Peluang',
 
-      tools_eyebrow: 'PRODUK BUNDLE WFA',
+      tools_eyebrow: 'Produk Bundle WFA',
       tools_heading: 'Produk Bundle <em>Pilihan</em>',
       tools_desc: 'Paket lengkap panduan kerja remote, template kreator, AI assistant, dan tools WFA siap pakai untuk mulai berkarya dari mana aja.',
       filter_all: 'Semua Bundle',
@@ -162,7 +162,7 @@ document.addEventListener('DOMContentLoaded', function () {
       collab_desc: 'Terbuka untuk kolaborasi dengan brand, bisnis, dan partner yang ingin menciptakan karya serta pengalaman bermakna bersama.',
       collab_btn: 'Mulai Diskusi',
 
-      dest_eyebrow: 'CATATAN PERJALANAN',
+      dest_eyebrow: 'Catatan Perjalanan',
       dest_title: 'Mau Buka Laptop di<br><em>Mana Hari Ini?</em>',
       dest_sub: 'Kumpulan kota dan negara yang pernah aku singgahi buat kerja remote. Ada info WiFi kafe, kisaran biaya hidup, sampai urusan visa.',
       dest_search_placeholder: 'Cari negara, kota, atau kafe ramah nomad...',
@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', function () {
       connect_yt_desc: 'Travel Vlog dan Dokumentasi Keliling Dunia',
       connect_yt_btn: 'Subscribe di YouTube ↗',
 
-      faq_eyebrow: 'FAQ dan BANTUAN',
+      faq_eyebrow: 'FAQ dan Bantuan',
       faq_title: 'Pertanyaan <em>Umum</em>',
       faq_sub: 'Semua hal penting seputar akses produk, bimbingan, dan cara kolaborasi bersama Anggun.',
       faq_1_q: 'Produknya dikirim dalam bentuk apa?',
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_q: 'Bagaimana kalau aku masih bingung mulai dari mana?',
       faq_4_a: 'Kamu bisa gabung komunitas WFA gratis terlebih dulu atau langsung chat tim lewat WhatsApp untuk arahan produk yang paling sesuai.',
 
-      news_badge: '✦ KOMUNITAS dan TIPS EKSKLUSIF',
+      news_badge: '✦ Komunitas dan Tips Eksklusif',
       news_title: 'Tips WFA dan Kolaborasi <em>Langsung ke Emailmu</em>',
       news_sub: 'Gabung komunitas dan dapatkan info lowongan kerja remote serta checklist WFA gratis.',
       newsletter_placeholder: 'Alamat email kamu',
@@ -288,11 +288,11 @@ document.addEventListener('DOMContentLoaded', function () {
       remote_desc: 'Access a curated database of remote jobs, global programs, and tools to work from anywhere.',
       remote_card_4: 'Work and Travel Dashboard',
 
-      toolkit_eyebrow: 'DIGITAL TOOLKIT and TEMPLATES',
+      toolkit_eyebrow: 'Digital Toolkit and Templates',
       toolkit_title: '<em>Ready-to-Use</em> WFA Tools and Templates',
       toolkit_desc: 'Pick the templates, databases, AI assistants, or habit trackers you need most to accelerate your remote work journey.',
 
-      tools_eyebrow: 'WFA DIGITAL BUNDLES',
+      tools_eyebrow: 'WFA Digital Bundles',
       tools_heading: 'Featured <em>WFA Bundles</em>',
       tools_desc: 'Complete digital product bundles featuring remote-work guides, creator templates, AI assistants, and WFA tools ready to launch your location-independent life.',
       filter_all: 'All Bundles',
@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', function () {
       collab_desc: 'Open for collaboration with brands, businesses, and partners who want to create meaningful work and experiences together.',
       collab_btn: 'Start a Conversation',
 
-      dest_eyebrow: 'TRAVEL LOGS',
+      dest_eyebrow: 'Travel Logs',
       dest_title: 'Where Do You Want<br><em>to Work Today?</em>',
       dest_sub: 'Notes from cities and countries I’ve worked from around the world. Cafe Wi-Fi speeds, living costs, work vibes, and visa tips.',
       dest_search_placeholder: 'Search country, city, or nomad cafe...',
@@ -376,7 +376,7 @@ document.addEventListener('DOMContentLoaded', function () {
       connect_yt_desc: 'Travel Vlogs and World Travel Documentaries',
       connect_yt_btn: 'Subscribe on YouTube ↗',
 
-      faq_eyebrow: 'FAQ and HELP',
+      faq_eyebrow: 'FAQ and Help',
       faq_title: 'Frequently Asked <em>Questions</em>',
       faq_sub: 'Everything you need to know about product access, coaching, and collaborating with Anggun.',
       faq_1_q: 'How are the digital products delivered?',
@@ -388,7 +388,7 @@ document.addEventListener('DOMContentLoaded', function () {
       faq_4_q: 'What if I’m unsure where to begin?',
       faq_4_a: 'Join the free WFA community first or chat via WhatsApp for recommendations on the best starting kit.',
 
-      news_badge: '✦ EXCLUSIVE COMMUNITY and TIPS',
+      news_badge: '✦ Exclusive Community and Tips',
       news_title: 'WFA Tips and Updates <em>Straight to Your Inbox</em>',
       news_sub: 'Join the community and get weekly remote opportunities plus a free WFA starter checklist.',
       newsletter_placeholder: 'Your email address',
