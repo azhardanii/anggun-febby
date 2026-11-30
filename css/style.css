@@ -4144,7 +4144,8 @@ video {
   background: linear-gradient(120deg, var(--lime), var(--sun));
   color: var(--green);
   border-radius: 28px;
-  padding: 48px;
+  padding: 68px 52px;
+  min-height: 310px;
   display: grid;
   grid-template-columns: 1.25fr 0.75fr;
   gap: 32px;
@@ -4158,7 +4159,7 @@ video {
   inset: 0;
   background-image: url('../assets/open-collab.webp');
   background-size: cover;
-  background-position: center center;
+  background-position: center 68%;
   opacity: 0.22;
   mix-blend-mode: multiply;
   pointer-events: none;
@@ -5183,7 +5184,8 @@ video {
   }
 
   .collab-cta-card {
-    padding: 22px 18px;
+    padding: 36px 20px;
+    min-height: 240px;
     border-radius: 22px;
     gap: 18px;
   }
