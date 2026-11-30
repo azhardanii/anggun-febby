@@ -154,13 +154,13 @@ document.addEventListener('DOMContentLoaded', function () {
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
 
       comm_eyebrow: 'KOMUNITAS PEKERJA WFA',
-      comm_title: 'Kerja Dari Mana Aja<br>Lebih Seru <em>Kalau Barengan.</em>',
-      comm_sub: 'Nggak perlu ngerasa sendirian. Di sini kita saling kenal, sharing tips hidup WFA, saling semangatin, sampai janjian coworking bareng.',
+      comm_title: 'WORK AND TRAVEL <em>Better Together</em>',
+      comm_sub: 'Temukan koneksi baru bersama remote worker, creator, dan traveler.',
       comm_tag_2: '☕ Coworking dan Coffee Sessions',
 
       collab_badge: '💼 BRAND COLLABORATION dan RATE CARD',
-      collab_title: 'Open Collaboration dan <em>Rate Card</em>',
-      collab_desc: 'Tertarik kolaborasi campaign, review akomodasi/destinasi, konten kreatif, atau sponsorship? Yuk minta rate card-ku.',
+      collab_title: 'Punya Ide Seru? <em>Mari Wujudkan Bersama!</em>',
+      collab_desc: 'Terbuka untuk kolaborasi dengan brand, bisnis, dan partner yang ingin menciptakan karya serta pengalaman bermakna bersama.',
       collab_btn: 'Mulai Diskusi',
 
       dest_eyebrow: 'CATATAN PERJALANAN',
@@ -330,13 +330,13 @@ document.addEventListener('DOMContentLoaded', function () {
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
 
       comm_eyebrow: 'GLOBAL WFA COMMUNITY',
-      comm_title: 'Working From Anywhere<br>Is <em>Better Together.</em>',
-      comm_sub: 'You don’t have to build your WFA journey alone. Connect with fellow travelers, share WFA lifestyle tips, and co-work together.',
+      comm_title: 'WORK AND TRAVEL <em>Better Together</em>',
+      comm_sub: 'Find new connections with remote workers, creators, and travelers.',
       comm_tag_2: '☕ Coworking and Coffee Sessions',
 
       collab_badge: '💼 BRAND COLLABORATION and RATE CARD',
-      collab_title: 'Open Collaboration and <em>Rate Card</em>',
-      collab_desc: 'Interested in brand campaigns, accommodation or destination reviews, creative content, or sponsorships? Request my rate card.',
+      collab_title: 'Have an Exciting Idea? <em>Let’s Bring It to Life Together!</em>',
+      collab_desc: 'Open for collaboration with brands, businesses, and partners who want to create meaningful work and experiences together.',
       collab_btn: 'Start a Conversation',
 
       dest_eyebrow: 'TRAVEL LOGS',
