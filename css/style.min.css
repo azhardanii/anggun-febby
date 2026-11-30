@@ -850,9 +850,9 @@ button:hover .cta-circle-icon {
   align-items: center;
 }
 
-.hero-cta-row .btn-hero-icon-right-down,
-.hero-cta-row .hero-btn-cue-wrap--left,
-.hero-cta-row .btn-hero-outline--left {
+.hero-cta-row > .btn,
+.hero-cta-row > .hero-btn-cue-wrap,
+.hero-cta-row .btn-hero-outline {
   width: 100%;
   justify-content: center;
 }
@@ -928,7 +928,7 @@ button:hover .cta-circle-icon {
 .hero-click-icon {
   position: absolute;
   rotate: 25deg;
-  right: -115px;
+  right: -122px;
   bottom: -50px;
   width: 86px;
   height: 56px;
@@ -949,7 +949,7 @@ button:hover .cta-circle-icon {
 }
 
 .hero-click-icon--left {
-  left: -42px;
+  left: -35px;
   right: auto;
   bottom: -32px;
   width: 58px;
@@ -5205,7 +5205,7 @@ button:hover .cta-circle-icon {
     width: 50px;
     rotate: 45deg;
     height: 38px;
-    right: -74px;
+    right: -80px;
     bottom: -52px;
   }
 
@@ -5218,7 +5218,7 @@ button:hover .cta-circle-icon {
   .hero-click-icon--left {
     width: 44px;
     height: 28px;
-    left: -25px;
+    left: -18px;
     right: auto;
     bottom: -24px;
     rotate: -55deg;
