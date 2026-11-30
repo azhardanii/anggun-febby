@@ -850,10 +850,6 @@ button:hover .cta-circle-icon {
   align-items: center;
 }
 
-.hero-btn-cue-wrap--left {
-  margin-left: 42px;
-}
-
 .btn-hero-outline {
   position: relative;
   overflow: hidden;
@@ -944,10 +940,10 @@ button:hover .cta-circle-icon {
 }
 
 .hero-click-icon--left {
-  left: -65px;
+  left: -46px;
   right: auto;
-  bottom: -35px;
-  rotate: -25deg;
+  bottom: -38px;
+  rotate: -52deg;
 }
 
 .hero-click-icon--left .hero-curved-arrow-svg {
@@ -5157,55 +5153,53 @@ button:hover .cta-circle-icon {
   }
 
   .hero-cta-row {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    max-width: min(90vw, 440px) !important;
-    margin-bottom: 24px;
-    gap: 14px;
+    display: grid;
+    grid-template-columns: max-content max-content;
+    align-items: center;
+    justify-items: start;
+    max-width: 100% !important;
+    margin-bottom: 28px;
+    row-gap: 18px;
+    column-gap: 10px;
   }
 
   .hero-cta-row .btn {
-    padding: 12px 20px;
-    font-size: 14px;
+    padding: 10px 14px;
+    font-size: 13px;
   }
 
   .hero-cta-row .btn:not(.btn-hero-outline) {
-    padding: 9px 11px 9px 18px;
-    gap: 8px;
+    padding: 7px 9px 7px 14px;
+    gap: 7px;
   }
 
   .hero-cta-row .btn.btn-hero-icon-left {
-    padding: 9px 18px 9px 11px;
+    padding: 7px 14px 7px 9px;
   }
 
   .hero-cta-row .cta-circle-icon {
-    width: 24px;
-    height: 24px;
+    width: 22px;
+    height: 22px;
   }
 
-  .hero-btn-cue-wrap:not(.hero-btn-cue-wrap--left) {
-    margin-bottom: 12px;
-  }
-
-  .hero-btn-cue-wrap--left {
-    margin-left: 44px;
-    margin-bottom: 24px;
+  .hero-cta-row .cta-circle-icon svg {
+    width: 12px;
+    height: 12px;
   }
 
   .hero-click-icon {
     width: 50px;
     rotate: 45deg;
     height: 38px;
-    right: -60px;
-    bottom: -50px;
+    right: -46px;
+    bottom: -44px;
   }
 
   .hero-click-icon--left {
-    left: -38px;
+    left: -30px;
     right: auto;
-    bottom: -30px;
-    rotate: -45deg;
+    bottom: -32px;
+    rotate: -60deg;
   }
 
   .hero-click-icon .hero-curved-arrow-svg,
