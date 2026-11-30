@@ -438,7 +438,7 @@ document.addEventListener('DOMContentLoaded', function () {
       id: 'traveller',
       category: 'wfa',
       theme: 'c1',
-      coverImg: 'assets/bundle-traveller.png',
+      coverImg: 'assets/bundle (2).webp',
       tag: { id: 'Terlaris', en: 'Best Seller' },
       name: { id: 'Bundle Traveller', en: 'Bundle Traveller' },
       items: {
@@ -463,7 +463,7 @@ document.addEventListener('DOMContentLoaded', function () {
       id: 'ai-assistant',
       category: 'ai',
       theme: 'c2',
-      coverImg: 'assets/bundle-ai.png',
+      coverImg: 'assets/bundle (1).webp',
       tag: { id: 'AI Tools', en: 'AI Tools' },
       name: { id: 'Bundle AI Assistant', en: 'Bundle AI Assistant' },
       items: {
@@ -484,7 +484,7 @@ document.addEventListener('DOMContentLoaded', function () {
       id: 'manifesting',
       category: 'manifesting',
       theme: 'c5',
-      coverImg: 'assets/bundle-jalur-langit.png',
+      coverImg: 'assets/bundle (3).webp',
       tag: { id: 'Favorit', en: 'Favorite' },
       name: { id: 'Manifesting Jalur Langit', en: 'Manifesting Jalur Langit' },
       items: {
