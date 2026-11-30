@@ -153,13 +153,12 @@ document.addEventListener('DOMContentLoaded', function () {
       trips_sub: 'Siap untuk petualangan berikutnya?',
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
 
-      comm_eyebrow: 'KOMUNITAS PEKERJA WFA',
-      comm_title: 'WORK AND TRAVEL <em>Better Together</em>',
+      comm_eyebrow: 'Komunitas Pekerja WFA',
+      comm_title: 'Work And Travel <em>Better Together</em>',
       comm_sub: 'Temukan koneksi baru bersama remote worker, creator, dan traveler.',
-      comm_tag_2: '☕ Coworking dan Coffee Sessions',
 
-      collab_badge: '💼 BRAND COLLABORATION dan RATE CARD',
-      collab_title: 'Punya Ide Seru? <em>Mari Wujudkan Bersama!</em>',
+      collab_badge: '💼 BRAND COLLABORATION',
+      collab_title: 'Punya Ide Seru?<br><em>Mari Wujudkan Bersama!</em>',
       collab_desc: 'Terbuka untuk kolaborasi dengan brand, bisnis, dan partner yang ingin menciptakan karya serta pengalaman bermakna bersama.',
       collab_btn: 'Mulai Diskusi',
 
@@ -329,13 +328,12 @@ document.addEventListener('DOMContentLoaded', function () {
       trips_sub: 'Ready for your next adventure?',
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
 
-      comm_eyebrow: 'GLOBAL WFA COMMUNITY',
-      comm_title: 'WORK AND TRAVEL <em>Better Together</em>',
+      comm_eyebrow: 'Global WFA Community',
+      comm_title: 'Work And Travel <em>Better Together</em>',
       comm_sub: 'Find new connections with remote workers, creators, and travelers.',
-      comm_tag_2: '☕ Coworking and Coffee Sessions',
 
-      collab_badge: '💼 BRAND COLLABORATION and RATE CARD',
-      collab_title: 'Have an Exciting Idea? <em>Let’s Bring It to Life Together!</em>',
+      collab_badge: '💼 BRAND COLLABORATION',
+      collab_title: 'Have an Exciting Idea?<br><em>Let’s Bring It to Life Together!</em>',
       collab_desc: 'Open for collaboration with brands, businesses, and partners who want to create meaningful work and experiences together.',
       collab_btn: 'Start a Conversation',
 

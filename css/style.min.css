@@ -2955,12 +2955,12 @@ button:hover .cta-circle-icon {
 .travel-hero-collage-left {
   position: relative;
   min-width: 0;
-  padding: 8px 18px 28px 18px;
+  padding: 8px 18px 24px 18px;
 }
 
 .travel-photo-side {
   margin: 0 auto;
-  width: 82%;
+  width: 86%;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.10);
   border-radius: 16px;
@@ -3081,12 +3081,12 @@ button:hover .cta-circle-icon {
 
 .travel-hero-right {
   min-width: 0;
-  padding: 6px;
+  padding: 8px 6px;
 }
 
 .travel-photo-main {
-  margin: 0;
-  width: 100%;
+  margin: 0 auto;
+  width: 86%;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.10);
   border-radius: 16px;
@@ -3104,11 +3104,11 @@ button:hover .cta-circle-icon {
 
 .travel-photo-inset {
   position: absolute;
-  right: 0;
+  right: 5%;
   bottom: 0;
   margin: 0;
-  width: 35%;
-  max-width: 162px;
+  width: 42%;
+  max-width: 192px;
   background: #FFFFFF;
   border: 1px solid rgba(46, 125, 63, 0.10);
   border-radius: 14px;
@@ -3366,33 +3366,6 @@ button:hover .cta-circle-icon {
   line-height: 1.06;
   letter-spacing: -0.025em;
   margin-bottom: 12px;
-}
-
-.community-tags {
-  display: flex;
-  align-items: center;
-  flex-wrap: nowrap;
-  gap: 10px;
-  margin-top: 20px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding-bottom: 4px;
-}
-
-.community-tags::-webkit-scrollbar {
-  display: none;
-}
-
-.community-tag {
-  white-space: nowrap;
-  flex-shrink: 0;
-  background: var(--surface);
-  border: 1px solid var(--green);
-  padding: 7px 15px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 700;
-  color: var(--green);
 }
 
 .marquee-container {
@@ -4913,9 +4886,38 @@ button:hover .cta-circle-icon {
     order: -1;
   }
 
-  .story-text-col,
-  .travel-hero-copy {
+  .story-text-col {
     order: -1;
+  }
+
+  .travel-hero-copy {
+    order: -2;
+  }
+
+  .travel-hero-right {
+    order: -1;
+    max-width: 360px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .travel-hero-right .travel-photo-main {
+    width: 100%;
+  }
+
+  .travel-hero-collage-left {
+    order: 0;
+    max-width: 420px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .pathways-start-arrow {
+    transform: rotate(90deg);
+  }
+
+  .pathways-start-cta:hover .free-starter-intro-icon {
+    transform: translateY(2px);
   }
 
   .social-cards-grid,
@@ -5268,9 +5270,9 @@ button:hover .cta-circle-icon {
   }
 
   .travel-photo-inset {
-    width: 36%;
-    max-width: 155px;
-    right: 0;
+    width: 42%;
+    max-width: 185px;
+    right: 5%;
   }
 
   .travel-photo-inset-left {
