@@ -152,7 +152,7 @@ document.addEventListener('DOMContentLoaded', function () {
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
 
       comm_eyebrow: 'KOMUNITAS PEKERJA WFA',
-      comm_title: 'Kerja Dari Mana Aja Lebih Seru <em>Kalau Barengan.</em>',
+      comm_title: 'Kerja Dari Mana Aja<br>Lebih Seru <em>Kalau Barengan.</em>',
       comm_sub: 'Nggak perlu ngerasa sendirian. Di sini kita saling kenal, sharing tips hidup WFA, saling semangatin, sampai janjian coworking bareng.',
       comm_tag_2: '☕ Coworking dan Coffee Sessions',
 
@@ -326,7 +326,7 @@ document.addEventListener('DOMContentLoaded', function () {
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
 
       comm_eyebrow: 'GLOBAL WFA COMMUNITY',
-      comm_title: 'Working From Anywhere Is <em>Better Together.</em>',
+      comm_title: 'Working From Anywhere<br>Is <em>Better Together.</em>',
       comm_sub: 'You don’t have to build your WFA journey alone. Connect with fellow travelers, share WFA lifestyle tips, and co-work together.',
       comm_tag_2: '☕ Coworking and Coffee Sessions',
 
