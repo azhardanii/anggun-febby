@@ -1848,7 +1848,7 @@ button:hover .cta-circle-icon {
   position: relative;
   border-radius: 14px;
   overflow: hidden;
-  background: linear-gradient(145deg, #FFF7CC 0%, #FCEB9C 100%);
+  background: linear-gradient(145deg, #FFE866 0%, #F7D84A 52%, #EBBF18 100%);
   border: 1px solid rgba(255, 255, 255, 0.55);
   aspect-ratio: 1 / 1;
 }
