@@ -755,13 +755,13 @@ button:hover .cta-circle-icon {
 }
 
 .hero-cta-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: max-content max-content;
   align-items: center;
-  row-gap: 18px;
-  column-gap: 16px;
-  flex-wrap: wrap;
-  max-width: min(39vw, 570px);
-  margin-bottom: 30px;
+  justify-items: start;
+  row-gap: 24px;
+  column-gap: 22px;
+  margin-bottom: 34px;
 }
 
 .hero-cta-row .btn {
@@ -777,9 +777,13 @@ button:hover .cta-circle-icon {
   z-index: 2;
 }
 
-.hero-cta-row .btn:not(.btn-hero-outline):not(.btn-hero-green) {
+.hero-cta-row .btn:not(.btn-hero-outline) {
   position: relative;
   overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 12px 24px;
   background: linear-gradient(135deg, rgba(255, 228, 88, 0.94) 0%, rgba(247, 216, 74, 0.74) 48%, rgba(245, 206, 54, 0.9) 100%);
   backdrop-filter: blur(32px) saturate(240%) brightness(108%);
   -webkit-backdrop-filter: blur(32px) saturate(240%) brightness(108%);
@@ -799,7 +803,7 @@ button:hover .cta-circle-icon {
   transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.25s ease, color 0.2s ease;
 }
 
-.hero-cta-row .btn:not(.btn-hero-outline):not(.btn-hero-green)::before {
+.hero-cta-row .btn:not(.btn-hero-outline)::before {
   content: '';
   position: absolute;
   top: 0;
@@ -812,7 +816,7 @@ button:hover .cta-circle-icon {
   z-index: 1;
 }
 
-.hero-cta-row .btn:not(.btn-hero-outline):not(.btn-hero-green):hover {
+.hero-cta-row .btn:not(.btn-hero-outline):hover {
   background: var(--green);
   color: #FFFFFF;
   box-shadow: 0 20px 42px -4px rgba(46, 125, 63, 0.45),
@@ -822,43 +826,10 @@ button:hover .cta-circle-icon {
   transform: translateY(-2px);
 }
 
-.hero-cta-row .btn-hero-green {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, rgba(92, 168, 52, 0.96) 0%, rgba(46, 125, 63, 0.92) 52%, rgba(27, 94, 43, 0.96) 100%);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
-  color: #FFFFFF !important;
-  font-weight: 800;
-  box-shadow: 0 16px 36px -4px rgba(27, 94, 43, 0.34),
-    0 6px 16px rgba(27, 94, 43, 0.16),
-    0 0 0 1.5px rgba(255, 255, 255, 0.85),
-    inset 0 2px 3px 0 rgba(255, 255, 255, 0.45),
-    inset 0 -3px 6px 0 rgba(20, 48, 31, 0.24);
-  text-shadow: 0 1px 2px rgba(20, 48, 31, 0.35);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.25s ease;
-}
-
-.hero-cta-row .btn-hero-green::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 50%;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.04) 100%);
-  border-radius: 999px 999px 0 0;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.hero-cta-row .btn-hero-green:hover {
-  background: linear-gradient(135deg, #2E7D3F 0%, #1B5E2B 100%);
-  box-shadow: 0 20px 42px -4px rgba(27, 94, 43, 0.42),
-    0 8px 20px rgba(27, 94, 43, 0.2),
-    0 0 0 2px rgba(255, 255, 255, 0.95),
-    inset 0 2px 3px 0 rgba(255, 255, 255, 0.5);
-  transform: translateY(-2px);
+.hero-cta-row .btn:not(.btn-hero-outline):hover .cta-circle-icon {
+  background: linear-gradient(135deg, #FFF3B0 0%, var(--sun) 100%);
+  color: var(--green);
+  box-shadow: 0 4px 10px rgba(20, 48, 31, 0.24), inset 0 1px 1px rgba(255, 255, 255, 0.72);
 }
 
 .hero-btn-cue-wrap {
@@ -883,6 +854,10 @@ button:hover .cta-circle-icon {
   animation: heroBtnTactilePress 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
   transform-origin: center right;
   transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.btn-hero-outline--left {
+  transform-origin: center left;
 }
 
 .btn-hero-outline::before {
@@ -911,6 +886,10 @@ button:hover .cta-circle-icon {
   pointer-events: none;
   z-index: 2;
   animation: heroBtnInnerFlash 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.btn-hero-outline--left::after {
+  background: radial-gradient(circle at 15% 80%, rgba(247, 216, 74, 0.55) 0%, rgba(255, 255, 255, 0.25) 40%, transparent 70%);
 }
 
 .btn-hero-outline:hover {
@@ -948,6 +927,18 @@ button:hover .cta-circle-icon {
   animation: heroCurvedArrowNudge 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
 }
 
+.hero-click-icon--left {
+  left: -65px;
+  right: auto;
+  bottom: -35px;
+  rotate: -25deg;
+}
+
+.hero-click-icon--left .hero-curved-arrow-svg {
+  transform-origin: 80% 40%;
+  animation-name: heroCurvedArrowNudgeLeft;
+}
+
 @keyframes heroCurvedArrowNudge {
   0% {
     transform: scaleX(-1) rotate(10deg) translate3d(0, 0, 0);
@@ -975,6 +966,36 @@ button:hover .cta-circle-icon {
 
   100% {
     transform: scaleX(-1) rotate(10deg) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroCurvedArrowNudgeLeft {
+  0% {
+    transform: rotate(10deg) translate3d(0, 0, 0);
+  }
+
+  16% {
+    transform: rotate(13deg) translate3d(-5px, 4px, 0) scale(0.96);
+  }
+
+  26% {
+    transform: rotate(6deg) translate3d(8px, -8px, 0) scale(1.06);
+  }
+
+  34% {
+    transform: rotate(11deg) translate3d(-2px, 1px, 0) scale(0.99);
+  }
+
+  46% {
+    transform: rotate(9deg) translate3d(1px, -1px, 0) scale(1.01);
+  }
+
+  65% {
+    transform: rotate(10deg) translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: rotate(10deg) translate3d(0, 0, 0);
   }
 }
 
@@ -5120,14 +5141,35 @@ button:hover .cta-circle-icon {
   }
 
   .hero-cta-row {
-    max-width: min(86vw, 440px) !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: min(90vw, 440px) !important;
     margin-bottom: 24px;
-    gap: 12px;
+    gap: 14px;
   }
 
   .hero-cta-row .btn {
     padding: 12px 20px;
     font-size: 14px;
+  }
+
+  .hero-cta-row .btn:not(.btn-hero-outline) {
+    padding: 9px 11px 9px 18px;
+    gap: 8px;
+  }
+
+  .hero-cta-row .cta-circle-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .hero-btn-cue-wrap:not(.hero-btn-cue-wrap--left) {
+    margin-bottom: 12px;
+  }
+
+  .hero-btn-cue-wrap--left {
+    margin-left: 44px;
   }
 
   .hero-click-icon {
@@ -5136,6 +5178,13 @@ button:hover .cta-circle-icon {
     height: 38px;
     right: -60px;
     bottom: -50px;
+  }
+
+  .hero-click-icon--left {
+    left: -38px;
+    right: auto;
+    bottom: -36px;
+    rotate: -45deg;
   }
 
   .hero-click-icon .hero-curved-arrow-svg,
