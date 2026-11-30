@@ -144,9 +144,10 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_more: 'Lihat Semua Testimoni',
       testi_less: 'Tampilkan Lebih Sedikit',
 
+      travel_badge: 'Travel With Me',
       travel_title: 'Biar hidup nggak cuma soal kerja, yuk <em>ambil jeda</em>',
       travel_subtitle: 'ciptakan cerita, dan jelajahi dunia bareng aku.',
-      travel_hashtag: 'Bersama #BisaKelilingDunia',
+      travel_hashtag: 'Bersama<br>#BisaKelilingDunia',
       trips_title: 'Trip <em>Selanjutnya</em>',
       trips_sub: 'Siap untuk petualangan berikutnya? Yuk, jalan bareng!',
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
@@ -318,9 +319,10 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_more: 'See More Testimonials (+11 Stories)',
       testi_less: 'Show Top 3 Featured Stories',
 
+      travel_badge: 'Travel With Me',
       travel_title: 'So life isn’t just about work, take <em>a pause</em>',
       travel_subtitle: 'create stories, and explore the world with me.',
-      travel_hashtag: 'Together #BisaKelilingDunia',
+      travel_hashtag: 'Together<br>#BisaKelilingDunia',
       trips_title: 'Upcoming <em>Trips</em>',
       trips_sub: 'Ready for your next adventure? Let\'s travel together!',
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
