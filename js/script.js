@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       toolkit_eyebrow: 'Digital Toolkit dan Templates',
       toolkit_title: 'WFA Tools dan Template <em>Buat Kamu</em>',
-      toolkit_desc: 'Pilih template, database, asisten AI, hingga habit tracker pilihan yang paling kamu butuhkan untuk mempercepat langkah kerja remote-mu.',
+      toolkit_desc: 'Koleksi produk digital siap pakai yang berhasil membantu ribuan orang membuat konten dan menghasilkan cuan lebih mudah',
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
       hero_title: 'Work Anywhere.<br><em class="travel-brush">Travel</em> Everywhere.',
@@ -186,7 +186,7 @@ document.addEventListener('DOMContentLoaded', function () {
       dest_bridge_desc: 'Aku sering sharing spot kerja tersembunyi, update visa nomad, dan suasana kafe baru di grup WhatsApp.',
       dest_bridge_btn: 'Ngobrol di Komunitas',
 
-      stories_eyebrow: 'Peta perjalanan',
+      stories_eyebrow: 'Cerita Perjalanan',
       stories_title: 'Dari Desa Bisa Kerja<br>Sambil <em>Keliling Dunia</em>',
       stories_sub: 'Dulu, aku hanyalah anak desa yang harus berjuang lewat beasiswa demi bisa sekolah. Kini, aku bisa berkarya sebagai content creator, mendapat passive income dari produk digital, bekerja dengan klien lokal hingga internasional, bebas kerja dari mana saja sambil keliling dunia, dan slow living di beberapa negara.',
       stories_follow: 'Cerita Selengkapnya',
@@ -290,7 +290,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       toolkit_eyebrow: 'Digital Toolkit and Templates',
       toolkit_title: 'WFA Tools and Templates <em>For You</em>',
-      toolkit_desc: 'Pick the templates, databases, AI assistants, or habit trackers you need most to accelerate your remote work journey.',
+      toolkit_desc: 'A collection of ready-to-use digital products that have helped thousands create content and earn income more easily.',
 
       tools_eyebrow: 'WFA Digital Bundles',
       tools_heading: 'Featured <em>WFA Bundles</em>',
