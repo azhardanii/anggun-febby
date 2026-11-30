@@ -1630,9 +1630,9 @@ button:hover .cta-circle-icon {
 }
 
 .card-corner-badge--best {
-  top: -28px;
-  left: -22px;
-  width: clamp(82px, 7.2vw, 108px);
+  top: -36px;
+  left: -28px;
+  width: clamp(104px, 9.2vw, 138px);
   transform: rotate(-12deg);
 }
 
@@ -1640,15 +1640,15 @@ button:hover .cta-circle-icon {
   transform: rotate(-18deg) scale(1.06);
 }
 
-.card-corner-badge--recomend {
-  top: -20px;
-  left: -14px;
-  width: clamp(94px, 8.4vw, 118px);
-  transform: rotate(-10deg);
+.card-corner-badge--off50 {
+  top: -24px;
+  left: -18px;
+  width: clamp(78px, 6.8vw, 98px);
+  transform: rotate(-12deg);
 }
 
-.coaching-card.featured:hover .card-corner-badge--recomend {
-  transform: rotate(-15deg) scale(1.06);
+.coaching-card.featured:hover .card-corner-badge--off50 {
+  transform: rotate(-18deg) scale(1.06);
 }
 
 .remote-hub-grid {
@@ -4936,11 +4936,11 @@ button:hover .cta-circle-icon {
 
 @media (max-width: 768px) {
   .wrap {
-    padding: 0 16px;
+    padding: 0 24px;
   }
 
   .section {
-    padding: 44px 0;
+    padding: 68px 0;
   }
 
   .section-heading,
@@ -5088,11 +5088,44 @@ button:hover .cta-circle-icon {
   }
 
   .pathways-band {
-    padding: 36px 0 28px;
+    padding: 58px 0 56px;
+  }
+
+  .pathways-layout {
+    gap: 28px;
   }
 
   .free-starter-section {
-    padding: 24px 0 56px;
+    padding: 56px 0 68px;
+  }
+
+  .free-starter-intro {
+    margin-bottom: 30px;
+  }
+
+  .bundles-section,
+  .swf-testi-section,
+  .travel-together-section,
+  .community-section,
+  .dest-section {
+    padding: 68px 0;
+  }
+
+  .toolkit-section,
+  .products-section {
+    padding: 62px 0;
+  }
+
+  .collab-cta-section {
+    padding: 52px 0 60px;
+  }
+
+  .faq-section {
+    padding: 60px 0 72px;
+  }
+
+  .cta-news-section {
+    padding: 56px 0 72px;
   }
 
   .free-starter-card {
@@ -5144,12 +5177,12 @@ button:hover .cta-circle-icon {
   }
 
   .bgrid,
-  .coaching-grid,
   .products-grid,
   .toolkit-grid,
+  .upcoming-trips-grid,
   .dest-cards-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 24px;
   }
 
   .closing-action-card {
@@ -5161,7 +5194,8 @@ button:hover .cta-circle-icon {
   }
 
   .coaching-grid {
-    gap: 22px;
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 
   .remote-hub-card {
@@ -5170,15 +5204,15 @@ button:hover .cta-circle-icon {
   }
 
   .card-corner-badge--best {
-    top: -18px;
-    left: -8px;
-    width: 72px;
+    top: -22px;
+    left: -12px;
+    width: 88px;
   }
 
-  .card-corner-badge--recomend {
-    top: -14px;
-    left: -6px;
-    width: 86px;
+  .card-corner-badge--off50 {
+    top: -18px;
+    left: -10px;
+    width: 72px;
   }
 
   .remote-hub-badge {
@@ -5231,8 +5265,12 @@ button:hover .cta-circle-icon {
   }
 
   .travel-hero-grid {
-    gap: 22px;
-    margin-bottom: 36px;
+    gap: 30px;
+    margin-bottom: 52px;
+  }
+
+  .upcoming-trips-head {
+    margin-bottom: 32px;
   }
 
   .travel-hero-collage-left {
@@ -5327,6 +5365,11 @@ button:hover .cta-circle-icon {
 
   .dest-bridge-card {
     padding: 20px 16px;
+    margin-top: 28px;
+  }
+
+  .faq-list {
+    gap: 14px;
   }
 
   .faq-item {
