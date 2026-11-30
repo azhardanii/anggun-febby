@@ -77,7 +77,6 @@ document.addEventListener('DOMContentLoaded', function () {
       free_price: 'Rp 0 / Suka-Suka',
       free_note: 'Akses instan via Lynk.id',
 
-      remote_pill: 'Remote Work dan Opportunities',
       remote_desc: 'Akses database lowongan, program, dan tools untuk bekerja dari mana saja.',
       remote_card_4: 'Work dan Travel Dashboard',
 
@@ -145,7 +144,9 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_more: 'Lihat Semua Testimoni',
       testi_less: 'Tampilkan Lebih Sedikit',
 
-      travel_title: 'Biar hidup nggak cuma soal kerja, yuk ambil jeda, ciptakan cerita, dan jelajahi dunia bareng aku.<br><em>Bersama #BisaKelilingDunia</em>',
+      travel_title: 'Biar hidup nggak cuma soal kerja, yuk <em>ambil jeda</em>',
+      travel_subtitle: 'ciptakan cerita, dan jelajahi dunia bareng aku.',
+      travel_hashtag: 'Bersama #BisaKelilingDunia',
       trips_title: 'Trip <em>Selanjutnya</em>',
       trips_sub: 'Siap untuk petualangan berikutnya? Yuk, jalan bareng!',
       travel_banner_desc: 'Bergabung dengan komunitas kami untuk mendapatkan update trip, tips traveling, dan inspirasi perjalanan lainnya.',
@@ -282,7 +283,6 @@ document.addEventListener('DOMContentLoaded', function () {
       free_price: 'Rp 0 / Pay What You Want',
       free_note: 'Instant access via Lynk.id',
 
-      remote_pill: 'Remote Work and Opportunities',
       remote_desc: 'Access a curated database of remote jobs, global programs, and tools to work from anywhere.',
       remote_card_4: 'Work and Travel Dashboard',
 
@@ -318,7 +318,9 @@ document.addEventListener('DOMContentLoaded', function () {
       testi_more: 'See More Testimonials (+11 Stories)',
       testi_less: 'Show Top 3 Featured Stories',
 
-      travel_title: 'So life isn’t just about work, take a pause, create stories, and explore the world with me.<br><em>Together #BisaKelilingDunia</em>',
+      travel_title: 'So life isn’t just about work, take <em>a pause</em>',
+      travel_subtitle: 'create stories, and explore the world with me.',
+      travel_hashtag: 'Together #BisaKelilingDunia',
       trips_title: 'Upcoming <em>Trips</em>',
       trips_sub: 'Ready for your next adventure? Let\'s travel together!',
       travel_banner_desc: 'Join our community to get trip updates, travel tips, and inspiration for your next journey.',
