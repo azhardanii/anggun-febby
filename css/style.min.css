@@ -1631,24 +1631,24 @@ button:hover .cta-circle-icon {
 
 .card-corner-badge--best {
   top: -28px;
-  right: -22px;
+  left: -22px;
   width: clamp(82px, 7.2vw, 108px);
-  transform: rotate(12deg);
+  transform: rotate(-12deg);
 }
 
 .remote-hub-card:hover .card-corner-badge--best {
-  transform: rotate(18deg) scale(1.06);
+  transform: rotate(-18deg) scale(1.06);
 }
 
 .card-corner-badge--recomend {
   top: -20px;
-  right: -14px;
+  left: -14px;
   width: clamp(94px, 8.4vw, 118px);
-  transform: rotate(10deg);
+  transform: rotate(-10deg);
 }
 
 .coaching-card.featured:hover .card-corner-badge--recomend {
-  transform: rotate(15deg) scale(1.06);
+  transform: rotate(-15deg) scale(1.06);
 }
 
 .remote-hub-grid {
@@ -5171,13 +5171,13 @@ button:hover .cta-circle-icon {
 
   .card-corner-badge--best {
     top: -18px;
-    right: -8px;
+    left: -8px;
     width: 72px;
   }
 
   .card-corner-badge--recomend {
     top: -14px;
-    right: -6px;
+    left: -6px;
     width: 86px;
   }
 
