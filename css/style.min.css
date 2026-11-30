@@ -3491,11 +3491,11 @@ button:hover .cta-circle-icon {
   display: flex;
   width: max-content;
   gap: 18px;
-  animation: scrollInfiniteLeft 38s linear infinite;
+  animation: scrollInfiniteLeft 95s linear infinite;
 }
 
 .marquee-row.reverse {
-  animation: scrollInfiniteRight 38s linear infinite;
+  animation: scrollInfiniteRight 95s linear infinite;
 }
 
 .marquee-container:hover .marquee-row {
@@ -3527,8 +3527,8 @@ button:hover .cta-circle-icon {
   aspect-ratio: 4 / 3;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 18px;
-  padding: 8px;
+  border-radius: 14px;
+  padding: 3px;
   flex-shrink: 0;
 }
 
@@ -3536,7 +3536,7 @@ button:hover .cta-circle-icon {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: 11px;
 }
 
 /* ==========================================================================
