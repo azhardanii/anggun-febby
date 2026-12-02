@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function () {
       toolkit_desc: 'Koleksi produk digital siap pakai yang berhasil membantu ribuan orang membuat konten dan menghasilkan cuan lebih mudah',
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
-      hero_title: '<span class="hero-line-typing">Work Anywhere.</span><span class="hero-line-slide"><em class="travel-brush">Travel</em> Everywhere.</span>',
+      hero_title: 'Work <span class="hero-word-pop">Anywhere.</span><br><em class="travel-brush hero-word-pop hero-word-pop--second">Travel</em> Everywhere.',
       hero_sub: '<strong style="font-size:22px">Hai aku Anggun,</strong> seorang <em>digital nomad</em> yang bekerja sambil keliling dunia.<br class="hero-br-desktop"> Aku berbagi cara mendapatkan penghasilan dari dunia digital<br class="hero-br-desktop"> dan menemukan peluang global agar kamu bisa <em>bekerja dari mana saja</em>.',
       hero_cta_primary: 'Peluang WFA',
       hero_cta_secondary: 'Mulai Coaching',
@@ -232,7 +232,7 @@ document.addEventListener('DOMContentLoaded', function () {
       drawer_start: 'Join WFA Community →',
 
       hero_eyebrow: 'Digital Nomad · WFA Educator · Travel Creator',
-      hero_title: '<span class="hero-line-typing">Work Anywhere.</span><span class="hero-line-slide"><em class="travel-brush">Travel</em> Everywhere.</span>',
+      hero_title: 'Work <span class="hero-word-pop">Anywhere.</span><br><em class="travel-brush hero-word-pop hero-word-pop--second">Travel</em> Everywhere.',
       hero_sub: `<strong style="font-size:22px">Hi I'm Anggun,</strong> a <em>digital nomad</em> working while traveling the world.<br class="hero-br-desktop"> I share how to build income in the digital world<br class="hero-br-desktop"> and discover global opportunities so you can <em>work from anywhere</em> too.`,
       hero_cta_primary: 'WFA Opportunities',
       hero_cta_secondary: 'Start Coaching',
@@ -998,49 +998,6 @@ document.addEventListener('DOMContentLoaded', function () {
   // ==========================================================================
   // 5. APPLY LANGUAGE dan BIND SWITCHER
   // ==========================================================================
-  let heroTypingTimer = null;
-
-  function playHeroHeadlineAnimation() {
-    const typingEl = document.querySelector('.hero-line-typing');
-    const slideEl = document.querySelector('.hero-line-slide');
-    if (!typingEl || !slideEl) return;
-
-    if (heroTypingTimer) {
-      clearTimeout(heroTypingTimer);
-      heroTypingTimer = null;
-    }
-
-    const fullText = (typingEl.getAttribute('data-text') || typingEl.textContent || '').trim();
-    typingEl.setAttribute('data-text', fullText);
-
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      typingEl.textContent = fullText;
-      typingEl.classList.remove('is-typing');
-      slideEl.classList.add('is-visible');
-      return;
-    }
-
-    slideEl.classList.remove('is-visible');
-    typingEl.textContent = '\u200B';
-    typingEl.classList.add('is-typing');
-
-    let idx = 0;
-    function step() {
-      idx += 1;
-      typingEl.textContent = fullText.slice(0, idx);
-      if (idx < fullText.length) {
-        heroTypingTimer = setTimeout(step, 52);
-      } else {
-        slideEl.classList.add('is-visible');
-        heroTypingTimer = setTimeout(function () {
-          typingEl.classList.remove('is-typing');
-        }, 480);
-      }
-    }
-
-    heroTypingTimer = setTimeout(step, 120);
-  }
-
   function applyLanguage(lang) {
     currentLang = lang;
     localStorage.setItem('anggun_lang', lang);
@@ -1073,7 +1030,6 @@ document.addEventListener('DOMContentLoaded', function () {
       if (dict[key]) el.setAttribute('placeholder', dict[key]);
     });
 
-    playHeroHeadlineAnimation();
     renderToolkit();
     renderProducts(activeProductFilter);
     renderTestimonials();
