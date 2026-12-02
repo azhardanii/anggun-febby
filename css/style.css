@@ -728,9 +728,8 @@ button:hover .cta-circle-icon {
 
 .hero-word-pop {
   display: inline-block;
-  transform-origin: center center;
-  animation: heroWordPop 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
-  will-change: transform, opacity;
+  animation: heroWordPop 0.82s cubic-bezier(0.25, 1, 0.35, 1) 0.12s both;
+  will-change: clip-path, transform, opacity;
 }
 
 .hero-word-pop--second {
@@ -740,28 +739,25 @@ button:hover .cta-circle-icon {
 @keyframes heroWordPop {
   0% {
     opacity: 0;
-    transform: scale(0);
+    clip-path: inset(-20% 100% -20% 0);
+    transform: translate3d(-16px, 0, 0);
   }
 
-  62% {
+  22% {
     opacity: 1;
-    transform: scale(1.12);
-  }
-
-  84% {
-    opacity: 1;
-    transform: scale(0.98);
   }
 
   100% {
     opacity: 1;
-    transform: scale(1);
+    clip-path: inset(-20% -12% -20% -12%);
+    transform: translate3d(0, 0, 0);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-word-pop {
     opacity: 1;
+    clip-path: none;
     transform: none;
     animation: none;
   }
