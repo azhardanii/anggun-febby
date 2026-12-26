@@ -23,6 +23,18 @@
     href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600&family=Google+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
+  <!-- Shared link anggunfebby.com#upcoming-trip: fetch trip images first and skip the reveal fade -->
+  <script>
+    if (location.hash === '#upcoming-trip') {
+      document.documentElement.classList.add('jump-upcoming-trip');
+      ['assets/japan-winter-experience.webp', 'assets/bromo-adventure.webp', 'assets/bali-creator-house.jpg'].forEach(function (src) {
+        var l = document.createElement('link');
+        l.rel = 'preload'; l.as = 'image'; l.href = src; l.setAttribute('fetchpriority', 'high');
+        document.head.appendChild(l);
+      });
+    }
+  </script>
+
   <link rel="stylesheet" href="css/aos.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -660,16 +672,16 @@
 
             <div class="upcoming-trips-grid" id="upcoming-trips-grid">
               <article class="trip-card trip-card--poster">
+                <span class="trip-slot-badge">🔥 Tersisa 2 slot lagi!</span>
                 <div class="trip-card-media trip-card-media--poster">
-                  <img src="assets/japan-winter-experience.jpg" alt="Itinerary Japan Winter Experience: Tokyo, Shirakawago, Fujiten Snow Resort, Lake Kawaguchiko" width="864" height="1080" loading="lazy">
-                  <span class="trip-loc-pill">📍 Japan</span>
+                  <img src="assets/japan-winter-experience.webp" alt="Itinerary Japan Winter Experience: Tokyo, Shirakawago, Fujiten Snow Resort, Lake Kawaguchiko" width="864" height="1080" loading="eager" decoding="async">
                 </div>
                 <div class="trip-card-body">
                   <h4>Japan Intimate Winter Experience</h4>
                   <p class="trip-date">🗓️ 30 January - 6 February 2027</p>
-                  <a href="https://wa.me/6285163557107?text=Halo%20Anggun%2C%20aku%20mau%20daftar%20waiting%20list%20trip%20Japan%20Intimate%20Winter%20Experience!" target="_blank" rel="noopener noreferrer"
+                  <a href="https://wa.me/6285163557107?text=Halo%20Anggun%2C%20aku%20mau%20join%20trip%20Japan%20Intimate%20Winter%20Experience!" target="_blank" rel="noopener noreferrer"
                     class="trip-card-btn">
-                    <span>Join Waiting List</span>
+                    <span>Let's Go, Join Now</span>
                     <span class="cta-circle-icon cta-circle-icon--green" aria-hidden="true">
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M7 17 17 7" />
@@ -682,7 +694,7 @@
 
               <article class="trip-card">
                 <div class="trip-card-media">
-                  <img src="assets/Community (2).webp" alt="Bromo Adventure Trip" loading="lazy">
+                  <img src="assets/bromo-adventure.webp" alt="Padang savana dan lautan kabut Bromo saat matahari terbit" width="960" height="960" loading="eager" decoding="async">
                   <span class="trip-loc-pill">📍 Bromo</span>
                 </div>
                 <div class="trip-card-body">
@@ -703,7 +715,7 @@
 
               <article class="trip-card">
                 <div class="trip-card-media">
-                  <img src="assets/bali-creator-house.jpg" alt="Bali Creator House" loading="lazy">
+                  <img src="assets/bali-creator-house.jpg" alt="Bali Creator House" loading="eager" decoding="async">
                   <span class="trip-loc-pill">📍 Bali</span>
                 </div>
                 <div class="trip-card-body">
