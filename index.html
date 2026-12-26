@@ -27,7 +27,7 @@
   <script>
     if (location.hash === '#upcoming-trip') {
       document.documentElement.classList.add('jump-upcoming-trip');
-      ['assets/japan-winter-experience.webp', 'assets/bromo-adventure.webp', 'assets/bali-creator-house.jpg'].forEach(function (src) {
+      ['assets/japan-winter-1.webp', 'assets/bromo-adventure.webp', 'assets/bali-creator-house.jpg'].forEach(function (src) {
         var l = document.createElement('link');
         l.rel = 'preload'; l.as = 'image'; l.href = src; l.setAttribute('fetchpriority', 'high');
         document.head.appendChild(l);
@@ -673,8 +673,23 @@
             <div class="upcoming-trips-grid" id="upcoming-trips-grid">
               <article class="trip-card trip-card--poster">
                 <span class="trip-slot-badge">🔥 Tersisa 2 slot lagi!</span>
-                <div class="trip-card-media trip-card-media--poster">
-                  <img src="assets/japan-winter-experience.webp" alt="Itinerary Japan Winter Experience: Tokyo, Shirakawago, Fujiten Snow Resort, Lake Kawaguchiko" width="864" height="1080" loading="eager" decoding="async">
+                <div class="trip-card-media trip-card-media--poster trip-carousel" id="winter-carousel"
+                  aria-roledescription="carousel" aria-label="Detail trip Japan Winter Experience">
+                  <div class="trip-carousel-track" tabindex="0">
+                    <img src="assets/japan-winter-1.webp" alt="Japan Winter Experience, 31 Januari - 6 Februari 2027, 7 hari 5 malam: Tokyo, Shirakawago, Shogawa Yuran River Cruise, Fujiten Snow Resort, Lake Kawaguchiko" width="864" height="1080" loading="eager" decoding="async" fetchpriority="high">
+                    <img src="assets/japan-winter-2.webp" alt="Itinerary trip 7 hari di Jepang, hari 1 sampai hari 7" width="864" height="1080" loading="eager" decoding="async">
+                    <img src="assets/japan-winter-3.webp" alt="What will we do: Traditional Tokyo, Modern Tokyo, Shirakawago, Shogawa Yuran, Mount Fuji, free day" width="864" height="1080" loading="eager" decoding="async">
+                    <img src="assets/japan-winter-4.webp" alt="What will you get: perlengkapan dan merchandise trip yang didapat peserta" width="864" height="1080" loading="eager" decoding="async">
+                    <img src="assets/japan-winter-5.webp" alt="Harga land tour 10,9 juta, DP 2 juta, daftar include dan exclude, skema pembayaran cicilan" width="864" height="1080" loading="eager" decoding="async">
+                    <img src="assets/japan-winter-6.webp" alt="Rekomendasi penerbangan pulang pergi Jakarta - Tokyo" width="864" height="1080" loading="eager" decoding="async">
+                  </div>
+                  <button type="button" class="trip-carousel-arrow trip-carousel-arrow--prev" aria-label="Slide sebelumnya">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+                  </button>
+                  <button type="button" class="trip-carousel-arrow trip-carousel-arrow--next" aria-label="Slide berikutnya">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </button>
+                  <div class="trip-carousel-dots" aria-label="Pilih slide"></div>
                 </div>
                 <div class="trip-card-body">
                   <h4>Japan Intimate Winter Experience</h4>

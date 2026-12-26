@@ -1288,6 +1288,126 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // ==========================================================================
+  // 6b. WINTER TRIP CAROUSEL (SWIPE + ARROWS + DOTS, AUTO SLIDE 5S)
+  // Any manual move restarts the 5s countdown, so auto never fires right after a swipe.
+  // ==========================================================================
+  const winterCarousel = document.getElementById('winter-carousel');
+  if (winterCarousel) {
+    const track = winterCarousel.querySelector('.trip-carousel-track');
+    const slides = track.querySelectorAll('img');
+    const prevBtn = winterCarousel.querySelector('.trip-carousel-arrow--prev');
+    const nextBtn = winterCarousel.querySelector('.trip-carousel-arrow--next');
+    const dotsWrap = winterCarousel.querySelector('.trip-carousel-dots');
+    const AUTO_MS = 5000;
+    let current = 0;
+    let autoTimer = null;
+    let inView = false;
+    let holding = false;
+
+    const dots = Array.from(slides).map(function (_, i) {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'trip-carousel-dot';
+      dot.setAttribute('aria-label', 'Slide ' + (i + 1) + ' dari ' + slides.length);
+      dot.addEventListener('click', function () {
+        goTo(i);
+        restartAuto();
+      });
+      dotsWrap.appendChild(dot);
+      return dot;
+    });
+
+    function render() {
+      dots.forEach(function (dot, i) {
+        dot.setAttribute('aria-current', i === current ? 'true' : 'false');
+      });
+      prevBtn.hidden = current === 0;
+      nextBtn.hidden = current === slides.length - 1;
+    }
+
+    let scrolling = false;
+    let scrollIdleTimer = null;
+
+    function visibleIndex() {
+      return Math.round(track.scrollLeft / track.clientWidth);
+    }
+
+    // While a scroll is animating, `current` holds the target; once idle, the real position wins
+    function baseIndex() {
+      return scrolling ? current : visibleIndex();
+    }
+
+    function goTo(i) {
+      const target = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({ left: target * track.clientWidth, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+      current = target;
+      render();
+    }
+
+    function stopAuto() {
+      clearTimeout(autoTimer);
+      autoTimer = null;
+    }
+
+    function restartAuto() {
+      stopAuto();
+      if (prefersReducedMotion || !inView || holding || document.hidden) return;
+      autoTimer = setTimeout(function () {
+        goTo((visibleIndex() + 1) % slides.length);
+        restartAuto();
+      }, AUTO_MS);
+    }
+
+    track.addEventListener('scroll', function () {
+      scrolling = true;
+      clearTimeout(scrollIdleTimer);
+      scrollIdleTimer = setTimeout(function () {
+        scrolling = false;
+        const idx = visibleIndex();
+        if (idx !== current) {
+          current = idx;
+          render();
+        }
+      }, 120);
+    }, { passive: true });
+
+    // Manual swipe / drag / wheel: pause while holding, restart countdown after
+    function startHold() { holding = true; stopAuto(); }
+    function endHold() { holding = false; restartAuto(); }
+    track.addEventListener('touchstart', startHold, { passive: true });
+    track.addEventListener('touchend', endHold);
+    track.addEventListener('touchcancel', endHold);
+    track.addEventListener('pointerdown', startHold);
+    window.addEventListener('pointerup', function () { if (holding) endHold(); });
+    track.addEventListener('wheel', restartAuto, { passive: true });
+
+    prevBtn.addEventListener('click', function () { goTo(baseIndex() - 1); restartAuto(); });
+    nextBtn.addEventListener('click', function () { goTo(baseIndex() + 1); restartAuto(); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(baseIndex() - 1); restartAuto(); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); goTo(baseIndex() + 1); restartAuto(); }
+    });
+
+    window.addEventListener('resize', function () {
+      track.scrollTo({ left: current * track.clientWidth, behavior: 'auto' });
+    });
+
+    // Only auto-slide while the carousel is on screen and the tab is visible
+    if (typeof IntersectionObserver !== 'undefined') {
+      new IntersectionObserver(function (entries) {
+        inView = entries[0].isIntersecting;
+        restartAuto();
+      }, { threshold: 0.35 }).observe(winterCarousel);
+    } else {
+      inView = true;
+    }
+    document.addEventListener('visibilitychange', restartAuto);
+
+    render();
+    restartAuto();
+  }
+
+  // ==========================================================================
   // 7. STORY REEL VIDEO PLAYER
   // ==========================================================================
   document.querySelectorAll('.story-video-card').forEach(function (card) {
