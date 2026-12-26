@@ -3352,11 +3352,13 @@ button:hover .cta-circle-icon {
 }
 
 /* Full poster (itinerary): show the whole image, no crop, no overlay */
-.trip-card-media--poster {
+.trip-card-media--poster,
+.trip-card-media--full {
   aspect-ratio: auto;
 }
 
-.trip-card-media--poster img {
+.trip-card-media--poster img,
+.trip-card-media--full img {
   height: auto;
   object-fit: contain;
 }
