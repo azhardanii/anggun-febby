@@ -3370,6 +3370,17 @@ button:hover .cta-circle-icon {
   align-items: start;
 }
 
+/* Desktop: poster card left (spans 2 rows), Bromo + Bali stacked right */
+@media (min-width: 901px) {
+  .upcoming-trips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .upcoming-trips-grid .trip-card--poster {
+    grid-row: span 2;
+  }
+}
+
 .trip-loc-pill {
   position: absolute;
   left: 12px;
