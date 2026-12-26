@@ -3351,6 +3351,25 @@ button:hover .cta-circle-icon {
   display: block;
 }
 
+/* Full poster (itinerary): show the whole image, no crop, no overlay */
+.trip-card-media--poster {
+  aspect-ratio: auto;
+}
+
+.trip-card-media--poster img {
+  height: auto;
+  object-fit: contain;
+}
+
+.trip-card-media--poster .trip-loc-pill {
+  display: none;
+}
+
+/* Each trip card keeps its own height (poster card is taller) */
+.upcoming-trips-grid {
+  align-items: start;
+}
+
 .trip-loc-pill {
   position: absolute;
   left: 12px;
